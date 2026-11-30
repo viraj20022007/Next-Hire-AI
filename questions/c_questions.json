@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "difficulty": "Easy",
+    "topic": "Introduction",
+    "question": "Who developed the C programming language at Bell Labs?",
+    "options": [
+      "Dennis Ritchie",
+      "Bjarne Stroustrup",
+      "James Gosling",
+      "Guido van Rossum"
+    ],
+    "answer": "Dennis Ritchie",
+    "explanation": "The notes identify Dennis Ritchie at Bell Labs as the developer of C."
+  },
+  {
+    "id": 2,
+    "difficulty": "Easy",
+    "topic": "Introduction",
+    "question": "Which function is the execution entry point of a C program?",
+    "options": [
+      "start()",
+      "main()",
+      "run()",
+      "begin()"
+    ],
+    "answer": "main()",
+    "explanation": "The notes state that main() is where program execution begins."
+  },
+  {
+    "id": 3,
+    "difficulty": "Easy",
+    "topic": "Introduction",
+    "question": "Which function displays output in the first C program?",
+    "options": [
+      "scanf()",
+      "printf()",
+      "putsIn()",
+      "display()"
+    ],
+    "answer": "printf()",
+    "explanation": "printf() is used to display output."
+  },
+  {
+    "id": 4,
+    "difficulty": "Easy",
+    "topic": "Structure",
+    "question": "Which header file provides printf() and scanf()?",
+    "options": [
+      "stdlib.h",
+      "string.h",
+      "stdio.h",
+      "math.h"
+    ],
+    "answer": "stdio.h",
+    "explanation": "stdio.h provides standard input/output functions such as printf() and scanf()."
+  },
+  {
+    "id": 5,
+    "difficulty": "Easy",
+    "topic": "Structure",
+    "question": "What symbol normally terminates a C statement?",
+    "options": [
+      ".",
+      ";",
+      ":",
+      "#"
+    ],
+    "answer": ";",
+    "explanation": "Most C statements end with a semicolon."
+  },
+  {
+    "id": 6,
+    "difficulty": "Easy",
+    "topic": "Structure",
+    "question": "Which is a single-line comment in C?",
+    "options": [
+      "<!-- comment -->",
+      "// comment",
+      "# comment",
+      "/* comment */"
+    ],
+    "answer": "// comment",
+    "explanation": "The notes show // for a single-line comment."
+  },
+  {
+    "id": 7,
+    "difficulty": "Easy",
+    "topic": "Variables",
+    "question": "What is a variable?",
+    "options": [
+      "A named memory location",
+      "A header file",
+      "A compiler",
+      "A keyword only"
+    ],
+    "answer": "A named memory location",
+    "explanation": "The notes define a variable as a named memory location used to store a value."
+  },
+  {
+    "id": 8,
+    "difficulty": "Easy",
+    "topic": "Variables",
+    "question": "Which declaration creates an integer variable named age?",
+    "options": [
+      "integer age;",
+      "int age;",
+      "age int;",
+      "number age;"
+    ],
+    "answer": "int age;",
+    "explanation": "int age; declares an integer variable."
+  },
+  {
+    "id": 9,
+    "difficulty": "Easy",
+    "topic": "Variables",
+    "question": "Which keyword can be used to declare a constant?",
+    "options": [
+      "fixed",
+      "constant",
+      "const",
+      "final"
+    ],
+    "answer": "const",
+    "explanation": "The notes use const to declare values that should not be modified."
+  },
+  {
+    "id": 10,
+    "difficulty": "Easy",
+    "topic": "Variables",
+    "question": "Which identifier is valid in C?",
+    "options": [
+      "1age",
+      "student-name",
+      "student_name",
+      "float"
+    ],
+    "answer": "student_name",
+    "explanation": "Underscores are allowed, while identifiers cannot start with a digit, contain a hyphen, or be keywords."
+  },
+  {
+    "id": 11,
+    "difficulty": "Easy",
+    "topic": "Data Types",
+    "question": "Which data type is typically used for an integer?",
+    "options": [
+      "char",
+      "int",
+      "float",
+      "double"
+    ],
+    "answer": "int",
+    "explanation": "int is used for integer values."
+  },
+  {
+    "id": 12,
+    "difficulty": "Easy",
+    "topic": "Data Types",
+    "question": "Which data type is used to store a character?",
+    "options": [
+      "char",
+      "int",
+      "string",
+      "double"
+    ],
+    "answer": "char",
+    "explanation": "char is the basic character type shown in the notes."
+  },
+  {
+    "id": 13,
+    "difficulty": "Easy",
+    "topic": "Data Types",
+    "question": "Which operator returns the size of a type or object in bytes?",
+    "options": [
+      "length",
+      "sizeof",
+      "bytes",
+      "size"
+    ],
+    "answer": "sizeof",
+    "explanation": "The sizeof operator returns the size in bytes."
+  },
+  {
+    "id": 14,
+    "difficulty": "Easy",
+    "topic": "Input Output",
+    "question": "Which format specifier is used for int with printf()?",
+    "options": [
+      "%c",
+      "%d",
+      "%s",
+      "%zu"
+    ],
+    "answer": "%d",
+    "explanation": "The notes list %d for int."
+  },
+  {
+    "id": 15,
+    "difficulty": "Easy",
+    "topic": "Input Output",
+    "question": "Which function can read formatted input in C?",
+    "options": [
+      "printf()",
+      "scanf()",
+      "input()",
+      "read()"
+    ],
+    "answer": "scanf()",
+    "explanation": "scanf() is used to read formatted input."
+  },
+  {
+    "id": 16,
+    "difficulty": "Easy",
+    "topic": "Input Output",
+    "question": "Why is & used with a scalar variable in scanf()?",
+    "options": [
+      "To print the variable",
+      "To pass its address",
+      "To make it constant",
+      "To convert it to a string"
+    ],
+    "answer": "To pass its address",
+    "explanation": "scanf() needs the address where the input should be stored."
+  },
+  {
+    "id": 17,
+    "difficulty": "Easy",
+    "topic": "Operators",
+    "question": "What is the result of 10 % 3 in C?",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "10"
+    ],
+    "answer": "1",
+    "explanation": "% gives the remainder of integer division; 10 divided by 3 leaves 1."
+  },
+  {
+    "id": 18,
+    "difficulty": "Easy",
+    "topic": "Operators",
+    "question": "Which operator means logical AND?",
+    "options": [
+      "||",
+      "&&",
+      "!",
+      "&"
+    ],
+    "answer": "&&",
+    "explanation": "&& is the logical AND operator."
+  },
+  {
+    "id": 19,
+    "difficulty": "Easy",
+    "topic": "Operators",
+    "question": "Which operator checks equality?",
+    "options": [
+      "=",
+      "==",
+      "!=",
+      "<="
+    ],
+    "answer": "==",
+    "explanation": "== compares two values for equality; = is assignment."
+  },
+  {
+    "id": 20,
+    "difficulty": "Easy",
+    "topic": "Operators",
+    "question": "What does x++ do?",
+    "options": [
+      "Decreases x",
+      "Increases x by one",
+      "Multiplies x by two",
+      "Sets x to zero"
+    ],
+    "answer": "Increases x by one",
+    "explanation": "The notes show ++ as the increment operator."
+  },
+  {
+    "id": 21,
+    "difficulty": "Easy",
+    "topic": "Conditionals",
+    "question": "Which statement executes code when a condition is true?",
+    "options": [
+      "if",
+      "switchonly",
+      "loop",
+      "define"
+    ],
+    "answer": "if",
+    "explanation": "The if statement is used for conditional execution."
+  },
+  {
+    "id": 22,
+    "difficulty": "Easy",
+    "topic": "Conditionals",
+    "question": "Which keyword provides the alternative branch of if?",
+    "options": [
+      "otherwise",
+      "else",
+      "default",
+      "case"
+    ],
+    "answer": "else",
+    "explanation": "else executes when the if condition is false."
+  },
+  {
+    "id": 23,
+    "difficulty": "Easy",
+    "topic": "Conditionals",
+    "question": "Which statement is useful for comparing an expression with multiple constant cases?",
+    "options": [
+      "switch",
+      "for",
+      "typedef",
+      "sizeof"
+    ],
+    "answer": "switch",
+    "explanation": "The notes describe switch for multiple constant cases."
+  },
+  {
+    "id": 24,
+    "difficulty": "Easy",
+    "topic": "Conditionals",
+    "question": "Which keyword exits a switch statement?",
+    "options": [
+      "continue",
+      "stop",
+      "break",
+      "exitcase"
+    ],
+    "answer": "break",
+    "explanation": "break exits the switch statement."
+  },
+  {
+    "id": 25,
+    "difficulty": "Easy",
+    "topic": "Loops",
+    "question": "Which loop is commonly written with initialization, condition, and update?",
+    "options": [
+      "for",
+      "switch",
+      "if",
+      "typedef"
+    ],
+    "answer": "for",
+    "explanation": "The for loop has initialization, condition, and update parts."
+  },
+  {
+    "id": 26,
+    "difficulty": "Easy",
+    "topic": "Loops",
+    "question": "Which loop checks its condition before each iteration?",
+    "options": [
+      "while",
+      "do-while only",
+      "switch",
+      "if"
+    ],
+    "answer": "while",
+    "explanation": "A while loop evaluates its condition before executing the body."
+  },
+  {
+    "id": 27,
+    "difficulty": "Easy",
+    "topic": "Loops",
+    "question": "Which loop executes its body at least once?",
+    "options": [
+      "for",
+      "while",
+      "do-while",
+      "switch"
+    ],
+    "answer": "do-while",
+    "explanation": "A do-while loop executes the body before checking its condition."
+  },
+  {
+    "id": 28,
+    "difficulty": "Easy",
+    "topic": "Loops",
+    "question": "What does continue do inside a loop?",
+    "options": [
+      "Ends the program",
+      "Skips the remaining statements of the current iteration",
+      "Ends every loop",
+      "Restarts the program"
+    ],
+    "answer": "Skips the remaining statements of the current iteration",
+    "explanation": "continue skips the remaining statements of the current iteration."
+  },
+  {
+    "id": 29,
+    "difficulty": "Easy",
+    "topic": "Functions",
+    "question": "What is a function?",
+    "options": [
+      "A reusable block of code",
+      "A variable type",
+      "A header file",
+      "A compiler command"
+    ],
+    "answer": "A reusable block of code",
+    "explanation": "The notes define a function as a reusable block of code for a specific task."
+  },
+  {
+    "id": 30,
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "question": "What is an array used for?",
+    "options": [
+      "Storing a collection of elements",
+      "Defining a macro",
+      "Opening files",
+      "Declaring a header"
+    ],
+    "answer": "Storing a collection of elements",
+    "explanation": "Arrays store multiple elements of the same declared type."
+  },
+  {
+    "id": 31,
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "question": "How are C strings commonly represented?",
+    "options": [
+      "As arrays of char",
+      "As arrays of double",
+      "As int keywords",
+      "As FILE pointers"
+    ],
+    "answer": "As arrays of char",
+    "explanation": "C strings are commonly represented using arrays of char terminated by a null character."
+  },
+  {
+    "id": 32,
+    "difficulty": "Easy",
+    "topic": "Pointers",
+    "question": "What does a pointer store?",
+    "options": [
+      "A memory address",
+      "Only a decimal value",
+      "A header file",
+      "A loop condition"
+    ],
+    "answer": "A memory address",
+    "explanation": "Pointers are used for memory addresses and low-level memory access."
+  },
+  {
+    "id": 33,
+    "difficulty": "Easy",
+    "topic": "Structures",
+    "question": "Which keyword defines a structure?",
+    "options": [
+      "struct",
+      "record",
+      "class",
+      "object"
+    ],
+    "answer": "struct",
+    "explanation": "The C structure type is declared with struct."
+  },
+  {
+    "id": 34,
+    "difficulty": "Easy",
+    "topic": "Enum Typedef",
+    "question": "Which keyword defines an enumeration?",
+    "options": [
+      "enum",
+      "enumerate",
+      "choice",
+      "set"
+    ],
+    "answer": "enum",
+    "explanation": "The notes use enum to define named enumeration constants."
+  },
+  {
+    "id": 35,
+    "difficulty": "Easy",
+    "topic": "Storage Classes",
+    "question": "Which storage-class specifier retains a local variable's value between function calls?",
+    "options": [
+      "extern",
+      "static",
+      "auto",
+      "register"
+    ],
+    "answer": "static",
+    "explanation": "A local static variable retains its value between calls."
+  },
+  {
+    "id": 36,
+    "difficulty": "Easy",
+    "topic": "Preprocessor",
+    "question": "Which directive includes a header file?",
+    "options": [
+      "#include",
+      "#header",
+      "#import",
+      "#using"
+    ],
+    "answer": "#include",
+    "explanation": "#include is used to include header files."
+  },
+  {
+    "id": 37,
+    "difficulty": "Easy",
+    "topic": "Dynamic Memory",
+    "question": "Which function allocates a block of uninitialized memory?",
+    "options": [
+      "calloc()",
+      "malloc()",
+      "free()",
+      "realloc()"
+    ],
+    "answer": "malloc()",
+    "explanation": "malloc() allocates a block of uninitialized memory."
+  },
+  {
+    "id": 38,
+    "difficulty": "Easy",
+    "topic": "Dynamic Memory",
+    "question": "Which function releases dynamically allocated memory?",
+    "options": [
+      "delete()",
+      "remove()",
+      "free()",
+      "release()"
+    ],
+    "answer": "free()",
+    "explanation": "free() releases dynamically allocated memory."
+  },
+  {
+    "id": 39,
+    "difficulty": "Easy",
+    "topic": "File Handling",
+    "question": "Which function opens a file?",
+    "options": [
+      "open()",
+      "fopen()",
+      "fileopen()",
+      "startfile()"
+    ],
+    "answer": "fopen()",
+    "explanation": "fopen() is used to open a file."
+  },
+  {
+    "id": 40,
+    "difficulty": "Easy",
+    "topic": "Command Line",
+    "question": "What does argc represent?",
+    "options": [
+      "The argument count",
+      "The argument content",
+      "The program output",
+      "The compiler version"
+    ],
+    "answer": "The argument count",
+    "explanation": "argc contains the number of command-line arguments."
+  },
+  {
+    "id": 41,
+    "difficulty": "Medium",
+    "topic": "Introduction",
+    "question": "Which C feature provides low-level memory access?",
+    "options": [
+      "Pointers",
+      "Comments",
+      "Enums",
+      "Header guards"
+    ],
+    "answer": "Pointers",
+    "explanation": "The notes list pointer support and low-level memory access as C features."
+  },
+  {
+    "id": 42,
+    "difficulty": "Medium",
+    "topic": "Structure",
+    "question": "What does stdio.h provide?",
+    "options": [
+      "Only arrays",
+      "Standard input/output functions and definitions",
+      "Only memory allocation",
+      "Only string functions"
+    ],
+    "answer": "Standard input/output functions and definitions",
+    "explanation": "stdio.h provides functions such as printf(), scanf(), getchar(), and putchar()."
+  },
+  {
+    "id": 43,
+    "difficulty": "Medium",
+    "topic": "Structure",
+    "question": "Which statement about C comments is correct?",
+    "options": [
+      "They are executed as code",
+      "They document code and are ignored as program statements",
+      "They must end with semicolon",
+      "They replace header files"
+    ],
+    "answer": "They document code and are ignored as program statements",
+    "explanation": "Comments are used for documentation and are not executable statements."
+  },
+  {
+    "id": 44,
+    "difficulty": "Medium",
+    "topic": "Variables",
+    "question": "Which statement about C identifiers is correct?",
+    "options": [
+      "They can start with a digit",
+      "They can be C keywords",
+      "They are case-sensitive",
+      "They can contain hyphens"
+    ],
+    "answer": "They are case-sensitive",
+    "explanation": "The notes explicitly state that C is case-sensitive."
+  },
+  {
+    "id": 45,
+    "difficulty": "Medium",
+    "topic": "Variables",
+    "question": "What is the difference between declaration and initialization in int age = 20;?",
+    "options": [
+      "There is no variable",
+      "age is declared and given an initial value",
+      "age is only declared",
+      "20 is a type"
+    ],
+    "answer": "age is declared and given an initial value",
+    "explanation": "The notes show int age = 20; as declaration and initialization."
+  },
+  {
+    "id": 46,
+    "difficulty": "Medium",
+    "topic": "Data Types",
+    "question": "Which type is intended for higher-precision decimal values among these?",
+    "options": [
+      "char",
+      "int",
+      "float",
+      "double"
+    ],
+    "answer": "double",
+    "explanation": "The notes describe double as a higher-precision decimal type."
+  },
+  {
+    "id": 47,
+    "difficulty": "Medium",
+    "topic": "Data Types",
+    "question": "Which modifier combination is shown for a large integer value?",
+    "options": [
+      "long int",
+      "small int",
+      "decimal int",
+      "wide char only"
+    ],
+    "answer": "long int",
+    "explanation": "The notes give long int population = 1000000 as an example."
+  },
+  {
+    "id": 48,
+    "difficulty": "Medium",
+    "topic": "Input Output",
+    "question": "Which format specifier is listed for size_t?",
+    "options": [
+      "%d",
+      "%f",
+      "%zu",
+      "%s"
+    ],
+    "answer": "%zu",
+    "explanation": "The notes list %zu for size_t."
+  },
+  {
+    "id": 49,
+    "difficulty": "Medium",
+    "topic": "Input Output",
+    "question": "Why can scanf(\" %c\", &ch) contain a space before %c?",
+    "options": [
+      "To multiply the character",
+      "To help skip whitespace in the input stream",
+      "To make ch constant",
+      "To read an integer"
+    ],
+    "answer": "To help skip whitespace in the input stream",
+    "explanation": "The notes explain that the leading space helps skip whitespace left in the input stream."
+  },
+  {
+    "id": 50,
+    "difficulty": "Medium",
+    "topic": "Operators",
+    "question": "What is the value of x after int x=10; x+=5; ?",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "50"
+    ],
+    "answer": "15",
+    "explanation": "+= adds the right-hand value to the variable."
+  },
+  {
+    "id": 51,
+    "difficulty": "Medium",
+    "topic": "Operators",
+    "question": "Which expression uses the conditional operator to select the larger of a and b?",
+    "options": [
+      "a > b ? a : b",
+      "a > b && a : b",
+      "a = b ? a : b",
+      "a ? b : a > b"
+    ],
+    "answer": "a > b ? a : b",
+    "explanation": "The conditional operator has the form condition ? value1 : value2."
+  },
+  {
+    "id": 52,
+    "difficulty": "Medium",
+    "topic": "Conditionals",
+    "question": "What happens if no case matches in a switch and a default exists?",
+    "options": [
+      "The default block executes",
+      "The first case executes",
+      "The loop repeats",
+      "The compiler changes the value"
+    ],
+    "answer": "The default block executes",
+    "explanation": "default executes when no case matches."
+  },
+  {
+    "id": 53,
+    "difficulty": "Medium",
+    "topic": "Conditionals",
+    "question": "What is a nested if?",
+    "options": [
+      "An if statement inside another if statement",
+      "An if without a condition",
+      "An if inside a comment",
+      "An if inside a header file"
+    ],
+    "answer": "An if statement inside another if statement",
+    "explanation": "The notes define nested if this way."
+  },
+  {
+    "id": 54,
+    "difficulty": "Medium",
+    "topic": "Loops",
+    "question": "What is the output of for(int i=1;i<=3;i++) printf(\"%d \",i); ?",
+    "options": [
+      "0 1 2",
+      "1 2 3",
+      "1 2",
+      "3 2 1"
+    ],
+    "answer": "1 2 3",
+    "explanation": "The loop starts at 1, continues through 3, and increments by 1."
+  },
+  {
+    "id": 55,
+    "difficulty": "Medium",
+    "topic": "Loops",
+    "question": "What happens when break is executed inside a loop?",
+    "options": [
+      "The nearest loop is terminated",
+      "Only the current expression is skipped",
+      "The program always restarts",
+      "The next iteration begins"
+    ],
+    "answer": "The nearest loop is terminated",
+    "explanation": "The notes state that break terminates the nearest loop."
+  },
+  {
+    "id": 56,
+    "difficulty": "Medium",
+    "topic": "Loops",
+    "question": "Which construct is useful for printing a 3 by 3 pattern?",
+    "options": [
+      "Nested loops",
+      "Only a typedef",
+      "A header guard",
+      "A single variable"
+    ],
+    "answer": "Nested loops",
+    "explanation": "The notes show one loop inside another for a 3 by 3 pattern."
+  },
+  {
+    "id": 57,
+    "difficulty": "Medium",
+    "topic": "Functions",
+    "question": "Which benefit of functions is listed in the notes?",
+    "options": [
+      "Code reuse",
+      "Removing all variables",
+      "Avoiding compilation",
+      "Replacing all arrays"
+    ],
+    "answer": "Code reuse",
+    "explanation": "Code reuse is one of the listed reasons to use functions."
+  },
+  {
+    "id": 58,
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "question": "If int numbers[] = {10,20,30}; what is numbers[0]?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "0"
+    ],
+    "answer": "10",
+    "explanation": "The first array element is at index 0."
+  },
+  {
+    "id": 59,
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "question": "Which expression can calculate the number of elements in a local array named numbers?",
+    "options": [
+      "sizeof(numbers) / sizeof(numbers[0])",
+      "sizeof(numbers[0]) / sizeof(numbers)",
+      "length(numbers)",
+      "count(numbers)"
+    ],
+    "answer": "sizeof(numbers) / sizeof(numbers[0])",
+    "explanation": "The notes use this sizeof pattern to calculate an array element count."
+  },
+  {
+    "id": 60,
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "question": "Which character marks the end of a C string?",
+    "options": [
+      "Newline only",
+      "Null character",
+      "Space",
+      "Semicolon"
+    ],
+    "answer": "Null character",
+    "explanation": "C strings are terminated by a null character."
+  },
+  {
+    "id": 61,
+    "difficulty": "Medium",
+    "topic": "Pointers",
+    "question": "Which operator obtains the address of a variable?",
+    "options": [
+      "&",
+      "*",
+      "%",
+      "@"
+    ],
+    "answer": "&",
+    "explanation": "The address-of operator & is used to obtain a variable's address."
+  },
+  {
+    "id": 62,
+    "difficulty": "Medium",
+    "topic": "Pointers",
+    "question": "Which operator is used to dereference a pointer?",
+    "options": [
+      "&",
+      "*",
+      "#",
+      "%"
+    ],
+    "answer": "*",
+    "explanation": "The * operator is used to access the value through a pointer."
+  },
+  {
+    "id": 63,
+    "difficulty": "Medium",
+    "topic": "Structures",
+    "question": "What is a structure useful for?",
+    "options": [
+      "Grouping related members",
+      "Including headers",
+      "Repeating loops",
+      "Allocating only strings"
+    ],
+    "answer": "Grouping related members",
+    "explanation": "Structures group related data members under one type."
+  },
+  {
+    "id": 64,
+    "difficulty": "Medium",
+    "topic": "Enum Typedef",
+    "question": "What does typedef primarily do?",
+    "options": [
+      "Creates a type alias",
+      "Allocates memory",
+      "Opens a file",
+      "Starts a loop"
+    ],
+    "answer": "Creates a type alias",
+    "explanation": "The notes say typedef can make complex declarations easier to read by creating aliases."
+  },
+  {
+    "id": 65,
+    "difficulty": "Medium",
+    "topic": "Storage Classes",
+    "question": "What happens to a local static variable between calls?",
+    "options": [
+      "Its value is retained",
+      "It is always reset to zero",
+      "It becomes a macro",
+      "It is deleted"
+    ],
+    "answer": "Its value is retained",
+    "explanation": "A local static variable retains its value between function calls."
+  },
+  {
+    "id": 66,
+    "difficulty": "Medium",
+    "topic": "Storage Classes",
+    "question": "What does extern normally indicate?",
+    "options": [
+      "An object or function is defined elsewhere",
+      "A variable is always local",
+      "A loop is external",
+      "A macro is created"
+    ],
+    "answer": "An object or function is defined elsewhere",
+    "explanation": "extern declares an object or function defined elsewhere."
+  },
+  {
+    "id": 67,
+    "difficulty": "Medium",
+    "topic": "Preprocessor",
+    "question": "When are preprocessor directives processed?",
+    "options": [
+      "Before compilation",
+      "After program execution",
+      "Only after linking",
+      "After main() returns"
+    ],
+    "answer": "Before compilation",
+    "explanation": "The notes state that the preprocessor processes directives before source code is compiled."
+  },
+  {
+    "id": 68,
+    "difficulty": "Medium",
+    "topic": "Preprocessor",
+    "question": "What does #define PI 3.14159 create?",
+    "options": [
+      "A macro definition",
+      "A function call",
+      "A file pointer",
+      "A structure"
+    ],
+    "answer": "A macro definition",
+    "explanation": "#define is used to define macros."
+  },
+  {
+    "id": 69,
+    "difficulty": "Medium",
+    "topic": "Dynamic Memory",
+    "question": "Which function allocates memory for multiple elements and initializes allocated bytes to zero?",
+    "options": [
+      "malloc()",
+      "calloc()",
+      "realloc()",
+      "free()"
+    ],
+    "answer": "calloc()",
+    "explanation": "The notes describe calloc() this way."
+  },
+  {
+    "id": 70,
+    "difficulty": "Medium",
+    "topic": "Dynamic Memory",
+    "question": "What should be checked after malloc()?",
+    "options": [
+      "Whether the returned pointer is NULL",
+      "Whether the program has a switch",
+      "Whether argc is zero",
+      "Whether a file is open"
+    ],
+    "answer": "Whether the returned pointer is NULL",
+    "explanation": "The notes say to check whether allocation succeeded before using the memory."
+  },
+  {
+    "id": 71,
+    "difficulty": "Medium",
+    "topic": "File Handling",
+    "question": "Which mode opens a file for writing and can replace existing contents?",
+    "options": [
+      "r",
+      "w",
+      "a",
+      "r+"
+    ],
+    "answer": "w",
+    "explanation": "w is the write mode listed in the notes."
+  },
+  {
+    "id": 72,
+    "difficulty": "Medium",
+    "topic": "File Handling",
+    "question": "Which mode appends data to a file?",
+    "options": [
+      "r",
+      "w",
+      "a",
+      "r+"
+    ],
+    "answer": "a",
+    "explanation": "a is the append mode."
+  },
+  {
+    "id": 73,
+    "difficulty": "Medium",
+    "topic": "File Handling",
+    "question": "Which function closes an opened file?",
+    "options": [
+      "closefile()",
+      "fclose()",
+      "endfile()",
+      "fileclose()"
+    ],
+    "answer": "fclose()",
+    "explanation": "The notes use fclose(file) to close a file."
+  },
+  {
+    "id": 74,
+    "difficulty": "Medium",
+    "topic": "Command Line",
+    "question": "What is argv?",
+    "options": [
+      "An array of strings containing command-line arguments",
+      "An integer containing argument count",
+      "A file pointer",
+      "A macro"
+    ],
+    "answer": "An array of strings containing command-line arguments",
+    "explanation": "argv contains the command-line arguments as strings."
+  },
+  {
+    "id": 75,
+    "difficulty": "Medium",
+    "topic": "Command Line",
+    "question": "Conventionally, what does argv[0] contain?",
+    "options": [
+      "The program name",
+      "The first user number only",
+      "The argument count",
+      "The last argument"
+    ],
+    "answer": "The program name",
+    "explanation": "The notes state that argv[0] conventionally contains the program name."
+  },
+  {
+    "id": 76,
+    "difficulty": "Hard",
+    "topic": "Variables",
+    "question": "Which declaration is invalid according to the variable naming rules in the notes?",
+    "options": [
+      "student_name",
+      "_total",
+      "marks1",
+      "1age"
+    ],
+    "answer": "1age",
+    "explanation": "An identifier cannot start with a digit."
+  },
+  {
+    "id": 77,
+    "difficulty": "Hard",
+    "topic": "Data Types",
+    "question": "Why should sizeof(int) not be assumed to have one universal value?",
+    "options": [
+      "Its exact size can depend on compiler and platform",
+      "int is always one byte",
+      "sizeof only works for char",
+      "The compiler ignores int"
+    ],
+    "answer": "Its exact size can depend on compiler and platform",
+    "explanation": "The notes explicitly say exact type sizes can depend on compiler and platform."
+  },
+  {
+    "id": 78,
+    "difficulty": "Hard",
+    "topic": "Operators",
+    "question": "Which expression correctly finds the larger of two integers using the conditional operator?",
+    "options": [
+      "(a > b) ? a : b",
+      "(a > b) && a : b",
+      "a > (b ? a : b)",
+      "a = (a > b) : b"
+    ],
+    "answer": "(a > b) ? a : b",
+    "explanation": "This follows the conditional operator syntax shown in the notes."
+  },
+  {
+    "id": 79,
+    "difficulty": "Hard",
+    "topic": "Conditionals",
+    "question": "What is a key reason to use break in the switch example?",
+    "options": [
+      "To exit the switch after a matching case",
+      "To repeat the same case",
+      "To define a new case",
+      "To initialize the expression"
+    ],
+    "answer": "To exit the switch after a matching case",
+    "explanation": "break exits the switch statement."
+  },
+  {
+    "id": 80,
+    "difficulty": "Hard",
+    "topic": "Loops",
+    "question": "What is printed by this loop: for(int i=1;i<=5;i++){ if(i==3) continue; printf(\"%d \",i); }",
+    "options": [
+      "1 2 3 4 5",
+      "1 2 4 5",
+      "3",
+      "1 2"
+    ],
+    "answer": "1 2 4 5",
+    "explanation": "continue skips the printf for i equal to 3."
+  },
+  {
+    "id": 81,
+    "difficulty": "Hard",
+    "topic": "Loops",
+    "question": "Why does the do-while loop execute its body at least once?",
+    "options": [
+      "The condition is checked after the body",
+      "The condition is never checked",
+      "It always starts at zero",
+      "It contains break automatically"
+    ],
+    "answer": "The condition is checked after the body",
+    "explanation": "In a do-while loop, the body runs before its condition is tested."
+  },
+  {
+    "id": 82,
+    "difficulty": "Hard",
+    "topic": "Functions",
+    "question": "Which listed benefit of functions is most directly related to using the same logic in multiple places?",
+    "options": [
+      "Code reuse",
+      "File closing",
+      "Header inclusion",
+      "Memory release"
+    ],
+    "answer": "Code reuse",
+    "explanation": "Functions are reusable blocks and support code reuse."
+  },
+  {
+    "id": 83,
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "question": "Why does sizeof(numbers) / sizeof(numbers[0]) work for an array declared in the same scope?",
+    "options": [
+      "It divides total array bytes by one element's bytes",
+      "It counts characters in the array name",
+      "It uses argc",
+      "It calls a runtime library"
+    ],
+    "answer": "It divides total array bytes by one element's bytes",
+    "explanation": "The common-programs note uses this calculation to obtain the number of elements."
+  },
+  {
+    "id": 84,
+    "difficulty": "Hard",
+    "topic": "Strings",
+    "question": "Why must code handling a C string account for its terminating null character?",
+    "options": [
+      "The null character marks where the string ends",
+      "It stores the string length automatically",
+      "It replaces every space",
+      "It is a header file"
+    ],
+    "answer": "The null character marks where the string ends",
+    "explanation": "C strings use a null character as their terminator."
+  },
+  {
+    "id": 85,
+    "difficulty": "Hard",
+    "topic": "Pointers",
+    "question": "If int x = 10; int *p = &x;, what does p contain?",
+    "options": [
+      "10",
+      "The address of x",
+      "The address of p only",
+      "The size of x"
+    ],
+    "answer": "The address of x",
+    "explanation": "&x obtains the address of x, which is stored in p."
+  },
+  {
+    "id": 86,
+    "difficulty": "Hard",
+    "topic": "Pointers",
+    "question": "If int x=10; int *p=&x;, what does *p refer to?",
+    "options": [
+      "The value stored in x",
+      "The address of p",
+      "The variable name only",
+      "The size of the pointer"
+    ],
+    "answer": "The value stored in x",
+    "explanation": "Dereferencing p with * accesses the value at the address stored in p."
+  },
+  {
+    "id": 87,
+    "difficulty": "Hard",
+    "topic": "Structures",
+    "question": "Why can typedef make a structure declaration easier to use?",
+    "options": [
+      "It creates a shorter alias for the structure type",
+      "It allocates dynamic memory automatically",
+      "It makes every member static",
+      "It converts the structure to an array"
+    ],
+    "answer": "It creates a shorter alias for the structure type",
+    "explanation": "The notes show typedef struct {...} Student; followed by Student student1."
+  },
+  {
+    "id": 88,
+    "difficulty": "Hard",
+    "topic": "Enum Typedef",
+    "question": "Which declaration creates a typedef name Student for an anonymous structure?",
+    "options": [
+      "typedef struct { int age; } Student;",
+      "struct typedef Student { int age; };",
+      "typedef Student struct { int age; };",
+      "enum Student { int age; };"
+    ],
+    "answer": "typedef struct { int age; } Student;",
+    "explanation": "This follows the typedef-with-structure pattern shown in the notes."
+  },
+  {
+    "id": 89,
+    "difficulty": "Hard",
+    "topic": "Storage Classes",
+    "question": "What output is produced by calling the static counter() function three times when count starts at 0 and is incremented each call?",
+    "options": [
+      "1 2 3",
+      "0 0 0",
+      "1 1 1",
+      "3 3 3"
+    ],
+    "answer": "1 2 3",
+    "explanation": "The notes show a static local count retaining its value between calls."
+  },
+  {
+    "id": 90,
+    "difficulty": "Hard",
+    "topic": "Storage Classes",
+    "question": "Which statement best describes register in the notes?",
+    "options": [
+      "It is a historical hint; modern compilers generally make optimization decisions themselves",
+      "It guarantees a CPU register",
+      "It makes a variable global",
+      "It allocates heap memory"
+    ],
+    "answer": "It is a historical hint; modern compilers generally make optimization decisions themselves",
+    "explanation": "The notes describe register as a historical hint rather than a guarantee."
+  },
+  {
+    "id": 91,
+    "difficulty": "Hard",
+    "topic": "Preprocessor",
+    "question": "Why are parentheses important in a macro such as SQUARE(x)?",
+    "options": [
+      "They help preserve intended expression grouping",
+      "They allocate memory",
+      "They prevent compilation entirely",
+      "They convert the macro to a function"
+    ],
+    "answer": "They help preserve intended expression grouping",
+    "explanation": "The notes emphasize careful parenthesizing of macro parameters and complete expressions."
+  },
+  {
+    "id": 92,
+    "difficulty": "Hard",
+    "topic": "Preprocessor",
+    "question": "What is the purpose of a header guard using #ifndef, #define, and #endif?",
+    "options": [
+      "To prevent multiple inclusion of a header",
+      "To run code repeatedly",
+      "To allocate an array",
+      "To open a file"
+    ],
+    "answer": "To prevent multiple inclusion of a header",
+    "explanation": "The notes show this pattern for preventing multiple inclusion."
+  },
+  {
+    "id": 93,
+    "difficulty": "Hard",
+    "topic": "Dynamic Memory",
+    "question": "Why is a temporary pointer useful when using realloc()?",
+    "options": [
+      "It can preserve the original pointer if realloc fails",
+      "It automatically calls free twice",
+      "It makes memory static",
+      "It converts malloc to calloc"
+    ],
+    "answer": "It can preserve the original pointer if realloc fails",
+    "explanation": "The notes assign realloc's result to temp and update the original pointer only when temp is not NULL."
+  },
+  {
+    "id": 94,
+    "difficulty": "Hard",
+    "topic": "Dynamic Memory",
+    "question": "Which sequence correctly releases an allocated pointer and avoids leaving it pointing to freed memory?",
+    "options": [
+      "free(numbers); numbers = NULL;",
+      "numbers = NULL; free(numbers);",
+      "delete(numbers);",
+      "realloc(numbers,0) only"
+    ],
+    "answer": "free(numbers); numbers = NULL;",
+    "explanation": "The notes show free(numbers); followed by numbers = NULL."
+  },
+  {
+    "id": 95,
+    "difficulty": "Hard",
+    "topic": "Dynamic Memory",
+    "question": "Which is listed as a common dynamic-memory problem?",
+    "options": [
+      "Use-after-free",
+      "Using printf()",
+      "Declaring int",
+      "Writing comments"
+    ],
+    "answer": "Use-after-free",
+    "explanation": "The notes list use-after-free among common dynamic-memory problems."
+  },
+  {
+    "id": 96,
+    "difficulty": "Hard",
+    "topic": "File Handling",
+    "question": "What should code do after fopen() before using the returned FILE pointer?",
+    "options": [
+      "Check whether it is NULL",
+      "Always call free() first",
+      "Assume it succeeded",
+      "Change argc"
+    ],
+    "answer": "Check whether it is NULL",
+    "explanation": "The notes explicitly say to check whether the file was opened successfully."
+  },
+  {
+    "id": 97,
+    "difficulty": "Hard",
+    "topic": "File Handling",
+    "question": "Which code pattern reads lines until fgets() can no longer read a line?",
+    "options": [
+      "while (fgets(buffer, sizeof buffer, file) != NULL)",
+      "while (fgets(buffer) == NULL)",
+      "for (fopen() != NULL)",
+      "if (fclose(file))"
+    ],
+    "answer": "while (fgets(buffer, sizeof buffer, file) != NULL)",
+    "explanation": "The file-handling note uses this pattern to read and display lines."
+  },
+  {
+    "id": 98,
+    "difficulty": "Hard",
+    "topic": "Command Line",
+    "question": "If a program is run as ./program hello world, what is argc according to the notes?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "0"
+    ],
+    "answer": "3",
+    "explanation": "The arguments are ./program, hello, and world, so argc is 3."
+  },
+  {
+    "id": 99,
+    "difficulty": "Hard",
+    "topic": "Command Line",
+    "question": "If argv contains ./program hello world, what does argv[2] contain?",
+    "options": [
+      "./program",
+      "hello",
+      "world",
+      "3"
+    ],
+    "answer": "world",
+    "explanation": "argv[0] is the program name, so argv[1] is hello and argv[2] is world."
+  },
+  {
+    "id": 100,
+    "difficulty": "Hard",
+    "topic": "Common Programs",
+    "question": "In the prime-number program from the notes, why does the loop use i <= n / i instead of i <= n?",
+    "options": [
+      "It checks divisors only up to the square-root boundary without directly computing a square root",
+      "It makes every number prime",
+      "It reverses n",
+      "It counts command-line arguments"
+    ],
+    "answer": "It checks divisors only up to the square-root boundary without directly computing a square root",
+    "explanation": "For a composite number, a factor pair has a factor at or below the square-root boundary; n / i avoids i*i overflow in the comparison."
+  }
+]

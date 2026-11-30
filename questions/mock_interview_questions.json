@@ -1,0 +1,2962 @@
+[
+  {
+    "topic": "Arrays",
+    "algorithm": "Hashing",
+    "difficulty": "Easy",
+    "question": "Given an array of integers and a target, which approach finds two numbers that add up to the target fastest?",
+    "options": [
+      "Brute force nested loop",
+      "Sort then binary search each",
+      "Hash map of value to index",
+      "Sort the array first, then return"
+    ],
+    "answer": "Hash map of value to index",
+    "explanation": "A hash map lets you check for the complement of the current element in O(1), giving O(n) overall.",
+    "hints": {
+      "easy": "Think about how you can store the values you have already seen. A hash-based data structure can help you check whether a required value exists without searching the entire array every time. Consider what value you need to find for each current element.",
+      "moderate": "Consider using a hash map to track values you've already seen.",
+      "hard": "Think about what information you need to remember as you scan the array once."
+    },
+    "id": 2001
+  },
+  {
+    "topic": "Arrays",
+    "algorithm": "Two Pointers",
+    "difficulty": "Easy",
+    "question": "In a sorted array, what is the most efficient way to find a pair with a given sum?",
+    "options": [
+      "Two pointers from both ends",
+      "Nested loops checking every pair",
+      "Binary search for every element",
+      "Convert to a linked list"
+    ],
+    "answer": "Two pointers from both ends",
+    "explanation": "Since the array is sorted, moving pointers inward based on the sum comparison avoids rechecking pairs.",
+    "hints": {
+      "easy": "Because the array is sorted, place one pointer at the start and one at the end. If the sum is too small, move the left pointer right; if too large, move the right pointer left. This avoids the need for nested loops.",
+      "moderate": "Start one pointer at the beginning and one at the end; move them based on whether the sum is too small or too large.",
+      "hard": "The array is already sorted — use that ordering to your advantage."
+    },
+    "id": 2002
+  },
+  {
+    "topic": "Arrays",
+    "algorithm": "Kadane's Algorithm",
+    "difficulty": "Moderate",
+    "question": "Which technique finds the maximum sum of a contiguous subarray in O(n) time?",
+    "options": [
+      "Kadane's Algorithm",
+      "Brute force with prefix sums",
+      "Divide and conquer only",
+      "Sorting the array"
+    ],
+    "answer": "Kadane's Algorithm",
+    "explanation": "Kadane's algorithm tracks the best sum ending at each index, resetting when the running sum turns negative.",
+    "hints": {
+      "easy": "Consider maintaining two values: the maximum sum ending at the current index, and the maximum sum seen overall. Decide when continuing the current subarray helps versus starting a new one.",
+      "moderate": "Track a running sum; if it drops below zero, it's better to start fresh from the next element.",
+      "hard": "Think about a running total and when it is worth restarting that total."
+    },
+    "id": 2003
+  },
+  {
+    "topic": "Arrays",
+    "algorithm": "Prefix Sum",
+    "difficulty": "Moderate",
+    "question": "You need to answer many range-sum queries on a fixed array quickly. What should you precompute?",
+    "options": [
+      "A prefix sum array",
+      "A sorted copy of the array",
+      "A hash set of all values",
+      "Nothing, just loop each query"
+    ],
+    "answer": "A prefix sum array",
+    "explanation": "Prefix sums let each range query be answered in O(1) using prefix[r] - prefix[l-1].",
+    "hints": {
+      "easy": "Consider building an array where each position stores the sum of all elements up to that index. Then any range sum can be computed by subtracting two values from this array.",
+      "moderate": "Precompute cumulative sums so any subrange sum becomes a simple subtraction.",
+      "hard": "Think about what you'd need to avoid re-summing the same range over and over."
+    },
+    "id": 2004
+  },
+  {
+    "topic": "Arrays",
+    "algorithm": "Cyclic Sort",
+    "difficulty": "Hard",
+    "question": "An array contains n distinct numbers taken from 0 to n, with exactly one missing. What's the O(n) time, O(1) space way to find it?",
+    "options": [
+      "Sum formula difference or cyclic placement",
+      "Sort then scan",
+      "Use a hash set of size n",
+      "Binary search on value range"
+    ],
+    "answer": "Sum formula difference or cyclic placement",
+    "explanation": "The expected sum of 0..n minus the actual sum gives the missing number in O(n) time and O(1) space.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Compare what the total should be against what the array actually sums to.",
+      "hard": "There's a well-known formula for the sum of the first n natural numbers."
+    },
+    "id": 2005
+  },
+  {
+    "topic": "Arrays",
+    "algorithm": "Dutch National Flag",
+    "difficulty": "Hard",
+    "question": "You must sort an array of only 0s, 1s and 2s in a single pass without extra space. Which approach works?",
+    "options": [
+      "Dutch National Flag (three-pointer) partitioning",
+      "Merge sort",
+      "Counting sort with two passes only",
+      "Bubble sort"
+    ],
+    "answer": "Dutch National Flag (three-pointer) partitioning",
+    "explanation": "Three pointers (low, mid, high) partition the array into three regions in a single linear pass.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Maintain three pointers that divide the array into 0s, 1s, and unprocessed elements, swapping as you scan.",
+      "hard": "You need three regions, not two — think about a middle pointer as well as low and high."
+    },
+    "id": 2006
+  },
+  {
+    "topic": "Strings",
+    "algorithm": "Reversal",
+    "difficulty": "Easy",
+    "question": "What is the simplest way to check if a string is a palindrome?",
+    "options": [
+      "Compare characters from both ends inward",
+      "Sort the string first",
+      "Count vowels and consonants",
+      "Convert to an integer"
+    ],
+    "answer": "Compare characters from both ends inward",
+    "explanation": "Two pointers moving toward the center detect mismatches in O(n) time.",
+    "hints": {
+      "easy": "Think about how you can compare the string against itself in reverse without actually building the reversed copy first. Consider moving from both ends toward the middle. A mismatch at any step means it isn't a palindrome.",
+      "moderate": "Use two pointers: one at the start, one at the end. Move them toward each other, comparing characters as you go.",
+      "hard": "Think about comparing the first and last characters, then moving inward."
+    },
+    "id": 2007
+  },
+  {
+    "topic": "Strings",
+    "algorithm": "Hashing",
+    "difficulty": "Easy",
+    "question": "Which data structure best detects if two strings are anagrams of each other?",
+    "options": [
+      "A frequency count (array or hash map) of characters",
+      "A stack",
+      "A linked list",
+      "A binary tree"
+    ],
+    "answer": "A frequency count (array or hash map) of characters",
+    "explanation": "Comparing character frequency counts is O(n) and avoids sorting both strings.",
+    "hints": {
+      "easy": "Consider tracking how many times each letter appears in the first string, then subtracting counts as you go through the second string. If every count returns to zero, they're anagrams.",
+      "moderate": "Build a count of each character's occurrences and compare the two counts.",
+      "hard": "Think about counting how many times each character appears in both strings."
+    },
+    "id": 2008
+  },
+  {
+    "topic": "Strings",
+    "algorithm": "Sliding Window",
+    "difficulty": "Moderate",
+    "question": "What technique finds the length of the longest substring without repeating characters efficiently?",
+    "options": [
+      "Sliding window with a hash set/map",
+      "Brute force checking all substrings",
+      "Sorting the string",
+      "Recursion without memoization"
+    ],
+    "answer": "Sliding window with a hash set/map",
+    "explanation": "A window expands right and contracts from the left whenever a duplicate is seen, giving O(n) time.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Keep a window of unique characters; when a repeat appears, shrink the window from the left.",
+      "hard": "Think about a window that grows and shrinks as you scan left to right."
+    },
+    "id": 2009
+  },
+  {
+    "topic": "Strings",
+    "algorithm": "KMP",
+    "difficulty": "Moderate",
+    "question": "Why is the KMP algorithm faster than naive pattern matching for substring search?",
+    "options": [
+      "It avoids re-comparing characters using a prefix-function/failure table",
+      "It sorts the pattern first",
+      "It uses recursion instead of loops",
+      "It hashes the entire text"
+    ],
+    "answer": "It avoids re-comparing characters using a prefix-function/failure table",
+    "explanation": "The failure function tells KMP how far to skip on a mismatch, avoiding redundant comparisons.",
+    "hints": {
+      "easy": "Consider precomputing, for each prefix of the pattern, the longest proper prefix that is also a suffix. This tells you how much you can skip on a mismatch.",
+      "moderate": "Consider building a table that records, for each prefix of the pattern, how far you can safely skip on a mismatch.",
+      "hard": "Think about what you already know about the pattern when a mismatch occurs partway through a match."
+    },
+    "id": 2010
+  },
+  {
+    "topic": "Strings",
+    "algorithm": "Trie",
+    "difficulty": "Hard",
+    "question": "What's the most efficient structure for autocomplete over a large dictionary of words?",
+    "options": [
+      "A Trie (prefix tree)",
+      "A sorted array with binary search only",
+      "A single hash map of full words",
+      "A doubly linked list"
+    ],
+    "answer": "A Trie (prefix tree)",
+    "explanation": "A Trie shares common prefixes across words, giving fast prefix lookups proportional to word length.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider a tree where each path from the root spells out a prefix shared by many words.",
+      "hard": "Think about words that share the same beginning letters."
+    },
+    "id": 2011
+  },
+  {
+    "topic": "Strings",
+    "algorithm": "Dynamic Programming",
+    "difficulty": "Hard",
+    "question": "Finding the longest common subsequence of two strings is best solved with which approach?",
+    "options": [
+      "Dynamic programming with a 2D table",
+      "Greedy character matching",
+      "Sorting both strings",
+      "Simple recursion without memoization"
+    ],
+    "answer": "Dynamic programming with a 2D table",
+    "explanation": "Overlapping subproblems (comparing prefixes of both strings) make this a classic DP table problem.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Build a table where each cell represents the LCS length of two prefixes, filled from smaller prefixes upward.",
+      "hard": "Think about comparing prefixes of both strings and building up from smaller prefixes."
+    },
+    "id": 2012
+  },
+  {
+    "topic": "Linked Lists",
+    "algorithm": "Reversal",
+    "difficulty": "Easy",
+    "question": "How do you reverse a singly linked list iteratively?",
+    "options": [
+      "Track previous, current, and next pointers while relinking",
+      "Copy values into an array and rebuild",
+      "Use recursion only, no pointers",
+      "Convert to a stack first"
+    ],
+    "answer": "Track previous, current, and next pointers while relinking",
+    "explanation": "Reassigning each node's next pointer to its predecessor reverses the list in O(n) time, O(1) space.",
+    "hints": {
+      "easy": "Think about how you can walk through the list one node at a time, flipping each node's pointer to point backward instead of forward. You'll need to remember the previous node and the next node before you lose your place.",
+      "moderate": "Keep a pointer to the previous node, the current node, and save the next node before rewiring.",
+      "hard": "Think about what three pointers you need at each step to avoid losing the rest of the list."
+    },
+    "id": 2013
+  },
+  {
+    "topic": "Linked Lists",
+    "algorithm": "Two Pointers",
+    "difficulty": "Easy",
+    "question": "What is the standard way to find the middle node of a linked list in one pass?",
+    "options": [
+      "Slow and fast pointers (tortoise and hare)",
+      "Count nodes first, then traverse again",
+      "Convert to an array and index the middle",
+      "Use a stack to reverse and count"
+    ],
+    "answer": "Slow and fast pointers (tortoise and hare)",
+    "explanation": "The fast pointer moves twice as fast as the slow pointer; when fast reaches the end, slow is at the middle.",
+    "hints": {
+      "easy": "Consider using two pointers that both start at the head but move at different speeds. When the faster one reaches the end, think about where the slower one will be.",
+      "moderate": "Move one pointer one step at a time and another two steps at a time; when the fast one finishes, the slow one is in the middle.",
+      "hard": "Think about two pointers moving at different speeds through the list."
+    },
+    "id": 2014
+  },
+  {
+    "topic": "Linked Lists",
+    "algorithm": "Floyd's Cycle Detection",
+    "difficulty": "Moderate",
+    "question": "Which algorithm detects a cycle in a linked list using O(1) extra space?",
+    "options": [
+      "Floyd's cycle detection (slow/fast pointers)",
+      "Storing visited nodes in a hash set",
+      "Reversing the list and comparing",
+      "Sorting the node values"
+    ],
+    "answer": "Floyd's cycle detection (slow/fast pointers)",
+    "explanation": "If a fast pointer ever meets a slow pointer, a cycle exists; this needs no extra memory.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Use two pointers moving at different speeds; if they ever meet, there's a cycle.",
+      "hard": "Think about what happens if two pointers moving at different speeds are stuck going around a loop."
+    },
+    "id": 2015
+  },
+  {
+    "topic": "Linked Lists",
+    "algorithm": "Merge",
+    "difficulty": "Moderate",
+    "question": "What's the best way to merge two sorted linked lists into one sorted list?",
+    "options": [
+      "Compare heads and relink nodes iteratively",
+      "Convert both to arrays, sort, rebuild",
+      "Concatenate then bubble sort",
+      "Reverse both lists first"
+    ],
+    "answer": "Compare heads and relink nodes iteratively",
+    "explanation": "Repeatedly attaching the smaller of the two current heads gives an O(n+m) merge without extra arrays.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Keep a pointer to the smaller of the two current nodes and attach it to the result, advancing that list.",
+      "hard": "Think about comparing the current front of each list and advancing only one pointer at a time."
+    },
+    "id": 2016
+  },
+  {
+    "topic": "Linked Lists",
+    "algorithm": "In-place Reversal",
+    "difficulty": "Hard",
+    "question": "How would you reverse every group of k nodes in a linked list?",
+    "options": [
+      "Reverse each k-sized segment iteratively and relink the boundaries",
+      "Reverse the whole list once",
+      "Use recursion without tracking group boundaries",
+      "Sort each group"
+    ],
+    "answer": "Reverse each k-sized segment iteratively and relink the boundaries",
+    "explanation": "Each group is reversed like a standard reversal, then the previous group's tail is linked to the new group's head.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Reverse k nodes at a time, keeping track of the node before the group and the node after, then reconnect them.",
+      "hard": "Think about applying the standard reversal technique repeatedly, but you must remember where each group starts and ends."
+    },
+    "id": 2017
+  },
+  {
+    "topic": "Linked Lists",
+    "algorithm": "Design",
+    "difficulty": "Hard",
+    "question": "What is the key design challenge in implementing an LRU cache with O(1) get and put?",
+    "options": [
+      "Combining a hash map with a doubly linked list",
+      "Using only an array with linear search",
+      "Using a single stack",
+      "Using only a hash map without ordering"
+    ],
+    "answer": "Combining a hash map with a doubly linked list",
+    "explanation": "The hash map gives O(1) lookup while the doubly linked list gives O(1) reordering of recency.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Pair a hash map (for O(1) access) with a doubly linked list (to track and update recency order in O(1)).",
+      "hard": "Think about needing both fast lookup and fast reordering of usage recency."
+    },
+    "id": 2018
+  },
+  {
+    "topic": "Stack",
+    "algorithm": "Matching",
+    "difficulty": "Easy",
+    "question": "Which data structure is ideal for checking balanced parentheses in an expression?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Array with binary search",
+      "Hash map"
+    ],
+    "answer": "Stack",
+    "explanation": "A stack naturally matches the last opened bracket with the next closing bracket (LIFO order).",
+    "hints": {
+      "easy": "Think about the order brackets must close in — the most recently opened bracket must close first. A last-in-first-out structure naturally models this. Push opening brackets and pop when you find a matching close.",
+      "moderate": "Push opening brackets; when you see a closing bracket, check if it matches the top of the stack.",
+      "hard": "Think about which bracket needs to be closed first — the most recently opened one."
+    },
+    "id": 2019
+  },
+  {
+    "topic": "Stack",
+    "algorithm": "Simulation",
+    "difficulty": "Easy",
+    "question": "How does a stack help implement the 'undo' feature in a text editor?",
+    "options": [
+      "Each action is pushed; undo pops the most recent one",
+      "Actions are stored in a queue and dequeued",
+      "Actions are stored in a sorted array",
+      "Actions are hashed for quick lookup"
+    ],
+    "answer": "Each action is pushed; undo pops the most recent one",
+    "explanation": "Undo needs the most recent action first, which is exactly what a stack's pop gives you.",
+    "hints": {
+      "easy": "Consider what order actions should be reversed in. The last thing you did should be the first thing undone — that's a stack's natural behavior.",
+      "moderate": "Push every action onto a stack as it happens; undo simply pops the top action.",
+      "hard": "Think about which action should be undone first — the most recent one."
+    },
+    "id": 2020
+  },
+  {
+    "topic": "Stack",
+    "algorithm": "Monotonic Stack",
+    "difficulty": "Moderate",
+    "question": "What technique efficiently finds the next greater element for every item in an array?",
+    "options": [
+      "A monotonic (decreasing) stack",
+      "Nested loops checking every pair",
+      "Sorting the array first",
+      "A queue of indices"
+    ],
+    "answer": "A monotonic (decreasing) stack",
+    "explanation": "A stack that only keeps decreasing values lets you resolve 'next greater' for multiple elements per pop, giving O(n) total.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Maintain a stack of indices with decreasing values; pop and resolve whenever a bigger element appears.",
+      "hard": "Think about keeping a stack where you only push elements smaller than the current top."
+    },
+    "id": 2021
+  },
+  {
+    "topic": "Stack",
+    "algorithm": "Expression Evaluation",
+    "difficulty": "Moderate",
+    "question": "How do you evaluate a postfix (Reverse Polish) expression efficiently?",
+    "options": [
+      "Push operands onto a stack, pop two to apply each operator",
+      "Convert to infix first, then evaluate",
+      "Use recursion on the string only",
+      "Sort the tokens first"
+    ],
+    "answer": "Push operands onto a stack, pop two to apply each operator",
+    "explanation": "Postfix naturally maps to a stack: numbers get pushed, and operators consume the top two values.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Scan left to right; push numbers, and when you see an operator, pop the last two numbers, apply it, and push the result back.",
+      "hard": "Think about what should happen when you encounter an operator versus a number while scanning left to right."
+    },
+    "id": 2022
+  },
+  {
+    "topic": "Stack",
+    "algorithm": "Histogram",
+    "difficulty": "Hard",
+    "question": "What's the O(n) approach to find the largest rectangle area in a histogram?",
+    "options": [
+      "A monotonic increasing stack of bar indices",
+      "Checking every pair of bars",
+      "Sorting bars by height",
+      "Dynamic programming over all subarrays"
+    ],
+    "answer": "A monotonic increasing stack of bar indices",
+    "explanation": "Popping the stack when a shorter bar appears lets you compute the max rectangle for each popped bar in O(1) amortized.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Keep a stack of increasing bar heights; when a shorter bar appears, pop and calculate area using the popped bar as the shortest side.",
+      "hard": "Think about what happens to a taller bar once you find a shorter bar after it."
+    },
+    "id": 2023
+  },
+  {
+    "topic": "Stack",
+    "algorithm": "Design",
+    "difficulty": "Hard",
+    "question": "How do you design a stack that supports push, pop, and getMin, all in O(1)?",
+    "options": [
+      "Maintain a second stack that tracks the running minimum",
+      "Sort the stack after every push",
+      "Scan the whole stack on every getMin call",
+      "Use a hash map only"
+    ],
+    "answer": "Maintain a second stack that tracks the running minimum",
+    "explanation": "An auxiliary stack storing the minimum-so-far at each push keeps getMin O(1) without rescanning.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Keep a second stack where you push the current minimum every time you push to the main stack.",
+      "hard": "Think about tracking, alongside every push, what the minimum was at that moment."
+    },
+    "id": 2024
+  },
+  {
+    "topic": "Queue",
+    "algorithm": "Simulation",
+    "difficulty": "Easy",
+    "question": "Which structure is best suited for a print job scheduler that processes jobs in the order received?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Binary tree",
+      "Hash map"
+    ],
+    "answer": "Queue",
+    "explanation": "First-in-first-out order matches exactly how print jobs should be processed.",
+    "hints": {
+      "easy": "Consider the order jobs need to run in — first come, first served. A first-in-first-out structure models this directly: enqueue on arrival, dequeue to process.",
+      "moderate": "Use a FIFO structure: jobs are enqueued when submitted and dequeued in the order they arrived.",
+      "hard": "Think about which job should be processed first — the one that arrived first."
+    },
+    "id": 2025
+  },
+  {
+    "topic": "Queue",
+    "algorithm": "BFS",
+    "difficulty": "Easy",
+    "question": "Why is a queue used in breadth-first search instead of a stack?",
+    "options": [
+      "It processes nodes level by level, in the order they were discovered",
+      "It processes the most recently discovered node first",
+      "It sorts nodes by value",
+      "It requires less memory than a stack"
+    ],
+    "answer": "It processes nodes level by level, in the order they were discovered",
+    "explanation": "FIFO order ensures all nodes at the current depth are processed before moving to the next depth.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Enqueue neighbors as you discover them, and dequeue from the front so earlier-discovered nodes are visited first.",
+      "hard": "Think about the order you want to visit nodes — the ones discovered earlier should be explored first."
+    },
+    "id": 2026
+  },
+  {
+    "topic": "Queue",
+    "algorithm": "Circular Queue",
+    "difficulty": "Moderate",
+    "question": "What problem does a circular queue solve compared to a simple array-based queue?",
+    "options": [
+      "It reuses freed space at the front instead of wasting it",
+      "It allows duplicate elements",
+      "It sorts elements automatically",
+      "It removes the need for a rear pointer"
+    ],
+    "answer": "It reuses freed space at the front instead of wasting it",
+    "explanation": "Wrapping the rear pointer around to reuse dequeued slots avoids the 'array full but space available' problem.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Wrap the front/rear pointers around using modulo arithmetic so freed slots at the front get reused.",
+      "hard": "Think about what happens to the empty slots at the front of the array after several dequeues."
+    },
+    "id": 2027
+  },
+  {
+    "topic": "Queue",
+    "algorithm": "Monotonic Deque",
+    "difficulty": "Moderate",
+    "question": "How do you efficiently find the maximum in every sliding window of size k in an array?",
+    "options": [
+      "A monotonic decreasing deque of indices",
+      "Recompute the max for every window from scratch",
+      "Sort each window",
+      "A min-heap of all elements"
+    ],
+    "answer": "A monotonic decreasing deque of indices",
+    "explanation": "A deque that discards smaller trailing elements keeps the front always holding the current window's max in O(n) total.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Maintain a deque of indices with decreasing values; remove from the back when a bigger element arrives, and from the front when it slides out of the window.",
+      "hard": "Think about discarding elements from the back of a deque that can never be the maximum again."
+    },
+    "id": 2028
+  },
+  {
+    "topic": "Queue",
+    "algorithm": "Design",
+    "difficulty": "Hard",
+    "question": "How would you implement a queue using two stacks?",
+    "options": [
+      "Push to one stack; transfer to a second stack to reverse order for dequeue",
+      "Use one stack and reverse it on every operation",
+      "It's not possible with two stacks",
+      "Use a single stack with an index pointer"
+    ],
+    "answer": "Push to one stack; transfer to a second stack to reverse order for dequeue",
+    "explanation": "Transferring elements to a second stack reverses their order, turning LIFO into FIFO for dequeues.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Use one stack for incoming pushes; when you need to dequeue, if the second stack is empty, pour all elements from the first into it.",
+      "hard": "Think about how reversing a stack's order twice gets you back to the original order — but reversing once gives you FIFO behavior."
+    },
+    "id": 2029
+  },
+  {
+    "topic": "Queue",
+    "algorithm": "Priority Queue",
+    "difficulty": "Hard",
+    "question": "What underlying structure typically powers an efficient priority queue?",
+    "options": [
+      "A binary heap",
+      "A sorted linked list",
+      "An unsorted array",
+      "A hash map"
+    ],
+    "answer": "A binary heap",
+    "explanation": "A binary heap gives O(log n) insert and extract-min/max, far better than scanning an unsorted structure.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider a complete binary tree stored in an array where each parent is smaller (or larger) than its children.",
+      "hard": "Think about a structure where the smallest (or largest) element is always easy to reach."
+    },
+    "id": 2030
+  },
+  {
+    "topic": "Trees",
+    "algorithm": "Traversal",
+    "difficulty": "Easy",
+    "question": "Which traversal visits a binary tree's nodes as: left subtree, root, right subtree?",
+    "options": [
+      "Inorder",
+      "Preorder",
+      "Postorder",
+      "Level order"
+    ],
+    "answer": "Inorder",
+    "explanation": "Inorder traversal visits left, then root, then right — and yields sorted order for a BST.",
+    "hints": {
+      "easy": "Think about recursively visiting the left child, then processing the current node itself, then recursively visiting the right child. Trace through a small 3-node tree by hand to see the visit order.",
+      "moderate": "Visit the left subtree first, then the current node, then the right subtree.",
+      "hard": "Think about the order the name itself suggests: where does the root fall relative to the subtrees?"
+    },
+    "id": 2031
+  },
+  {
+    "topic": "Trees",
+    "algorithm": "Height",
+    "difficulty": "Easy",
+    "question": "How do you compute the height of a binary tree recursively?",
+    "options": [
+      "1 + max(height(left), height(right))",
+      "height(left) + height(right)",
+      "Count all nodes in the tree",
+      "Number of leaf nodes only"
+    ],
+    "answer": "1 + max(height(left), height(right))",
+    "explanation": "The height is the longer of the two subtree heights, plus one for the current node.",
+    "hints": {
+      "easy": "Consider recursively finding the height of the left and right subtrees. Which one is taller? Add one to account for the current node itself.",
+      "moderate": "Recursively find the height of both children, take the larger one, and add 1 for the current node.",
+      "hard": "Think about which subtree is deeper and how the current node adds to that depth."
+    },
+    "id": 2032
+  },
+  {
+    "topic": "Trees",
+    "algorithm": "BFS",
+    "difficulty": "Moderate",
+    "question": "What's the standard way to perform a level-order traversal of a binary tree?",
+    "options": [
+      "BFS using a queue",
+      "DFS using recursion only",
+      "Inorder traversal",
+      "Sorting node values first"
+    ],
+    "answer": "BFS using a queue",
+    "explanation": "A queue processes nodes level by level because it preserves discovery order (FIFO).",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Enqueue the root, then repeatedly dequeue a node, process it, and enqueue its children.",
+      "hard": "Think about visiting all nodes at the current depth before moving deeper."
+    },
+    "id": 2033
+  },
+  {
+    "topic": "Trees",
+    "algorithm": "Lowest Common Ancestor",
+    "difficulty": "Moderate",
+    "question": "How do you find the lowest common ancestor of two nodes in a general binary tree?",
+    "options": [
+      "Recursively search both subtrees; the split point is the LCA",
+      "Always return the root",
+      "Sort node values and pick the median",
+      "Use BFS only"
+    ],
+    "answer": "Recursively search both subtrees; the split point is the LCA",
+    "explanation": "If one target is found in the left subtree and the other in the right, the current node is the LCA.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Recurse into left and right subtrees; if each side finds one of the two target nodes, the current node is the LCA.",
+      "hard": "Think about where the paths to each of the two nodes would diverge."
+    },
+    "id": 2034
+  },
+  {
+    "topic": "Trees",
+    "algorithm": "Diameter",
+    "difficulty": "Hard",
+    "question": "What's the efficient way to compute the diameter (longest path between any two nodes) of a binary tree?",
+    "options": [
+      "Track height recursively while updating a global max of left+right heights",
+      "Run BFS from every node",
+      "Sort all root-to-leaf paths",
+      "Only consider paths through the root"
+    ],
+    "answer": "Track height recursively while updating a global max of left+right heights",
+    "explanation": "The diameter at any node is left height + right height; computing this during a single height pass avoids O(n^2).",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "While computing height recursively, also update a running maximum of (left height + right height) at every node.",
+      "hard": "Think about combining the height calculation with tracking the best left+right sum seen so far."
+    },
+    "id": 2035
+  },
+  {
+    "topic": "Trees",
+    "algorithm": "Serialization",
+    "difficulty": "Hard",
+    "question": "What's a common approach to serialize and deserialize a binary tree to a string?",
+    "options": [
+      "Preorder traversal with null markers",
+      "Only storing leaf values",
+      "Storing just the inorder traversal",
+      "Storing node count only"
+    ],
+    "answer": "Preorder traversal with null markers",
+    "explanation": "Preorder with explicit null markers preserves structure unambiguously, unlike inorder alone.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Record nodes in preorder, writing a marker (like '#') for null children, so the structure can be rebuilt.",
+      "hard": "Think about what information is lost if you only record which values exist, without marking empty children."
+    },
+    "id": 2036
+  },
+  {
+    "topic": "Binary Search Trees",
+    "algorithm": "Property",
+    "difficulty": "Easy",
+    "question": "What property must hold at every node of a valid Binary Search Tree?",
+    "options": [
+      "Left subtree values < node < right subtree values",
+      "All values must be unique integers",
+      "Tree must be perfectly balanced",
+      "Root must be the smallest value"
+    ],
+    "answer": "Left subtree values < node < right subtree values",
+    "explanation": "This ordering property is what enables O(log n) search in a balanced BST.",
+    "hints": {
+      "easy": "Think about what makes a binary tree 'searchable.' At every node, values to the left should be smaller and values to the right should be larger. This must hold recursively for every subtree, not just the root.",
+      "moderate": "Every node's left subtree must contain smaller values, and its right subtree must contain larger values.",
+      "hard": "Think about how you'd decide whether to search left or right for a given value."
+    },
+    "id": 2037
+  },
+  {
+    "topic": "Binary Search Trees",
+    "algorithm": "Search",
+    "difficulty": "Easy",
+    "question": "How do you search for a value in a Binary Search Tree efficiently?",
+    "options": [
+      "Compare with current node, go left or right based on the result",
+      "Check every node linearly",
+      "Sort the tree first",
+      "Use BFS from the root"
+    ],
+    "answer": "Compare with current node, go left or right based on the result",
+    "explanation": "The BST ordering property lets you eliminate half the remaining nodes at each comparison.",
+    "hints": {
+      "easy": "Consider comparing the target value to the current node. If it's smaller, the value (if present) must be in the left subtree; if larger, the right subtree. Repeat this until found or you hit an empty spot.",
+      "moderate": "At each node, if the target is smaller go left, if larger go right, if equal you've found it.",
+      "hard": "Think about which subtree the value must be in, based on comparing it to the current node."
+    },
+    "id": 2038
+  },
+  {
+    "topic": "Binary Search Trees",
+    "algorithm": "Validation",
+    "difficulty": "Moderate",
+    "question": "What's a reliable way to validate whether a binary tree is a correct BST?",
+    "options": [
+      "Recursively track valid min/max bounds for each node",
+      "Just check parent vs immediate children",
+      "Check if it's balanced",
+      "Check if the root is the median value"
+    ],
+    "answer": "Recursively track valid min/max bounds for each node",
+    "explanation": "Checking only immediate parent-child pairs misses violations further down; bounds must propagate through recursion.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Pass down a valid (min, max) range as you recurse, narrowing it for left and right children.",
+      "hard": "Think about why comparing a node only to its direct parent isn't enough."
+    },
+    "id": 2039
+  },
+  {
+    "topic": "Binary Search Trees",
+    "algorithm": "Insertion/Deletion",
+    "difficulty": "Moderate",
+    "question": "When deleting a node with two children from a BST, what's the standard replacement strategy?",
+    "options": [
+      "Replace with the inorder successor (or predecessor)",
+      "Delete both children too",
+      "Replace with the root",
+      "Replace with a random descendant"
+    ],
+    "answer": "Replace with the inorder successor (or predecessor)",
+    "explanation": "The inorder successor (smallest value in the right subtree) preserves the BST property after replacement.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Find the smallest value in the right subtree (or largest in the left) and replace the deleted node with it.",
+      "hard": "Think about which value could take this node's place without breaking the ordering property."
+    },
+    "id": 2040
+  },
+  {
+    "topic": "Binary Search Trees",
+    "algorithm": "Balancing",
+    "difficulty": "Hard",
+    "question": "Why do AVL trees rebalance after insertions and deletions?",
+    "options": [
+      "To guarantee O(log n) height and keep operations logarithmic",
+      "To keep values sorted",
+      "To reduce memory usage",
+      "To simplify traversal order"
+    ],
+    "answer": "To guarantee O(log n) height and keep operations logarithmic",
+    "explanation": "Without rebalancing, a BST can degrade into a linked list with O(n) operations in the worst case.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider tracking a balance factor at each node and performing rotations when it exceeds a threshold.",
+      "hard": "Think about what happens to search time if a BST becomes very skewed, like a chain."
+    },
+    "id": 2041
+  },
+  {
+    "topic": "Binary Search Trees",
+    "algorithm": "Kth Element",
+    "difficulty": "Hard",
+    "question": "How do you find the Kth smallest element in a BST efficiently?",
+    "options": [
+      "Inorder traversal, stopping at the Kth visited node",
+      "Convert to an array and sort again",
+      "BFS and count levels",
+      "Always check the root first"
+    ],
+    "answer": "Inorder traversal, stopping at the Kth visited node",
+    "explanation": "Inorder traversal visits BST nodes in sorted order, so the Kth visit is the Kth smallest value.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Perform an inorder traversal and keep a counter; return the value when the counter reaches K.",
+      "hard": "Think about which traversal order visits BST nodes from smallest to largest."
+    },
+    "id": 2042
+  },
+  {
+    "topic": "Graphs",
+    "algorithm": "Representation",
+    "difficulty": "Easy",
+    "question": "What is the most memory-efficient way to represent a sparse graph?",
+    "options": [
+      "Adjacency list",
+      "Adjacency matrix",
+      "Edge list sorted by weight",
+      "A single 2D boolean array only"
+    ],
+    "answer": "Adjacency list",
+    "explanation": "An adjacency list uses space proportional to the number of edges, ideal for sparse graphs.",
+    "hints": {
+      "easy": "Consider how a matrix representation wastes space when few connections exist. Think about storing, for each node, only the neighbors it actually has.",
+      "moderate": "Store, for each node, a list of the nodes it connects to, rather than a full grid of all possible pairs.",
+      "hard": "Think about how much wasted space an adjacency matrix has when most nodes aren't connected."
+    },
+    "id": 2043
+  },
+  {
+    "topic": "Graphs",
+    "algorithm": "DFS",
+    "difficulty": "Easy",
+    "question": "What data structure or technique naturally implements Depth-First Search?",
+    "options": [
+      "Recursion or an explicit stack",
+      "A queue",
+      "A min-heap",
+      "A hash map only"
+    ],
+    "answer": "Recursion or an explicit stack",
+    "explanation": "DFS explores as far as possible along a branch before backtracking, matching a stack's LIFO order.",
+    "hints": {
+      "easy": "Consider going as deep as possible down one path before backtracking. A last-in-first-out structure, or simple recursion, naturally captures this behavior.",
+      "moderate": "Use recursion (which uses the call stack) or maintain your own explicit stack of nodes to visit.",
+      "hard": "Think about exploring one path fully before backing up to try another."
+    },
+    "id": 2044
+  },
+  {
+    "topic": "Graphs",
+    "algorithm": "BFS Shortest Path",
+    "difficulty": "Moderate",
+    "question": "Why does BFS find the shortest path in an unweighted graph?",
+    "options": [
+      "It explores nodes in increasing order of distance from the source",
+      "It always picks the smallest-valued node",
+      "It uses a priority queue by default",
+      "It visits nodes randomly, then sorts results"
+    ],
+    "answer": "It explores nodes in increasing order of distance from the source",
+    "explanation": "Since BFS processes nodes level by level, the first time a node is reached is guaranteed to be via a shortest path.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Process nodes level by level using a queue; the first time you reach a node marks its shortest distance.",
+      "hard": "Think about which nodes get visited first — the ones closest to the source."
+    },
+    "id": 2045
+  },
+  {
+    "topic": "Graphs",
+    "algorithm": "Topological Sort",
+    "difficulty": "Moderate",
+    "question": "What problem does topological sorting solve, and what structure does it require?",
+    "options": [
+      "Ordering tasks with dependencies, requiring a Directed Acyclic Graph",
+      "Finding shortest paths in any graph",
+      "Sorting numeric node values",
+      "Detecting undirected cycles"
+    ],
+    "answer": "Ordering tasks with dependencies, requiring a Directed Acyclic Graph",
+    "explanation": "A valid ordering only exists if there are no cycles, since a cycle would create a contradiction (A before B before A).",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Use DFS with a finish-time stack, or repeatedly remove nodes with zero incoming edges (Kahn's algorithm).",
+      "hard": "Think about scheduling tasks where some tasks must happen before others."
+    },
+    "id": 2046
+  },
+  {
+    "topic": "Graphs",
+    "algorithm": "Dijkstra's Algorithm",
+    "difficulty": "Hard",
+    "question": "Why can't Dijkstra's algorithm be used directly on graphs with negative edge weights?",
+    "options": [
+      "It greedily finalizes the shortest distance once a node is visited, which negative edges can invalidate",
+      "It only works on trees",
+      "It requires the graph to be undirected",
+      "It cannot handle more than 1000 nodes"
+    ],
+    "answer": "It greedily finalizes the shortest distance once a node is visited, which negative edges can invalidate",
+    "explanation": "Dijkstra assumes once a node's shortest distance is found it won't improve later, which breaks with negative weights.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider using a priority queue to always expand the currently closest unvisited node, and think about why that greedy choice fails with negative weights.",
+      "hard": "Think about what 'greedy' means here — once you settle a node's distance, can a later negative edge still improve it?"
+    },
+    "id": 2047
+  },
+  {
+    "topic": "Graphs",
+    "algorithm": "Union-Find",
+    "difficulty": "Hard",
+    "question": "What data structure efficiently detects cycles while building a Minimum Spanning Tree (Kruskal's algorithm)?",
+    "options": [
+      "Disjoint Set Union (Union-Find)",
+      "A simple visited array",
+      "A priority queue alone",
+      "An adjacency matrix"
+    ],
+    "answer": "Disjoint Set Union (Union-Find)",
+    "explanation": "Union-Find with path compression and union by rank checks and merges components in near O(1) amortized time.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider grouping nodes into sets; before adding an edge, check whether its two endpoints are already in the same set.",
+      "hard": "Think about tracking which nodes already belong to the same connected component."
+    },
+    "id": 2048
+  },
+  {
+    "topic": "Hashing",
+    "algorithm": "Collision Handling",
+    "difficulty": "Easy",
+    "question": "What is a hash collision, and what's a common way to handle it?",
+    "options": [
+      "Two keys mapping to the same slot, handled via chaining or open addressing",
+      "Two identical keys being inserted twice",
+      "A hash function returning negative numbers",
+      "A table that's too small to hold any keys"
+    ],
+    "answer": "Two keys mapping to the same slot, handled via chaining or open addressing",
+    "explanation": "Chaining stores multiple entries per bucket (e.g. a linked list); open addressing probes for the next free slot.",
+    "hints": {
+      "easy": "Think about what happens when your hash function maps two different keys to the same index. You need a way to store both. One approach keeps a small list at each bucket; another finds a different open slot nearby.",
+      "moderate": "Either store multiple items per bucket in a small list (chaining), or search for another open slot (open addressing).",
+      "hard": "Think about what happens when two different keys compute the same hash index."
+    },
+    "id": 2049
+  },
+  {
+    "topic": "Hashing",
+    "algorithm": "Frequency Counting",
+    "difficulty": "Easy",
+    "question": "What's the fastest way to find the first non-repeating character in a string?",
+    "options": [
+      "Count character frequencies with a hash map, then scan for count 1",
+      "Sort the string and compare neighbors",
+      "Reverse the string and check duplicates",
+      "Use nested loops comparing every pair"
+    ],
+    "answer": "Count character frequencies with a hash map, then scan for count 1",
+    "explanation": "A single pass to build counts, then a second pass to find the first count-of-1 character, gives O(n).",
+    "hints": {
+      "easy": "Consider counting how many times each character appears using a hash map. Then walk through the string in order and return the first character whose count is exactly one.",
+      "moderate": "Build a frequency map in one pass, then scan the string again to find the first character with count 1.",
+      "hard": "Think about counting occurrences first, then figuring out which character appears only once."
+    },
+    "id": 2050
+  },
+  {
+    "topic": "Hashing",
+    "algorithm": "Grouping",
+    "difficulty": "Moderate",
+    "question": "How do you efficiently group a list of strings that are anagrams of each other?",
+    "options": [
+      "Hash map keyed by sorted string (or character count signature)",
+      "Compare every pair of strings directly",
+      "Sort the entire list of strings alphabetically",
+      "Use a binary search tree of strings"
+    ],
+    "answer": "Hash map keyed by sorted string (or character count signature)",
+    "explanation": "Anagrams share the same sorted form or character-count signature, making it a natural hash key.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Use the sorted version of each string (or a character-count tuple) as the hash map key to group anagrams.",
+      "hard": "Think about what two anagram strings have in common that could serve as a shared key."
+    },
+    "id": 2051
+  },
+  {
+    "topic": "Hashing",
+    "algorithm": "Subarray Sum",
+    "difficulty": "Moderate",
+    "question": "What's an efficient way to count subarrays that sum to a given target k?",
+    "options": [
+      "Prefix sums with a hash map of prefix-sum frequencies",
+      "Nested loops summing every subarray",
+      "Sorting the array first",
+      "Only checking subarrays of length k"
+    ],
+    "answer": "Prefix sums with a hash map of prefix-sum frequencies",
+    "explanation": "If prefix[i] - prefix[j] = k, a hash map lets you find matching prefix[j] counts in O(1) per index.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Track a running prefix sum and a hash map counting how many times each prefix sum has occurred so far.",
+      "hard": "Think about the relationship between two prefix sums that differ by exactly k."
+    },
+    "id": 2052
+  },
+  {
+    "topic": "Hashing",
+    "algorithm": "Design",
+    "difficulty": "Hard",
+    "question": "How would you design a hash map from scratch, handling resizing efficiently?",
+    "options": [
+      "Use an array of buckets, resizing and rehashing when the load factor exceeds a threshold",
+      "Use a fixed-size array forever",
+      "Store all keys in a sorted array",
+      "Never resize, just chain infinitely"
+    ],
+    "answer": "Use an array of buckets, resizing and rehashing when the load factor exceeds a threshold",
+    "explanation": "Rehashing when load factor grows keeps average bucket size small, preserving near O(1) operations.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider doubling the bucket array and rehashing all existing keys once the number of entries relative to bucket count crosses a threshold.",
+      "hard": "Think about what happens to lookup speed as more and more keys get packed into a fixed-size table."
+    },
+    "id": 2053
+  },
+  {
+    "topic": "Recursion",
+    "algorithm": "Base Case",
+    "difficulty": "Easy",
+    "question": "What two components must every correct recursive function have?",
+    "options": [
+      "A base case and a recursive case that moves toward it",
+      "Two recursive calls minimum",
+      "A loop inside the function",
+      "A global variable"
+    ],
+    "answer": "A base case and a recursive case that moves toward it",
+    "explanation": "Without a base case (or progress toward one), recursion never terminates and causes a stack overflow.",
+    "hints": {
+      "easy": "Think about what would happen if a recursive function never stopped calling itself — it would run forever and crash. You need a simple condition that returns an answer directly, and every recursive call must move closer to that condition.",
+      "moderate": "Define a condition where the function returns directly (base case), and ensure each recursive call gets closer to it.",
+      "hard": "Think about what stops the recursive calls from continuing forever."
+    },
+    "id": 2054
+  },
+  {
+    "topic": "Recursion",
+    "algorithm": "Factorial",
+    "difficulty": "Easy",
+    "question": "How is factorial(n) typically defined recursively?",
+    "options": [
+      "factorial(n) = n * factorial(n-1), with factorial(0) = 1",
+      "factorial(n) = n + factorial(n-1)",
+      "factorial(n) = factorial(n-1) / n",
+      "factorial(n) = n * n"
+    ],
+    "answer": "factorial(n) = n * factorial(n-1), with factorial(0) = 1",
+    "explanation": "This directly mirrors the mathematical definition and terminates at the base case factorial(0) = 1.",
+    "hints": {
+      "easy": "Consider how the factorial of a number relates to the factorial of the number just below it. What should happen when you reach zero?",
+      "moderate": "Multiply n by the factorial of (n-1), stopping when n reaches 0 or 1.",
+      "hard": "Think about how n! relates to (n-1)!."
+    },
+    "id": 2055
+  },
+  {
+    "topic": "Recursion",
+    "algorithm": "Memoization",
+    "difficulty": "Moderate",
+    "question": "Why is naive recursive Fibonacci exponential, and how do you fix it?",
+    "options": [
+      "It recomputes overlapping subproblems; memoization caches results",
+      "It uses too many base cases",
+      "It only works for even numbers",
+      "It requires sorting first"
+    ],
+    "answer": "It recomputes overlapping subproblems; memoization caches results",
+    "explanation": "Without caching, fib(n-2) gets recomputed many times across different branches of the recursion tree.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Store previously computed results in a hash map or array, and return the cached value instead of recomputing.",
+      "hard": "Think about how many times fib(2) gets recalculated inside a naive call to fib(6)."
+    },
+    "id": 2056
+  },
+  {
+    "topic": "Recursion",
+    "algorithm": "Backtracking",
+    "difficulty": "Moderate",
+    "question": "What is the core idea behind backtracking algorithms?",
+    "options": [
+      "Try a choice, recurse, and undo the choice if it doesn't lead to a solution",
+      "Always choose the largest option",
+      "Never revisit a previous choice",
+      "Use a queue to explore choices in order"
+    ],
+    "answer": "Try a choice, recurse, and undo the choice if it doesn't lead to a solution",
+    "explanation": "Backtracking explores a decision tree, pruning branches that violate constraints, and undoing choices to try alternatives.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Make a tentative choice, recurse deeper, and if it fails, remove that choice before trying the next one.",
+      "hard": "Think about exploring options one at a time, and what you need to do if an option turns out to be wrong."
+    },
+    "id": 2057
+  },
+  {
+    "topic": "Recursion",
+    "algorithm": "Divide and Conquer",
+    "difficulty": "Hard",
+    "question": "How does the divide-and-conquer paradigm differ from simple recursion?",
+    "options": [
+      "It splits the problem into independent subproblems and combines their results",
+      "It always uses a single recursive call",
+      "It never has a base case",
+      "It only applies to sorting"
+    ],
+    "answer": "It splits the problem into independent subproblems and combines their results",
+    "explanation": "Divide-and-conquer explicitly breaks the input into parts (like merge sort's halves) and merges solved subresults.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Split the problem into smaller independent pieces, solve each recursively, then combine the results.",
+      "hard": "Think about how merge sort splits an array and later merges two sorted halves."
+    },
+    "id": 2058
+  },
+  {
+    "topic": "Recursion",
+    "algorithm": "Tail Recursion",
+    "difficulty": "Hard",
+    "question": "What makes a recursive function 'tail recursive,' and why does it matter?",
+    "options": [
+      "The recursive call is the last operation, allowing some compilers to optimize stack usage",
+      "It always returns void",
+      "It never has parameters",
+      "It must be iterative internally"
+    ],
+    "answer": "The recursive call is the last operation, allowing some compilers to optimize stack usage",
+    "explanation": "When the recursive call is the final action, some languages/compilers can reuse the current stack frame instead of growing the call stack.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Structure the function so the recursive call is the very last thing executed, with no pending work afterward.",
+      "hard": "Think about whether anything needs to happen after the recursive call returns."
+    },
+    "id": 2059
+  },
+  {
+    "topic": "Dynamic Programming",
+    "algorithm": "Fibonacci",
+    "difficulty": "Easy",
+    "question": "What are the two defining properties a problem needs to be solved with DP?",
+    "options": [
+      "Overlapping subproblems and optimal substructure",
+      "Only overlapping subproblems",
+      "Only a recursive definition",
+      "It must involve sorting"
+    ],
+    "answer": "Overlapping subproblems and optimal substructure",
+    "explanation": "DP works when the same subproblems recur (overlapping) and the optimal answer builds from optimal subanswers (optimal substructure).",
+    "hints": {
+      "easy": "Think about whether solving the problem for smaller inputs gives you pieces you can reuse for the larger input, and whether those smaller versions repeat often enough that caching would help.",
+      "moderate": "Check if the recursive solution recomputes the same smaller inputs repeatedly, and if the final answer is built from optimal smaller answers.",
+      "hard": "Think about whether smaller versions of the problem repeat, and whether the best overall answer uses the best sub-answers."
+    },
+    "id": 2060
+  },
+  {
+    "topic": "Dynamic Programming",
+    "algorithm": "Climbing Stairs",
+    "difficulty": "Easy",
+    "question": "If you can climb 1 or 2 stairs at a time, how many distinct ways are there to reach step n?",
+    "options": [
+      "It follows the Fibonacci sequence: ways(n) = ways(n-1) + ways(n-2)",
+      "It's always 2^n",
+      "It equals n factorial",
+      "It equals n squared"
+    ],
+    "answer": "It follows the Fibonacci sequence: ways(n) = ways(n-1) + ways(n-2)",
+    "explanation": "The last step taken was either a 1-step or 2-step, so total ways combine the ways to reach the two prior steps.",
+    "hints": {
+      "easy": "Consider the final move that lands you on step n — it was either a single step from n-1 or a double step from n-2. Add the ways to reach each of those.",
+      "moderate": "The number of ways to reach step n equals the ways to reach step n-1 plus the ways to reach step n-2.",
+      "hard": "Think about the very last move you'd make to land exactly on step n."
+    },
+    "id": 2061
+  },
+  {
+    "topic": "Dynamic Programming",
+    "algorithm": "Knapsack",
+    "difficulty": "Moderate",
+    "question": "In the 0/1 Knapsack problem, what does each DP state typically represent?",
+    "options": [
+      "The best value achievable using the first i items within a weight capacity w",
+      "The total number of items available",
+      "The sorted order of item values",
+      "The average value per item"
+    ],
+    "answer": "The best value achievable using the first i items within a weight capacity w",
+    "explanation": "This 2D state (item index, remaining capacity) captures all information needed to decide include/exclude at each step.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Build a table where dp[i][w] is the max value using the first i items with capacity w, deciding to include or skip each item.",
+      "hard": "Think about what two pieces of information change as you decide, item by item, whether to include it."
+    },
+    "id": 2062
+  },
+  {
+    "topic": "Dynamic Programming",
+    "algorithm": "Longest Increasing Subsequence",
+    "difficulty": "Moderate",
+    "question": "What's an O(n log n) approach to find the Longest Increasing Subsequence?",
+    "options": [
+      "Maintain a list of smallest tail values using binary search to place each element",
+      "Check every subsequence combination",
+      "Sort the array first",
+      "Use a single pass without any auxiliary structure"
+    ],
+    "answer": "Maintain a list of smallest tail values using binary search to place each element",
+    "explanation": "Binary search finds where each new element fits among current subsequence tails, updating in O(log n) per element.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Keep an array of the smallest tail value for each achievable subsequence length, and binary search to update it as you scan.",
+      "hard": "Think about tracking, for each possible subsequence length, the smallest possible ending value."
+    },
+    "id": 2063
+  },
+  {
+    "topic": "Dynamic Programming",
+    "algorithm": "Edit Distance",
+    "difficulty": "Hard",
+    "question": "How is edit distance (Levenshtein distance) between two strings computed with DP?",
+    "options": [
+      "A 2D table where each cell considers insert, delete, or replace operations",
+      "A single pass comparing characters one by one",
+      "Sorting both strings and comparing",
+      "Counting differing characters only"
+    ],
+    "answer": "A 2D table where each cell considers insert, delete, or replace operations",
+    "explanation": "Each cell dp[i][j] takes the minimum of three operations applied to smaller prefixes, building up the full answer.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Build a table where dp[i][j] is the min edits to convert the first i characters of one string to the first j of the other.",
+      "hard": "Think about the three operations you could apply at each mismatched character: insert, delete, or replace."
+    },
+    "id": 2064
+  },
+  {
+    "topic": "Dynamic Programming",
+    "algorithm": "Matrix Chain / Interval DP",
+    "difficulty": "Hard",
+    "question": "What's the general strategy for interval DP problems like matrix chain multiplication?",
+    "options": [
+      "Try every split point within a range and combine the best results from both sides",
+      "Always split the interval exactly in half",
+      "Use a greedy leftmost split",
+      "Sort the intervals first"
+    ],
+    "answer": "Try every split point within a range and combine the best results from both sides",
+    "explanation": "Interval DP considers every possible partition point, combining precomputed answers for smaller subintervals.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "For each subrange, try every split point, combining the optimal cost of the left and right parts plus the merge cost.",
+      "hard": "Think about trying each possible place to 'cut' the range in two, and reusing answers for the pieces."
+    },
+    "id": 2065
+  },
+  {
+    "topic": "Sorting",
+    "algorithm": "Comparison Sorts",
+    "difficulty": "Easy",
+    "question": "Which sorting algorithm has the best average-case time complexity among common comparison sorts?",
+    "options": [
+      "Quick sort or merge sort, both O(n log n) on average",
+      "Bubble sort, O(n log n)",
+      "Selection sort, O(n)",
+      "Insertion sort, O(1)"
+    ],
+    "answer": "Quick sort or merge sort, both O(n log n) on average",
+    "explanation": "Comparison-based sorting has a theoretical lower bound of O(n log n), which quick sort and merge sort achieve on average.",
+    "hints": {
+      "easy": "Think about the fact that comparing two elements can only tell you their relative order, and there's a mathematical limit to how few comparisons can sort n items. Quick sort and merge sort both hit that limit on average.",
+      "moderate": "Recall that no comparison-based sort can beat O(n log n) on average; quick sort and merge sort reach this bound.",
+      "hard": "Think about how many comparisons are fundamentally needed to sort n items."
+    },
+    "id": 2066
+  },
+  {
+    "topic": "Sorting",
+    "algorithm": "Stability",
+    "difficulty": "Easy",
+    "question": "What does it mean for a sorting algorithm to be 'stable'?",
+    "options": [
+      "Equal elements retain their original relative order after sorting",
+      "The algorithm never crashes",
+      "It always runs in O(n log n)",
+      "It sorts in place without extra memory"
+    ],
+    "answer": "Equal elements retain their original relative order after sorting",
+    "explanation": "Stability matters when sorting by one key but needing to preserve order from a prior sort on another key.",
+    "hints": {
+      "easy": "Consider two records with the same sort key. A stable sort keeps them in the same relative order they had before sorting; an unstable sort might swap them. This matters when sorting by multiple criteria in stages.",
+      "moderate": "Check whether, among elements that compare equal, the algorithm preserves the order they appeared in originally.",
+      "hard": "Think about two elements with equal keys — does their original order matter after sorting?"
+    },
+    "id": 2067
+  },
+  {
+    "topic": "Sorting",
+    "algorithm": "Merge Sort",
+    "difficulty": "Moderate",
+    "question": "Why does merge sort guarantee O(n log n) even in the worst case, unlike quick sort?",
+    "options": [
+      "It always splits the array evenly, regardless of input order",
+      "It uses randomization to avoid bad splits",
+      "It only works on already-partially-sorted data",
+      "It avoids recursion entirely"
+    ],
+    "answer": "It always splits the array evenly, regardless of input order",
+    "explanation": "Merge sort's split point is always the midpoint, so the recursion depth is always log n regardless of data order.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Merge sort always divides the array exactly in half by position, not by value, so its performance doesn't depend on input order.",
+      "hard": "Think about whether the way the array is split depends on the actual values in it."
+    },
+    "id": 2068
+  },
+  {
+    "topic": "Sorting",
+    "algorithm": "Quick Sort",
+    "difficulty": "Moderate",
+    "question": "What causes quick sort's worst-case O(n^2) behavior, and how is it usually mitigated?",
+    "options": [
+      "Consistently poor pivot choices; mitigated with randomized or median-of-three pivots",
+      "Using too much extra memory",
+      "Sorting already-sorted arrays is always O(n^2) with no fix",
+      "Using recursion instead of loops"
+    ],
+    "answer": "Consistently poor pivot choices; mitigated with randomized or median-of-three pivots",
+    "explanation": "If the pivot is always the smallest or largest element, partitions become unbalanced, degrading to O(n^2).",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Randomize the pivot choice, or use the median of a few sampled elements, to avoid consistently unbalanced partitions.",
+      "hard": "Think about what happens if the chosen pivot is always the smallest or largest remaining element."
+    },
+    "id": 2069
+  },
+  {
+    "topic": "Sorting",
+    "algorithm": "Counting Sort",
+    "difficulty": "Hard",
+    "question": "When is counting sort a better choice than a comparison-based sort?",
+    "options": [
+      "When the range of integer values is small relative to n, giving O(n+k) time",
+      "Whenever the array contains negative numbers",
+      "Whenever the array is already sorted",
+      "Only for strings, never for numbers"
+    ],
+    "answer": "When the range of integer values is small relative to n, giving O(n+k) time",
+    "explanation": "Counting sort avoids comparisons entirely by counting occurrences, but needs O(k) extra space for the value range k.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Count occurrences of each value in an auxiliary array, then reconstruct the sorted output from those counts.",
+      "hard": "Think about what happens to counting sort's memory usage if the value range is huge compared to n."
+    },
+    "id": 2070
+  },
+  {
+    "topic": "Sorting",
+    "algorithm": "External Sort",
+    "difficulty": "Hard",
+    "question": "How do you sort a dataset far too large to fit in memory?",
+    "options": [
+      "External merge sort: sort chunks on disk, then merge them",
+      "Load it all into a hash map",
+      "Use quick sort with a bigger stack",
+      "It's impossible without more RAM"
+    ],
+    "answer": "External merge sort: sort chunks on disk, then merge them",
+    "explanation": "Sorting manageable chunks in memory, writing them to disk, then k-way merging keeps memory usage bounded.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Sort chunks that fit in memory individually, write each sorted chunk to disk, then merge the sorted chunks together.",
+      "hard": "Think about breaking the huge dataset into pieces that do fit in memory."
+    },
+    "id": 2071
+  },
+  {
+    "topic": "Searching",
+    "algorithm": "Binary Search",
+    "difficulty": "Easy",
+    "question": "What is the time complexity of binary search on a sorted array of n elements?",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n log n)",
+      "O(1)"
+    ],
+    "answer": "O(log n)",
+    "explanation": "Each comparison eliminates half the remaining search space, so at most log2(n) comparisons are needed.",
+    "hints": {
+      "easy": "Consider what happens each time you compare the target to the middle element — you can throw away half the remaining elements. How many times can you halve n before reaching a single element?",
+      "moderate": "Each step compares the middle element and discards half the array, halving the search space every time.",
+      "hard": "Think about how much of the array you can eliminate with a single comparison."
+    },
+    "id": 2072
+  },
+  {
+    "topic": "Searching",
+    "algorithm": "Binary Search Precondition",
+    "difficulty": "Easy",
+    "question": "What precondition must hold for binary search to work correctly?",
+    "options": [
+      "The array must be sorted",
+      "The array must have unique elements",
+      "The array must have an even length",
+      "The array must contain only positive numbers"
+    ],
+    "answer": "The array must be sorted",
+    "explanation": "Binary search relies on ordering to decide which half to discard; an unsorted array breaks that logic.",
+    "hints": {
+      "easy": "Consider what binary search actually relies on to decide which half of the array to eliminate. Without that ordering, the comparison at the midpoint tells you nothing useful.",
+      "moderate": "Binary search compares the target to the middle and discards a half — this only works if the array is ordered.",
+      "hard": "Think about how binary search decides whether to go left or right at each step."
+    },
+    "id": 2073
+  },
+  {
+    "topic": "Searching",
+    "algorithm": "Search in Rotated Array",
+    "difficulty": "Moderate",
+    "question": "How do you search efficiently in a rotated sorted array?",
+    "options": [
+      "Modified binary search that identifies which half is properly sorted",
+      "Linear scan is the only option",
+      "Sort the array again first",
+      "Binary search doesn't work here at all"
+    ],
+    "answer": "Modified binary search that identifies which half is properly sorted",
+    "explanation": "At each step, one half of the array around the midpoint is guaranteed to be normally sorted, letting you decide where to search.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "At each step, check which half is properly sorted, then decide if the target lies within that sorted half.",
+      "hard": "Think about which half of the array (left of mid or right of mid) must still be in normal sorted order."
+    },
+    "id": 2074
+  },
+  {
+    "topic": "Searching",
+    "algorithm": "Binary Search on Answer",
+    "difficulty": "Moderate",
+    "question": "What is 'binary search on the answer' used for?",
+    "options": [
+      "Searching over a range of possible answer values when the feasibility is monotonic",
+      "Only searching sorted arrays",
+      "Searching unsorted data",
+      "Searching linked lists"
+    ],
+    "answer": "Searching over a range of possible answer values when the feasibility is monotonic",
+    "explanation": "If 'can we achieve X?' becomes easier or harder monotonically as X increases, you can binary search over X itself.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Binary search over possible answer values, using a feasibility check function to decide which half to keep.",
+      "hard": "Think about a yes/no question that gets easier to satisfy as a numeric parameter increases (or decreases)."
+    },
+    "id": 2075
+  },
+  {
+    "topic": "Searching",
+    "algorithm": "Median of Two Sorted Arrays",
+    "difficulty": "Hard",
+    "question": "What's the key idea behind finding the median of two sorted arrays in O(log(min(m,n)))?",
+    "options": [
+      "Binary search for a correct partition point between the two arrays",
+      "Merge both arrays fully, then find the middle",
+      "Sort both arrays together",
+      "Use a hash map of values"
+    ],
+    "answer": "Binary search for a correct partition point between the two arrays",
+    "explanation": "Binary searching the smaller array for a partition where left-side max <= right-side min avoids a full O(m+n) merge.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Binary search a partition index in the smaller array, and derive the matching partition in the other array to check the median condition.",
+      "hard": "Think about splitting both arrays into left and right halves such that all left elements are smaller than all right elements."
+    },
+    "id": 2076
+  },
+  {
+    "topic": "Searching",
+    "algorithm": "Ternary Search",
+    "difficulty": "Hard",
+    "question": "When is ternary search preferred over binary search?",
+    "options": [
+      "When searching for an extremum (max/min) of a unimodal function",
+      "Whenever the array is sorted",
+      "When the array has duplicate values",
+      "Never — binary search is always better"
+    ],
+    "answer": "When searching for an extremum (max/min) of a unimodal function",
+    "explanation": "Ternary search splits the range into three parts to converge on a peak or valley of a unimodal function, which binary search's equality comparisons can't do.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Divide the range into three parts, and use the function's behavior at the two dividing points to discard a third of the range.",
+      "hard": "Think about searching for a maximum point rather than a specific value."
+    },
+    "id": 2077
+  },
+  {
+    "topic": "Greedy Algorithms",
+    "algorithm": "Coin Change (Greedy)",
+    "difficulty": "Easy",
+    "question": "When does a greedy approach correctly solve the coin change (minimum coins) problem?",
+    "options": [
+      "Only when the coin denominations have a specific canonical structure (like standard currency)",
+      "Always, for any set of denominations",
+      "Never, DP is always required",
+      "Only for a single coin denomination"
+    ],
+    "answer": "Only when the coin denominations have a specific canonical structure (like standard currency)",
+    "explanation": "Greedy fails for arbitrary denominations (e.g. coins of 1, 3, 4 for target 6); DP guarantees correctness in general.",
+    "hints": {
+      "easy": "Think about whether always taking the biggest available piece is guaranteed to leave the best possible remainder. Try a small example with unusual denominations to see if it breaks.",
+      "moderate": "Try denominations like {1, 3, 4} for a target of 6 — greedy picks 4+1+1 (3 coins) instead of the optimal 3+3 (2 coins).",
+      "hard": "Think of a denomination set where always picking the largest coin first doesn't give the fewest coins."
+    },
+    "id": 2078
+  },
+  {
+    "topic": "Greedy Algorithms",
+    "algorithm": "Activity Selection",
+    "difficulty": "Easy",
+    "question": "What greedy strategy maximizes the number of non-overlapping activities you can schedule?",
+    "options": [
+      "Always pick the activity with the earliest finish time next",
+      "Always pick the longest activity first",
+      "Always pick the activity that starts earliest",
+      "Pick activities randomly and hope for the best"
+    ],
+    "answer": "Always pick the activity with the earliest finish time next",
+    "explanation": "Choosing the earliest finish time leaves the most room for future activities, which is provably optimal here.",
+    "hints": {
+      "easy": "Consider sorting all activities by when they end, not when they start. Picking the one that finishes soonest each time leaves the most room for everything else.",
+      "moderate": "Sort activities by finish time, and greedily pick each one that starts after the previously selected activity ends.",
+      "hard": "Think about which choice leaves the most remaining time for other activities."
+    },
+    "id": 2079
+  },
+  {
+    "topic": "Greedy Algorithms",
+    "algorithm": "Huffman Coding",
+    "difficulty": "Moderate",
+    "question": "What greedy principle underlies Huffman coding for data compression?",
+    "options": [
+      "Repeatedly merge the two least frequent nodes into a new combined node",
+      "Always merge the two most frequent nodes",
+      "Assign equal-length codes to every symbol",
+      "Sort symbols alphabetically and assign codes"
+    ],
+    "answer": "Repeatedly merge the two least frequent nodes into a new combined node",
+    "explanation": "Merging the least frequent symbols first ensures rare symbols end up deepest in the tree (longer codes) and frequent ones shallow (shorter codes).",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Use a min-heap; repeatedly extract the two smallest-frequency nodes, merge them, and reinsert the combined node.",
+      "hard": "Think about which symbols should get the shortest codes — the most frequent or the least frequent ones?"
+    },
+    "id": 2080
+  },
+  {
+    "topic": "Greedy Algorithms",
+    "algorithm": "Interval Scheduling",
+    "difficulty": "Moderate",
+    "question": "What's the greedy approach to find the minimum number of intervals to remove so the rest don't overlap?",
+    "options": [
+      "Sort by end time and greedily keep non-overlapping intervals, removing the rest",
+      "Sort by start time only",
+      "Remove the longest interval each time",
+      "Remove intervals randomly until none overlap"
+    ],
+    "answer": "Sort by end time and greedily keep non-overlapping intervals, removing the rest",
+    "explanation": "This is the same idea as activity selection: keeping the earliest-finishing valid interval maximizes what you can keep.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Sort intervals by end time; keep an interval if it starts after the last kept interval ends, otherwise count it as removed.",
+      "hard": "Think about which interval to keep when two overlap — the one that frees up time soonest."
+    },
+    "id": 2081
+  },
+  {
+    "topic": "Greedy Algorithms",
+    "algorithm": "Fractional Knapsack",
+    "difficulty": "Hard",
+    "question": "Why does a greedy approach work for the Fractional Knapsack problem but not the 0/1 version?",
+    "options": [
+      "Items can be split, so always taking the highest value-to-weight ratio first is always optimal",
+      "Greedy never actually works for any knapsack variant",
+      "0/1 Knapsack is easier, so greedy applies there instead",
+      "Fractional knapsack has fewer items"
+    ],
+    "answer": "Items can be split, so always taking the highest value-to-weight ratio first is always optimal",
+    "explanation": "Since you can take fractions, filling with the best ratio first never 'wastes' capacity the way indivisible items can in 0/1 Knapsack.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Sort items by value-to-weight ratio, and greedily fill the knapsack, taking a fraction of the last item if it doesn't fully fit.",
+      "hard": "Think about what divisibility of items allows you to do that you can't do with all-or-nothing items."
+    },
+    "id": 2082
+  },
+  {
+    "topic": "Greedy Algorithms",
+    "algorithm": "Job Sequencing",
+    "difficulty": "Hard",
+    "question": "In job sequencing with deadlines to maximize profit, what's the greedy strategy?",
+    "options": [
+      "Sort jobs by profit descending, and schedule each as late as possible before its deadline",
+      "Sort jobs by deadline ascending only",
+      "Always pick the job with the earliest deadline first",
+      "Schedule jobs in the order they're given"
+    ],
+    "answer": "Sort jobs by profit descending, and schedule each as late as possible before its deadline",
+    "explanation": "Prioritizing high-profit jobs first, and slotting each as late as its deadline allows, leaves earlier slots open for other jobs.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Process jobs in order of decreasing profit; for each, find the latest available free slot at or before its deadline.",
+      "hard": "Think about which jobs matter most to fit in, and how scheduling them late preserves flexibility."
+    },
+    "id": 2083
+  },
+  {
+    "topic": "Two Pointers",
+    "algorithm": "Basics",
+    "difficulty": "Easy",
+    "question": "What is the main benefit of the two-pointer technique over nested loops?",
+    "options": [
+      "It often reduces O(n^2) brute force to O(n)",
+      "It always uses less memory than any other technique",
+      "It only works on strings",
+      "It removes the need for any comparisons"
+    ],
+    "answer": "It often reduces O(n^2) brute force to O(n)",
+    "explanation": "By moving two pointers based on a condition instead of checking every pair, you avoid redundant comparisons.",
+    "hints": {
+      "easy": "Think about how a nested loop checks every possible pair, which takes quadratic time. Two pointers instead move through the data together, each pointer moving at most n times total, giving a linear pass.",
+      "moderate": "Two pointers move through the data once, together covering the array in linear time instead of quadratic.",
+      "hard": "Think about how many total steps two pointers take across the whole array, compared to checking every pair."
+    },
+    "id": 2084
+  },
+  {
+    "topic": "Two Pointers",
+    "algorithm": "Remove Duplicates",
+    "difficulty": "Easy",
+    "question": "How do you remove duplicates from a sorted array in place using two pointers?",
+    "options": [
+      "A slow pointer marks the next unique position; a fast pointer scans ahead",
+      "Use a hash set and rebuild the array",
+      "Sort the array again",
+      "Reverse the array first"
+    ],
+    "answer": "A slow pointer marks the next unique position; a fast pointer scans ahead",
+    "explanation": "The slow pointer only advances when a new unique value is found by the fast pointer, compacting the array in place.",
+    "hints": {
+      "easy": "Consider one pointer that scans the whole array, and a second pointer that only advances when a genuinely new value is found. This compacts unique values to the front.",
+      "moderate": "Move the fast pointer through the array; whenever it finds a value different from the last unique one, advance the slow pointer and copy it there.",
+      "hard": "Think about which pointer should move every step, and which should only move when something new is found."
+    },
+    "id": 2085
+  },
+  {
+    "topic": "Two Pointers",
+    "algorithm": "Container With Most Water",
+    "difficulty": "Moderate",
+    "question": "In the 'container with most water' problem, why move the pointer at the shorter line?",
+    "options": [
+      "The shorter line limits the area, so moving it is the only way area might improve",
+      "Moving either pointer gives identical results",
+      "You should always move the left pointer",
+      "You should move both pointers together always"
+    ],
+    "answer": "The shorter line limits the area, so moving it is the only way area might improve",
+    "explanation": "Area is bounded by the shorter line; keeping it and moving the taller one can only shrink the width without raising the limiting height.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Since the shorter line caps the height, move that pointer inward — moving the taller one only reduces width for no height gain.",
+      "hard": "Think about which of the two lines is limiting the current area, and whether moving the other one could ever help."
+    },
+    "id": 2086
+  },
+  {
+    "topic": "Two Pointers",
+    "algorithm": "Three Sum",
+    "difficulty": "Moderate",
+    "question": "How do you extend two pointers to solve the 3Sum problem (find triplets summing to zero)?",
+    "options": [
+      "Fix one element, then use two pointers on the rest of the sorted array",
+      "Use three independent nested loops only",
+      "Use two pointers without fixing any element",
+      "Sort and pick the first three elements"
+    ],
+    "answer": "Fix one element, then use two pointers on the rest of the sorted array",
+    "explanation": "Fixing the first number reduces the problem to 2Sum on the remaining sorted subarray, solvable with two pointers.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Sort the array, fix each element in turn, and use two pointers on the remainder to find pairs that complete the triplet.",
+      "hard": "Think about reducing the three-number problem down to a two-number problem you already know how to solve."
+    },
+    "id": 2087
+  },
+  {
+    "topic": "Two Pointers",
+    "algorithm": "Trapping Rain Water",
+    "difficulty": "Hard",
+    "question": "What's the two-pointer insight for the 'trapping rain water' problem?",
+    "options": [
+      "Water trapped at each position depends on the smaller of the max height seen from either side",
+      "Only the tallest bar in the array matters",
+      "Water trapped equals the average height of all bars",
+      "Sort the bars first, then compute directly"
+    ],
+    "answer": "Water trapped at each position depends on the smaller of the max height seen from either side",
+    "explanation": "Tracking running max-from-left and max-from-right lets two pointers compute trapped water in one pass without extra arrays.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Move two pointers inward, tracking the max height seen so far from each side, and add trapped water based on the smaller max.",
+      "hard": "Think about what actually limits how much water can sit above a given bar — the shorter of the two surrounding walls."
+    },
+    "id": 2088
+  },
+  {
+    "topic": "Two Pointers",
+    "algorithm": "Merge In-Place",
+    "difficulty": "Hard",
+    "question": "How do you merge two sorted arrays in place when one has enough trailing space for both?",
+    "options": [
+      "Fill from the back using pointers starting at the end of each array",
+      "Fill from the front, shifting elements repeatedly",
+      "Concatenate then sort with quicksort",
+      "Copy into a new array and return that instead"
+    ],
+    "answer": "Fill from the back using pointers starting at the end of each array",
+    "explanation": "Filling from the largest values backward avoids overwriting elements in the array with spare space before they're read.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Start pointers at the last valid elements of both arrays and a third pointer at the very end of the combined space, placing the largest remaining value each step.",
+      "hard": "Think about why filling from the front would overwrite values you still need to read."
+    },
+    "id": 2089
+  },
+  {
+    "topic": "Sliding Window",
+    "algorithm": "Fixed Size",
+    "difficulty": "Easy",
+    "question": "What's the efficient way to find the maximum sum of any k consecutive elements in an array?",
+    "options": [
+      "Slide a window of size k, adding the new element and removing the old one",
+      "Recompute the sum for every window from scratch",
+      "Sort the array first",
+      "Use recursion without any window tracking"
+    ],
+    "answer": "Slide a window of size k, adding the new element and removing the old one",
+    "explanation": "Updating the sum incrementally as the window slides avoids recomputation, giving O(n) instead of O(n*k).",
+    "hints": {
+      "easy": "Think about computing the sum of the very first window directly. For every window after that, only one element leaves and one enters — you can update the sum instead of recalculating it from scratch.",
+      "moderate": "Keep a running sum; when the window slides forward, subtract the element leaving and add the element entering.",
+      "hard": "Think about what changes between one window of size k and the very next one."
+    },
+    "id": 2090
+  },
+  {
+    "topic": "Sliding Window",
+    "algorithm": "Fixed Size Basics",
+    "difficulty": "Easy",
+    "question": "Which scenario is a good fit for the sliding window technique?",
+    "options": [
+      "Finding a property (sum, max, count) over every contiguous subarray of a given size",
+      "Finding the shortest path in a graph",
+      "Sorting an unsorted array",
+      "Searching in a sorted array for a single value"
+    ],
+    "answer": "Finding a property (sum, max, count) over every contiguous subarray of a given size",
+    "explanation": "Sliding window is built for contiguous-range problems where the window can be updated incrementally.",
+    "hints": {
+      "easy": "Consider what kinds of problems mention a contiguous range — subarrays or substrings. If you can update your answer incrementally as the range shifts by one position, sliding window likely applies.",
+      "moderate": "Look for problems asking about contiguous ranges of a fixed or variable size, where adding/removing one element updates the answer.",
+      "hard": "Think about problems involving 'contiguous' or 'subarray' or 'substring' — these are strong hints."
+    },
+    "id": 2091
+  },
+  {
+    "topic": "Sliding Window",
+    "algorithm": "Variable Size",
+    "difficulty": "Moderate",
+    "question": "How do you find the smallest subarray with a sum greater than or equal to a target?",
+    "options": [
+      "A variable-size sliding window that expands and shrinks based on the current sum",
+      "A fixed-size window only",
+      "Binary search on the array values",
+      "Sort the array first"
+    ],
+    "answer": "A variable-size sliding window that expands and shrinks based on the current sum",
+    "explanation": "Expanding the window grows the sum; shrinking from the left once the target is met finds the minimal valid window.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Expand the right edge until the sum meets the target, then shrink from the left while the sum still meets it, tracking the minimum length.",
+      "hard": "Think about growing the window until it satisfies the condition, then shrinking it as much as possible while it still does."
+    },
+    "id": 2092
+  },
+  {
+    "topic": "Sliding Window",
+    "algorithm": "Anagram Search",
+    "difficulty": "Moderate",
+    "question": "How do you find all starting indices of an anagram of a pattern within a larger string?",
+    "options": [
+      "A fixed-size sliding window with a character frequency comparison",
+      "Check every substring individually with sorting",
+      "Use a hash set of unique characters only",
+      "Reverse the string and search"
+    ],
+    "answer": "A fixed-size sliding window with a character frequency comparison",
+    "explanation": "A window the size of the pattern, with a running frequency count, lets you check for a match in O(1) per slide.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Slide a window equal to the pattern's length, maintaining a character count that you compare (or diff) against the pattern's count.",
+      "hard": "Think about a window that's always the same size as the pattern, and what you'd need to compare at each position."
+    },
+    "id": 2093
+  },
+  {
+    "topic": "Sliding Window",
+    "algorithm": "Minimum Window Substring",
+    "difficulty": "Hard",
+    "question": "What's the strategy behind the 'minimum window substring' problem?",
+    "options": [
+      "Expand the window until it contains all required characters, then shrink from the left while it still does",
+      "Only expand the window, never shrink it",
+      "Check every possible substring directly",
+      "Sort the characters of the target string first"
+    ],
+    "answer": "Expand the window until it contains all required characters, then shrink from the left while it still does",
+    "explanation": "This two-phase expand/contract pattern finds the smallest valid window while tracking counts of required characters.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Track how many required characters are currently satisfied; expand right to satisfy them all, then shrink left while still valid, recording the smallest window.",
+      "hard": "Think about first finding any valid window, then squeezing it down to the smallest one that still works."
+    },
+    "id": 2094
+  },
+  {
+    "topic": "Sliding Window",
+    "algorithm": "At Most K Distinct",
+    "difficulty": "Hard",
+    "question": "How do you find the longest substring with at most K distinct characters?",
+    "options": [
+      "A sliding window with a frequency map, shrinking when distinct count exceeds K",
+      "A fixed window of size K only",
+      "Sort the string and count characters",
+      "Use recursion checking every substring"
+    ],
+    "answer": "A sliding window with a frequency map, shrinking when distinct count exceeds K",
+    "explanation": "Tracking distinct character counts in the current window lets you shrink precisely when the constraint is violated.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Expand the window, updating a frequency map; whenever distinct characters exceed K, shrink from the left until it's valid again.",
+      "hard": "Think about what should trigger shrinking the window from the left — the count of distinct characters exceeding K."
+    },
+    "id": 2095
+  },
+  {
+    "topic": "Bit Manipulation",
+    "algorithm": "Basics",
+    "difficulty": "Easy",
+    "question": "How do you check if a given integer is a power of two using bit manipulation?",
+    "options": [
+      "Check if n > 0 and (n & (n-1)) == 0",
+      "Check if n is divisible by 2 repeatedly using a loop only",
+      "Check if n % 2 == 0",
+      "Convert to binary string and count characters"
+    ],
+    "answer": "Check if n > 0 and (n & (n-1)) == 0",
+    "explanation": "A power of two has exactly one set bit; subtracting 1 flips all bits after that one, so AND-ing gives zero.",
+    "hints": {
+      "easy": "Think about the binary form of numbers like 8 (1000) versus 6 (0110). A power of two has exactly one set bit. Subtracting one from it flips every bit after that one — see what happens when you AND the two together.",
+      "moderate": "A power of two in binary has exactly one 1 bit; n & (n-1) clears the lowest set bit, so the result is 0 only for powers of two.",
+      "hard": "Think about what the binary representation of a power of two looks like — how many 1 bits does it have?"
+    },
+    "id": 2096
+  },
+  {
+    "topic": "Bit Manipulation",
+    "algorithm": "XOR Trick",
+    "difficulty": "Easy",
+    "question": "How do you find the single number that appears once while every other number appears twice in an array?",
+    "options": [
+      "XOR all the numbers together; duplicates cancel out",
+      "Sum all numbers and divide by count",
+      "Use a hash set and check membership",
+      "Sort the array and compare adjacent pairs"
+    ],
+    "answer": "XOR all the numbers together; duplicates cancel out",
+    "explanation": "XOR-ing a number with itself yields 0, so all pairs cancel, leaving only the number that appears once.",
+    "hints": {
+      "easy": "Consider what XOR-ing any number with itself gives you: zero. If every number appears exactly twice except one, XOR-ing the whole array together cancels every pair, leaving just the odd one out.",
+      "moderate": "XOR every element together; since a XOR a = 0, all duplicate pairs vanish, leaving the unique number.",
+      "hard": "Think about what happens when you XOR a number with itself."
+    },
+    "id": 2097
+  },
+  {
+    "topic": "Bit Manipulation",
+    "algorithm": "Counting Bits",
+    "difficulty": "Moderate",
+    "question": "What's an efficient way to count the number of 1 bits (set bits) in an integer?",
+    "options": [
+      "Brian Kernighan's algorithm: repeatedly clear the lowest set bit with n & (n-1)",
+      "Convert to a string and count '1' characters only",
+      "Divide by 2 in a loop counting remainders manually without bit ops",
+      "Always assume 32 bits and check each one with a loop only"
+    ],
+    "answer": "Brian Kernighan's algorithm: repeatedly clear the lowest set bit with n & (n-1)",
+    "explanation": "This runs in O(number of set bits) rather than O(total bit width), since it skips over 0 bits entirely.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Repeatedly apply n = n & (n-1), counting how many times you can do this before n becomes 0.",
+      "hard": "Think about a trick that removes exactly one set bit per operation, rather than checking every bit position."
+    },
+    "id": 2098
+  },
+  {
+    "topic": "Bit Manipulation",
+    "algorithm": "Bitmasking",
+    "difficulty": "Moderate",
+    "question": "How is a bitmask typically used to represent subsets in combinatorial problems?",
+    "options": [
+      "Each bit position represents whether an element is included in the subset",
+      "Each bit represents the subset's total sum",
+      "Bitmasks only work for subsets of size 2",
+      "Bitmasks require sorting the elements first"
+    ],
+    "answer": "Each bit position represents whether an element is included in the subset",
+    "explanation": "An n-bit integer can represent all 2^n subsets of an n-element set, with bit i indicating inclusion of element i.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Use bit i of an integer to represent whether element i is included; iterate from 0 to 2^n - 1 to enumerate all subsets.",
+      "hard": "Think about representing a yes/no decision for each element using a single bit."
+    },
+    "id": 2099
+  },
+  {
+    "topic": "Bit Manipulation",
+    "algorithm": "Two Missing/Unique Numbers",
+    "difficulty": "Hard",
+    "question": "How do you find two numbers that each appear once while all others appear twice, using O(1) extra space?",
+    "options": [
+      "XOR all numbers, then use a differing bit to split numbers into two groups and XOR each group separately",
+      "Use a hash set of size n",
+      "Sort the array and scan for gaps",
+      "Sum all numbers and subtract the expected total"
+    ],
+    "answer": "XOR all numbers, then use a differing bit to split numbers into two groups and XOR each group separately",
+    "explanation": "The XOR of all numbers equals a XOR b; any set bit in that result distinguishes a and b, letting you partition and solve two single-XOR subproblems.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Find the XOR of the whole array (equal to a^b), pick any set bit in that result, and split all numbers into two groups based on that bit to isolate a and b.",
+      "hard": "Think about what a XOR of everything actually represents when two numbers are unpaired, and how one differing bit could separate them."
+    },
+    "id": 2100
+  },
+  {
+    "topic": "Bit Manipulation",
+    "algorithm": "Bitwise Tricks",
+    "difficulty": "Hard",
+    "question": "What does the expression n & (-n) isolate in a two's complement integer?",
+    "options": [
+      "The lowest set bit of n",
+      "The highest set bit of n",
+      "The total count of set bits",
+      "Whether n is negative"
+    ],
+    "answer": "The lowest set bit of n",
+    "explanation": "In two's complement, -n is the bitwise NOT of n plus 1; AND-ing with n isolates exactly the lowest set bit.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Recall that -n flips all bits of n and adds 1; AND-ing n with -n cancels everything except the lowest 1 bit.",
+      "hard": "Think about how two's complement negation flips bits, and what surviving overlap that creates with the original number."
+    },
+    "id": 2101
+  },
+  {
+    "topic": "OOP",
+    "algorithm": "Pillars",
+    "difficulty": "Easy",
+    "question": "What are the four core pillars of Object-Oriented Programming?",
+    "options": [
+      "Encapsulation, Abstraction, Inheritance, Polymorphism",
+      "Compilation, Execution, Debugging, Deployment",
+      "Classes, Objects, Methods, Variables",
+      "Stack, Heap, Queue, Array"
+    ],
+    "answer": "Encapsulation, Abstraction, Inheritance, Polymorphism",
+    "explanation": "These four concepts define how OOP models data, hides complexity, reuses behavior, and allows flexible interfaces.",
+    "hints": {
+      "easy": "Think about how object-oriented languages let you bundle data with behavior, hide internal details, reuse code across related classes, and let the same interface behave differently depending on the object.",
+      "moderate": "Recall the four commonly cited principles: bundling data (encapsulation), hiding detail (abstraction), reusing code (inheritance), and many forms (polymorphism).",
+      "hard": "Think about the standard set of principles taught alongside classes and objects."
+    },
+    "id": 2102
+  },
+  {
+    "topic": "OOP",
+    "algorithm": "Encapsulation",
+    "difficulty": "Easy",
+    "question": "What does encapsulation mean in object-oriented design?",
+    "options": [
+      "Bundling data and methods together while restricting direct access to internal state",
+      "Allowing any code to modify any object's fields directly",
+      "Creating as many classes as possible",
+      "Writing all code in a single function"
+    ],
+    "answer": "Bundling data and methods together while restricting direct access to internal state",
+    "explanation": "Encapsulation protects an object's internal state, exposing controlled access through methods (getters/setters).",
+    "hints": {
+      "easy": "Consider why a class might mark its fields as private rather than public. Think about what problems could occur if any outside code could freely change an object's internal data without any checks.",
+      "moderate": "Keep fields private and provide public methods to read or modify them in a controlled way.",
+      "hard": "Think about why private fields with public getter/setter methods are used instead of public fields."
+    },
+    "id": 2103
+  },
+  {
+    "topic": "OOP",
+    "algorithm": "Polymorphism",
+    "difficulty": "Moderate",
+    "question": "What's the difference between compile-time and runtime polymorphism?",
+    "options": [
+      "Compile-time is resolved via method overloading; runtime via method overriding and dynamic dispatch",
+      "They're the same thing with different names",
+      "Compile-time only applies to constructors",
+      "Runtime polymorphism doesn't exist in most languages"
+    ],
+    "answer": "Compile-time is resolved via method overloading; runtime via method overriding and dynamic dispatch",
+    "explanation": "Overloading is resolved by the compiler based on signatures; overriding is resolved at runtime based on the actual object type.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Overloading (same name, different parameters) is resolved at compile time; overriding (subclass redefines a method) is resolved at runtime.",
+      "hard": "Think about when the specific method to call is decided — while compiling, or while the program is actually running."
+    },
+    "id": 2104
+  },
+  {
+    "topic": "OOP",
+    "algorithm": "Abstract Classes vs Interfaces",
+    "difficulty": "Moderate",
+    "question": "What's a key difference between an abstract class and an interface?",
+    "options": [
+      "An abstract class can have state and partial implementation; an interface traditionally cannot",
+      "Interfaces can have private fields, abstract classes cannot",
+      "Abstract classes cannot have any methods at all",
+      "There is no meaningful difference"
+    ],
+    "answer": "An abstract class can have state and partial implementation; an interface traditionally cannot",
+    "explanation": "Abstract classes support fields and concrete method bodies, letting subclasses share common behavior, while interfaces traditionally define only a contract.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Use an abstract class when subclasses share common state or partial behavior; use an interface to define a pure contract multiple unrelated classes can implement.",
+      "hard": "Think about whether you need to share actual field values or partial method logic across subclasses, versus just a shared contract."
+    },
+    "id": 2105
+  },
+  {
+    "topic": "OOP",
+    "algorithm": "SOLID Principles",
+    "difficulty": "Hard",
+    "question": "What does the 'Open/Closed Principle' in SOLID design state?",
+    "options": [
+      "Classes should be open for extension but closed for modification",
+      "Classes should never be modified after creation",
+      "Every class should implement every interface",
+      "Classes should be open-source"
+    ],
+    "answer": "Classes should be open for extension but closed for modification",
+    "explanation": "This encourages extending behavior through inheritance/composition rather than editing existing, tested code.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Design classes so new behavior can be added via subclassing or composition, without altering the original class's code.",
+      "hard": "Think about why changing existing, already-tested code is riskier than adding new code that builds on it."
+    },
+    "id": 2106
+  },
+  {
+    "topic": "OOP",
+    "algorithm": "Design Patterns",
+    "difficulty": "Hard",
+    "question": "What problem does the Singleton design pattern solve, and what's a common criticism of it?",
+    "options": [
+      "Ensures a single instance globally, but often criticized for introducing hidden global state",
+      "It creates multiple instances efficiently",
+      "It's used only for database connections",
+      "It has no downsides and is always recommended"
+    ],
+    "answer": "Ensures a single instance globally, but often criticized for introducing hidden global state",
+    "explanation": "While useful for shared resources, Singletons can make testing harder and create implicit dependencies across a codebase.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider how a class can guard its own instantiation (private constructor, static accessor) to guarantee only one instance exists.",
+      "hard": "Think about what happens to testability when many parts of a program secretly depend on one shared global instance."
+    },
+    "id": 2107
+  },
+  {
+    "topic": "DBMS",
+    "algorithm": "Keys",
+    "difficulty": "Easy",
+    "question": "What is the difference between a primary key and a foreign key?",
+    "options": [
+      "A primary key uniquely identifies rows in its own table; a foreign key references a primary key in another table",
+      "They are the same concept with different names",
+      "A foreign key must always be unique within its own table",
+      "A primary key can reference another table"
+    ],
+    "answer": "A primary key uniquely identifies rows in its own table; a foreign key references a primary key in another table",
+    "explanation": "Primary keys enforce uniqueness locally; foreign keys enforce referential integrity between related tables.",
+    "hints": {
+      "easy": "Think about a table of orders and a table of customers. Each order needs to know which customer placed it — that's a reference to another table's identifier, not a unique identifier within the orders table itself.",
+      "moderate": "The primary key uniquely identifies each row in its own table; the foreign key links to the primary key of another table.",
+      "hard": "Think about which key identifies a row within its own table, versus which key points to a row in a different table."
+    },
+    "id": 2108
+  },
+  {
+    "topic": "DBMS",
+    "algorithm": "Normalization",
+    "difficulty": "Easy",
+    "question": "What is the main goal of database normalization?",
+    "options": [
+      "Reducing data redundancy and avoiding update anomalies",
+      "Making queries run without any indexes",
+      "Storing all data in a single table",
+      "Increasing the number of foreign keys"
+    ],
+    "answer": "Reducing data redundancy and avoiding update anomalies",
+    "explanation": "Normalization organizes data to minimize duplication, which prevents inconsistent updates across repeated data.",
+    "hints": {
+      "easy": "Consider what happens if a customer's address is stored in every single order row, and that address changes. Normalization organizes data so each fact lives in one place, referenced elsewhere by keys.",
+      "moderate": "Split data into related tables so each fact is stored once, connected via keys rather than repeated.",
+      "hard": "Think about what problems arise if the same piece of information is stored in multiple places and one copy gets updated but not the others."
+    },
+    "id": 2109
+  },
+  {
+    "topic": "DBMS",
+    "algorithm": "Transactions (ACID)",
+    "difficulty": "Moderate",
+    "question": "What does the 'Isolation' property in ACID transactions guarantee?",
+    "options": [
+      "Concurrent transactions don't interfere with each other's intermediate state",
+      "Transactions are always instantly committed",
+      "Data is isolated from all users at all times",
+      "Only one user can access the database at a time"
+    ],
+    "answer": "Concurrent transactions don't interfere with each other's intermediate state",
+    "explanation": "Isolation ensures each transaction behaves as if it ran alone, even when others run concurrently, preventing dirty reads and similar issues.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Consider how a database might use locking or versioning so concurrent transactions can't see each other's incomplete, uncommitted changes.",
+      "hard": "Think about what could go wrong if two transactions ran at the exact same time and could see each other's unfinished changes."
+    },
+    "id": 2110
+  },
+  {
+    "topic": "DBMS",
+    "algorithm": "Indexing",
+    "difficulty": "Moderate",
+    "question": "How does a database index speed up query performance, and what's the tradeoff?",
+    "options": [
+      "It avoids full table scans via structures like B-trees, at the cost of extra storage and slower writes",
+      "It removes the need for a primary key",
+      "It always makes every operation faster with no downsides",
+      "It only helps with JOIN operations"
+    ],
+    "answer": "It avoids full table scans via structures like B-trees, at the cost of extra storage and slower writes",
+    "explanation": "Indexes let lookups skip most rows (like a book's index), but every insert/update must also maintain the index structure.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "An index (often a B-tree) lets the database jump close to relevant rows instead of scanning the whole table, but inserts and updates must now also update the index.",
+      "hard": "Think about why adding an index doesn't come for free — what extra work does the database now have to do on every write?"
+    },
+    "id": 2111
+  },
+  {
+    "topic": "DBMS",
+    "algorithm": "Deadlocks",
+    "difficulty": "Hard",
+    "question": "What four conditions must simultaneously hold for a deadlock to occur in a database?",
+    "options": [
+      "Mutual exclusion, hold and wait, no preemption, circular wait",
+      "Only mutual exclusion is needed",
+      "High concurrency and low memory",
+      "Any two transactions running at once"
+    ],
+    "answer": "Mutual exclusion, hold and wait, no preemption, circular wait",
+    "explanation": "All four Coffman conditions must hold together; breaking any single one (e.g. via lock ordering) prevents deadlock.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider how transactions holding one resource while waiting for another, with no ability to forcibly take resources, can form a waiting cycle.",
+      "hard": "Think about a cycle where each transaction is waiting on a resource held by another transaction in the cycle."
+    },
+    "id": 2112
+  },
+  {
+    "topic": "DBMS",
+    "algorithm": "Query Optimization",
+    "difficulty": "Hard",
+    "question": "What is a query execution plan, and why does a database optimizer generate multiple candidates?",
+    "options": [
+      "It's the chosen strategy (join order, index use) for running a query; multiple candidates are compared by estimated cost",
+      "It's just the raw SQL text",
+      "It always picks the plan with the fewest lines of SQL",
+      "It's generated only once and never changes"
+    ],
+    "answer": "It's the chosen strategy (join order, index use) for running a query; multiple candidates are compared by estimated cost",
+    "explanation": "The optimizer estimates the cost (I/O, CPU) of different join orders and access paths, picking the cheapest plan.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider how the database estimates row counts and costs for different join orders and index choices before picking the cheapest overall plan.",
+      "hard": "Think about how many different orders you could join three or more tables in, and why some orders might be far cheaper than others."
+    },
+    "id": 2113
+  },
+  {
+    "topic": "SQL",
+    "algorithm": "Basic Queries",
+    "difficulty": "Easy",
+    "question": "Which SQL clause is used to filter rows before any grouping happens?",
+    "options": [
+      "WHERE",
+      "HAVING",
+      "GROUP BY",
+      "ORDER BY"
+    ],
+    "answer": "WHERE",
+    "explanation": "WHERE filters individual rows before aggregation; HAVING filters after GROUP BY has produced aggregated groups.",
+    "hints": {
+      "easy": "Think about the order SQL logically processes a query: rows are filtered first, then grouped, then aggregated. WHERE happens at the filtering stage, before any grouping takes place.",
+      "moderate": "WHERE runs first, filtering raw rows; if you need to filter after aggregation, that's what HAVING is for.",
+      "hard": "Think about whether you're filtering rows before or after they've been grouped and aggregated."
+    },
+    "id": 2114
+  },
+  {
+    "topic": "SQL",
+    "algorithm": "Joins",
+    "difficulty": "Easy",
+    "question": "What's the difference between an INNER JOIN and a LEFT JOIN?",
+    "options": [
+      "INNER JOIN returns only matching rows; LEFT JOIN returns all left rows plus matches (or NULLs)",
+      "They always produce identical results",
+      "LEFT JOIN only works on the leftmost column",
+      "INNER JOIN includes unmatched rows from both tables"
+    ],
+    "answer": "INNER JOIN returns only matching rows; LEFT JOIN returns all left rows plus matches (or NULLs)",
+    "explanation": "LEFT JOIN preserves every row from the left table even without a match, filling unmatched columns with NULL.",
+    "hints": {
+      "easy": "Consider a customers table and an orders table. INNER JOIN only shows customers who have placed at least one order. LEFT JOIN shows every customer, with NULLs in the order columns for those who haven't ordered anything.",
+      "moderate": "INNER JOIN drops unmatched rows entirely; LEFT JOIN keeps every left-table row, using NULL for missing right-table columns.",
+      "hard": "Think about what happens to a row in the left table that has no matching row in the right table."
+    },
+    "id": 2115
+  },
+  {
+    "topic": "SQL",
+    "algorithm": "Aggregation",
+    "difficulty": "Moderate",
+    "question": "How do you find departments with more than 5 employees using GROUP BY?",
+    "options": [
+      "GROUP BY department HAVING COUNT(*) > 5",
+      "GROUP BY department WHERE COUNT(*) > 5",
+      "WHERE COUNT(*) > 5 GROUP BY department",
+      "ORDER BY COUNT(*) > 5"
+    ],
+    "answer": "GROUP BY department HAVING COUNT(*) > 5",
+    "explanation": "HAVING filters aggregated groups, which is required since COUNT(*) only exists after grouping.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Group rows by department, then use HAVING (not WHERE) since COUNT(*) is an aggregate computed after grouping.",
+      "hard": "Think about which clause can filter based on an aggregate function's result."
+    },
+    "id": 2116
+  },
+  {
+    "topic": "SQL",
+    "algorithm": "Subqueries",
+    "difficulty": "Moderate",
+    "question": "When would you use a correlated subquery instead of a regular subquery?",
+    "options": [
+      "When the subquery needs to reference a column from the outer query for each row",
+      "When you want to avoid using JOIN entirely",
+      "Only when working with a single table",
+      "Correlated subqueries are never useful in practice"
+    ],
+    "answer": "When the subquery needs to reference a column from the outer query for each row",
+    "explanation": "A correlated subquery re-evaluates for each outer row using that row's values, unlike an independent subquery run once.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Reference an outer query's column inside the subquery's WHERE clause so it re-evaluates per outer row.",
+      "hard": "Think about whether the inner query needs information from the specific outer row currently being processed."
+    },
+    "id": 2117
+  },
+  {
+    "topic": "SQL",
+    "algorithm": "Window Functions",
+    "difficulty": "Hard",
+    "question": "How do window functions like RANK() OVER differ from GROUP BY aggregation?",
+    "options": [
+      "They compute a value per row while still returning all rows, using a partition and order",
+      "They always collapse rows into fewer groups",
+      "They can only be used with COUNT()",
+      "They require a temporary table to work"
+    ],
+    "answer": "They compute a value per row while still returning all rows, using a partition and order",
+    "explanation": "Unlike GROUP BY which collapses rows, window functions compute an aggregate/ranking per row without losing row-level detail.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Use PARTITION BY to define groups and ORDER BY to define ranking order, while still returning one output row per input row.",
+      "hard": "Think about whether you need to lose individual row detail (like GROUP BY does) or keep every row while still getting an aggregate-like value."
+    },
+    "id": 2118
+  },
+  {
+    "topic": "SQL",
+    "algorithm": "Query Performance",
+    "difficulty": "Hard",
+    "question": "Why can a query with a function applied to an indexed column (e.g. WHERE YEAR(date_col) = 2024) fail to use the index?",
+    "options": [
+      "Applying a function to the column prevents the optimizer from matching it against the index's stored raw values",
+      "Functions always run faster without indexes anyway",
+      "Indexes only work on numeric columns",
+      "WHERE clauses never use indexes"
+    ],
+    "answer": "Applying a function to the column prevents the optimizer from matching it against the index's stored raw values",
+    "explanation": "The index stores raw column values; wrapping the column in a function means the optimizer can't directly map it to indexed entries (unless using a functional index).",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider rewriting the condition to compare the raw column against a range of values instead, or creating a functional/expression index.",
+      "hard": "Think about what the index actually stores, and whether it can efficiently answer a question about a transformed version of that value."
+    },
+    "id": 2119
+  },
+  {
+    "topic": "Operating Systems",
+    "algorithm": "Process vs Thread",
+    "difficulty": "Easy",
+    "question": "What's the key difference between a process and a thread?",
+    "options": [
+      "Processes have separate memory spaces; threads within a process share memory",
+      "Threads always run on separate CPUs",
+      "Processes cannot run concurrently, threads can",
+      "There is no meaningful difference"
+    ],
+    "answer": "Processes have separate memory spaces; threads within a process share memory",
+    "explanation": "Shared memory makes threads lighter-weight to create and communicate, but riskier without proper synchronization.",
+    "hints": {
+      "easy": "Think about launching a web browser (a process) versus multiple tabs sharing rendering work (threads within it). Threads share the same memory space, which makes communication faster but also means they can interfere with each other's data.",
+      "moderate": "A process has its own isolated address space; threads inside that process share the same memory and resources.",
+      "hard": "Think about what happens if two threads in the same process both modify the same variable at once."
+    },
+    "id": 2120
+  },
+  {
+    "topic": "Operating Systems",
+    "algorithm": "Deadlock Conditions",
+    "difficulty": "Easy",
+    "question": "What is a deadlock in an operating system context?",
+    "options": [
+      "A state where processes wait indefinitely for resources held by each other",
+      "A crash caused by too many processes running",
+      "A process using 100% CPU",
+      "A memory leak in the kernel"
+    ],
+    "answer": "A state where processes wait indefinitely for resources held by each other",
+    "explanation": "Deadlock is a cyclic waiting condition where none of the involved processes can proceed.",
+    "hints": {
+      "easy": "Consider two processes, each holding onto something the other one needs, and both waiting for the other to let go. Neither will ever proceed.",
+      "moderate": "Picture Process A holding Resource 1 and waiting for Resource 2, while Process B holds Resource 2 and waits for Resource 1 — neither can proceed.",
+      "hard": "Think about two processes each holding a resource the other one needs."
+    },
+    "id": 2121
+  },
+  {
+    "topic": "Operating Systems",
+    "algorithm": "Scheduling Algorithms",
+    "difficulty": "Moderate",
+    "question": "How does Shortest Job First (SJF) scheduling minimize average waiting time?",
+    "options": [
+      "It runs the process with the smallest burst time next, which is provably optimal for average wait time",
+      "It always runs processes in the order they arrive",
+      "It gives every process an equal time slice",
+      "It prioritizes processes with the most memory usage"
+    ],
+    "answer": "It runs the process with the smallest burst time next, which is provably optimal for average wait time",
+    "explanation": "Running the shortest job first minimizes the total accumulated waiting time across all processes, provably.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Sort ready processes by their remaining burst time and always run the shortest one next.",
+      "hard": "Think about which order of running jobs keeps the most processes waiting for the least total time."
+    },
+    "id": 2122
+  },
+  {
+    "topic": "Operating Systems",
+    "algorithm": "Virtual Memory",
+    "difficulty": "Moderate",
+    "question": "What problem does virtual memory (with paging) solve?",
+    "options": [
+      "It lets processes use more memory than physically available and isolates their address spaces",
+      "It makes the CPU run faster",
+      "It eliminates the need for a hard disk",
+      "It only benefits single-process systems"
+    ],
+    "answer": "It lets processes use more memory than physically available and isolates their address spaces",
+    "explanation": "Paging maps virtual addresses to physical (or disk-backed) memory, giving each process its own isolated, extendable address space.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Map each process's virtual addresses to physical memory pages, swapping some pages to disk when physical memory runs low.",
+      "hard": "Think about how a program could seem to have more memory than the machine physically has."
+    },
+    "id": 2123
+  },
+  {
+    "topic": "Operating Systems",
+    "algorithm": "Synchronization",
+    "difficulty": "Hard",
+    "question": "Why are semaphores or mutexes needed when multiple threads access shared data?",
+    "options": [
+      "To prevent race conditions by ensuring only one thread modifies shared data at a time",
+      "To make threads run faster",
+      "To increase the number of threads allowed",
+      "To avoid needing a scheduler"
+    ],
+    "answer": "To prevent race conditions by ensuring only one thread modifies shared data at a time",
+    "explanation": "Without mutual exclusion, interleaved reads/writes from multiple threads can corrupt shared state unpredictably.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Wrap access to shared data in a lock (mutex) or semaphore so only one thread can modify it at a time.",
+      "hard": "Think about what could go wrong if two threads read, modify, and write the same variable at nearly the same time."
+    },
+    "id": 2124
+  },
+  {
+    "topic": "Operating Systems",
+    "algorithm": "Paging & Thrashing",
+    "difficulty": "Hard",
+    "question": "What causes 'thrashing' in a virtual memory system, and how is it mitigated?",
+    "options": [
+      "Excessive page faults from too little physical memory relative to active processes; mitigated by reducing multiprogramming or adding memory",
+      "Too many CPU cores running at once",
+      "A corrupted file system",
+      "Running too few processes simultaneously"
+    ],
+    "answer": "Excessive page faults from too little physical memory relative to active processes; mitigated by reducing multiprogramming or adding memory",
+    "explanation": "When the working sets of active processes exceed physical memory, the system spends more time swapping pages than executing, dramatically slowing throughput.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider monitoring page fault rates and reducing the number of concurrently running processes (or increasing memory) when faults spike.",
+      "hard": "Think about what happens if the CPU spends nearly all its time swapping pages in and out instead of executing instructions."
+    },
+    "id": 2125
+  },
+  {
+    "topic": "Computer Networks",
+    "algorithm": "OSI/TCP Layers",
+    "difficulty": "Easy",
+    "question": "Which layer of the OSI model is responsible for routing packets between networks?",
+    "options": [
+      "Network layer",
+      "Transport layer",
+      "Data link layer",
+      "Application layer"
+    ],
+    "answer": "Network layer",
+    "explanation": "The Network layer (e.g. IP) handles logical addressing and routing across interconnected networks.",
+    "hints": {
+      "easy": "Think about the journey a packet takes from your computer to a server in another country — something has to decide the path across many interconnected networks. That's the layer responsible for logical addressing and routing.",
+      "moderate": "Recall that the Network layer uses IP addressing and routing protocols to move packets between different networks.",
+      "hard": "Think about which layer deals with IP addresses and finding a path across multiple networks."
+    },
+    "id": 2126
+  },
+  {
+    "topic": "Computer Networks",
+    "algorithm": "TCP vs UDP",
+    "difficulty": "Easy",
+    "question": "What's the main tradeoff between TCP and UDP?",
+    "options": [
+      "TCP guarantees reliable, ordered delivery at the cost of overhead; UDP is faster but unreliable",
+      "UDP is always more reliable than TCP",
+      "TCP cannot be used for streaming media",
+      "UDP guarantees ordered delivery like TCP"
+    ],
+    "answer": "TCP guarantees reliable, ordered delivery at the cost of overhead; UDP is faster but unreliable",
+    "explanation": "TCP's handshakes, acknowledgments, and retransmissions add reliability but also latency, which UDP skips for speed.",
+    "hints": {
+      "easy": "Consider why a video call might tolerate a dropped frame but a file download cannot tolerate a missing byte. One protocol prioritizes speed, accepting some loss; the other guarantees every byte arrives, in order, at the cost of extra overhead.",
+      "moderate": "TCP confirms delivery and resends lost packets (slower but reliable); UDP just sends without confirmation (faster but can lose packets).",
+      "hard": "Think about why video calls often use UDP while file downloads use TCP."
+    },
+    "id": 2127
+  },
+  {
+    "topic": "Computer Networks",
+    "algorithm": "Three-Way Handshake",
+    "difficulty": "Moderate",
+    "question": "What is the purpose of TCP's three-way handshake?",
+    "options": [
+      "To synchronize sequence numbers and establish a reliable connection before data transfer",
+      "To encrypt the connection",
+      "To compress data before sending",
+      "To choose which port to use"
+    ],
+    "answer": "To synchronize sequence numbers and establish a reliable connection before data transfer",
+    "explanation": "SYN, SYN-ACK, ACK exchanges let both sides agree on initial sequence numbers and confirm both directions are ready.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "The client sends SYN, the server responds SYN-ACK, and the client confirms with ACK, establishing a two-way agreed connection.",
+      "hard": "Think about why both sides need to agree on starting sequence numbers before any real data is exchanged."
+    },
+    "id": 2128
+  },
+  {
+    "topic": "Computer Networks",
+    "algorithm": "DNS Resolution",
+    "difficulty": "Moderate",
+    "question": "What sequence of steps typically happens when your browser resolves a domain name to an IP address?",
+    "options": [
+      "Check local cache, then query recursive resolver which queries root, TLD, and authoritative servers",
+      "The browser directly asks the destination server for its own address",
+      "DNS only checks a single hardcoded server",
+      "The ISP always has every domain memorized permanently"
+    ],
+    "answer": "Check local cache, then query recursive resolver which queries root, TLD, and authoritative servers",
+    "explanation": "DNS resolution is hierarchical: root servers point to TLD servers, which point to authoritative servers for the exact domain.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Trace the query path from cache, to a recursive resolver, to root servers, to TLD servers, and finally the authoritative name server for the domain.",
+      "hard": "Think about a hierarchy: who would know about '.com' domains in general, versus who knows about one specific domain within '.com'."
+    },
+    "id": 2129
+  },
+  {
+    "topic": "Computer Networks",
+    "algorithm": "Congestion Control",
+    "difficulty": "Hard",
+    "question": "How does TCP's congestion control (e.g. slow start) prevent overwhelming the network?",
+    "options": [
+      "It starts with a small congestion window and grows it based on successful ACKs, backing off sharply on loss",
+      "It always sends data at maximum speed from the first packet",
+      "It relies entirely on the receiver to slow down the sender",
+      "It disables retransmission during congestion"
+    ],
+    "answer": "It starts with a small congestion window and grows it based on successful ACKs, backing off sharply on loss",
+    "explanation": "Slow start grows the window exponentially at first, then more conservatively, and cuts the window sharply when packet loss signals congestion.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider a congestion window that grows on successful delivery and shrinks significantly when packet loss suggests the network is overloaded.",
+      "hard": "Think about why a sender should ramp up its sending rate gradually rather than blasting data immediately."
+    },
+    "id": 2130
+  },
+  {
+    "topic": "Computer Networks",
+    "algorithm": "Load Balancing",
+    "difficulty": "Hard",
+    "question": "What's a key difference between Layer 4 and Layer 7 load balancing?",
+    "options": [
+      "Layer 4 routes based on IP/port info; Layer 7 can route based on actual application content like HTTP headers",
+      "They are identical in every respect",
+      "Layer 7 only works with UDP traffic",
+      "Layer 4 requires decrypting HTTPS traffic"
+    ],
+    "answer": "Layer 4 routes based on IP/port info; Layer 7 can route based on actual application content like HTTP headers",
+    "explanation": "Layer 7 load balancers inspect application-layer data (like URL paths or headers), enabling smarter routing decisions than Layer 4's transport-level view.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider how a Layer 7 balancer could route '/api' requests to one server pool and '/images' requests to another, something Layer 4 can't see.",
+      "hard": "Think about the difference between routing based on just an address and port, versus routing based on the actual content of a web request."
+    },
+    "id": 2131
+  },
+  {
+    "topic": "Language Concepts",
+    "algorithm": "C Pointers",
+    "difficulty": "Easy",
+    "question": "What does a pointer variable store in C?",
+    "options": [
+      "The memory address of another variable",
+      "A copy of another variable's value",
+      "The size of another variable",
+      "The name of another variable"
+    ],
+    "answer": "The memory address of another variable",
+    "explanation": "A pointer holds an address; dereferencing it (*ptr) accesses the value stored at that address.",
+    "hints": {
+      "easy": "Think about a variable as a labeled box holding a value, located somewhere in memory. A pointer doesn't hold the value itself — it holds the location of that box, so you can find and change the value indirectly.",
+      "moderate": "A pointer stores an address; use & to get a variable's address and * to access the value at that address.",
+      "hard": "Think about the difference between a variable's value and where that value physically lives in memory."
+    },
+    "id": 2132
+  },
+  {
+    "topic": "Language Concepts",
+    "algorithm": "Java Garbage Collection",
+    "difficulty": "Easy",
+    "question": "What is the purpose of Java's garbage collector?",
+    "options": [
+      "Automatically reclaim memory used by objects no longer reachable by the program",
+      "Manually free memory when the programmer calls delete",
+      "Compress the size of the compiled program",
+      "Speed up CPU instructions"
+    ],
+    "answer": "Automatically reclaim memory used by objects no longer reachable by the program",
+    "explanation": "The GC periodically identifies unreachable objects and frees their memory, removing the need for manual deallocation.",
+    "hints": {
+      "easy": "Think about creating an object and then losing every reference to it — nothing in your code can reach it anymore, yet it still occupies memory. Java's garbage collector periodically finds objects like this and frees their memory automatically.",
+      "moderate": "The garbage collector tracks which objects are still reachable from active references and reclaims memory from the rest.",
+      "hard": "Think about what happens to an object once nothing in the program can reach or reference it anymore."
+    },
+    "id": 2133
+  },
+  {
+    "topic": "Language Concepts",
+    "algorithm": "C++ Memory Management",
+    "difficulty": "Moderate",
+    "question": "Why are smart pointers (like unique_ptr, shared_ptr) preferred over raw pointers in modern C++?",
+    "options": [
+      "They automatically manage object lifetime, reducing memory leaks and dangling pointers",
+      "They make code run faster than raw pointers",
+      "They eliminate the need for constructors",
+      "They are required for all variable declarations"
+    ],
+    "answer": "They automatically manage object lifetime, reducing memory leaks and dangling pointers",
+    "explanation": "Smart pointers use RAII to automatically delete objects when they go out of scope, preventing common manual-memory bugs.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Wrap dynamically allocated objects in unique_ptr or shared_ptr so their destructors automatically free memory when appropriate.",
+      "hard": "Think about what bugs commonly arise from forgetting to call delete, or calling it twice."
+    },
+    "id": 2134
+  },
+  {
+    "topic": "Language Concepts",
+    "algorithm": "Java Exception Handling",
+    "difficulty": "Moderate",
+    "question": "What's the difference between checked and unchecked exceptions in Java?",
+    "options": [
+      "Checked exceptions must be declared or caught at compile time; unchecked ones are not enforced by the compiler",
+      "Checked exceptions can only occur in constructors",
+      "Unchecked exceptions cannot be caught at all",
+      "There is no difference in modern Java"
+    ],
+    "answer": "Checked exceptions must be declared or caught at compile time; unchecked ones are not enforced by the compiler",
+    "explanation": "Checked exceptions (like IOException) force explicit handling via try/catch or throws; unchecked ones (like RuntimeException) don't.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Checked exceptions require a try/catch or a throws declaration; unchecked exceptions (RuntimeException and subclasses) don't require this.",
+      "hard": "Think about which category of exceptions the compiler forces you to explicitly acknowledge in your method signature or a try/catch."
+    },
+    "id": 2135
+  },
+  {
+    "topic": "Language Concepts",
+    "algorithm": "C++ Virtual Functions",
+    "difficulty": "Hard",
+    "question": "How do virtual functions in C++ enable runtime polymorphism, and what's the underlying mechanism?",
+    "options": [
+      "A vtable (virtual function table) per class routes calls to the correct overridden method at runtime",
+      "Virtual functions are resolved entirely at compile time",
+      "They require the diamond inheritance problem to work",
+      "They only work with static member functions"
+    ],
+    "answer": "A vtable (virtual function table) per class routes calls to the correct overridden method at runtime",
+    "explanation": "Each object with virtual functions carries a pointer to its class's vtable, letting calls through a base pointer resolve to the derived class's override.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider that each polymorphic object stores a hidden pointer to a table of function addresses specific to its actual class, consulted at call time.",
+      "hard": "Think about how a base class pointer, at runtime, somehow calls the derived class's version of a function instead of the base's."
+    },
+    "id": 2136
+  },
+  {
+    "topic": "Language Concepts",
+    "algorithm": "Java Memory Model / Concurrency",
+    "difficulty": "Hard",
+    "question": "Why does the 'volatile' keyword matter in Java's memory model for multithreaded code?",
+    "options": [
+      "It ensures visibility of writes across threads by preventing caching of the variable in thread-local memory/registers",
+      "It makes a variable immutable",
+      "It automatically synchronizes all methods in the class",
+      "It has no real effect and is purely stylistic"
+    ],
+    "answer": "It ensures visibility of writes across threads by preventing caching of the variable in thread-local memory/registers",
+    "explanation": "Without volatile, one thread's write to a variable might not be visible to another thread due to caching or reordering; volatile forces visibility.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider how each thread might otherwise keep its own cached copy of a variable; volatile forces reads and writes to go through main memory.",
+      "hard": "Think about why one thread's update to a shared variable might not immediately be visible to another thread."
+    },
+    "id": 2137
+  },
+  {
+    "topic": "Problem Solving",
+    "algorithm": "Approach",
+    "difficulty": "Easy",
+    "question": "What's the recommended first step when facing a new interview coding problem?",
+    "options": [
+      "Clarify constraints and edge cases before jumping into code",
+      "Start writing code immediately to save time",
+      "Guess the time complexity without reading the problem fully",
+      "Ask for the answer directly"
+    ],
+    "answer": "Clarify constraints and edge cases before jumping into code",
+    "explanation": "Understanding input size, edge cases, and constraints upfront prevents wasted effort on a wrong or incomplete solution.",
+    "hints": {
+      "easy": "Think about all the details that could change how you'd solve a problem: how large can the input be, can values repeat, what about empty input? Clarifying these first avoids building a solution that doesn't actually fit the real problem.",
+      "moderate": "Ask about input size, valid ranges, duplicates, and edge cases like empty or single-element input before designing your approach.",
+      "hard": "Think about what information would change your approach — input size, duplicates, negative numbers, empty input."
+    },
+    "id": 2138
+  },
+  {
+    "topic": "Problem Solving",
+    "algorithm": "Complexity Analysis",
+    "difficulty": "Easy",
+    "question": "Why does Big-O notation typically ignore constant factors and lower-order terms?",
+    "options": [
+      "It describes growth rate as input size becomes large, where those terms matter less",
+      "It's a mistake, and constants should always be included",
+      "It only applies to sorting algorithms",
+      "It measures actual runtime in seconds"
+    ],
+    "answer": "It describes growth rate as input size becomes large, where those terms matter less",
+    "explanation": "Big-O focuses on how runtime scales as n grows large, where the dominant term overshadows constants and smaller terms.",
+    "hints": {
+      "easy": "Consider comparing two functions like 100n and n^2. For small n, 100n might be bigger, but as n grows very large, n^2 eventually dominates no matter the constant. Big-O captures this long-term growth trend.",
+      "moderate": "Focus on the term that grows fastest as n increases; constants and smaller terms become insignificant at large scale.",
+      "hard": "Think about comparing 5n and n^2 as n grows extremely large — which term ends up dominating?"
+    },
+    "id": 2139
+  },
+  {
+    "topic": "Problem Solving",
+    "algorithm": "Brute Force to Optimal",
+    "difficulty": "Moderate",
+    "question": "What's a good general strategy for improving a brute-force O(n^2) solution?",
+    "options": [
+      "Look for redundant work you can cache, or reorder computation using sorting/hashing/two pointers",
+      "Just rewrite the same logic in a faster programming language",
+      "Reduce the input size arbitrarily",
+      "Give up and submit the brute-force solution"
+    ],
+    "answer": "Look for redundant work you can cache, or reorder computation using sorting/hashing/two pointers",
+    "explanation": "Most optimizations come from removing repeated work: sorting to exploit order, hashing to exploit O(1) lookups, or two pointers to exploit a single pass.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Identify what information the inner loop is searching for, and consider whether a hash map, sorted order, or two pointers could find it faster.",
+      "hard": "Think about what work is being repeated in the nested loops, and whether a data structure could avoid recomputing it."
+    },
+    "id": 2140
+  },
+  {
+    "topic": "Problem Solving",
+    "algorithm": "Edge Cases",
+    "difficulty": "Moderate",
+    "question": "Which of these is most often overlooked when testing a solution?",
+    "options": [
+      "Empty input, single-element input, and duplicate values",
+      "Only the largest possible input",
+      "Only inputs given in the examples",
+      "Only positive integers"
+    ],
+    "answer": "Empty input, single-element input, and duplicate values",
+    "explanation": "Boundary conditions like empty arrays, single elements, and duplicates frequently expose bugs that typical-case testing misses.",
+    "hints": {
+      "easy": "Consider maintaining state while processing the input.",
+      "moderate": "Explicitly trace through your algorithm with an empty array, a single element, and repeated values before considering it correct.",
+      "hard": "Think about what could break your loop logic if the array has 0 or 1 elements."
+    },
+    "id": 2141
+  },
+  {
+    "topic": "Problem Solving",
+    "algorithm": "System Design Basics",
+    "difficulty": "Hard",
+    "question": "When designing a system that must scale, what's the general tradeoff of adding a cache?",
+    "options": [
+      "Faster reads at the cost of potential stale data and added complexity for cache invalidation",
+      "No tradeoffs, caching is always strictly beneficial",
+      "Caches only help write-heavy workloads",
+      "Caches replace the need for a database entirely"
+    ],
+    "answer": "Faster reads at the cost of potential stale data and added complexity for cache invalidation",
+    "explanation": "Caching trades consistency and complexity (knowing when to invalidate/update cached data) for significant read-latency improvements.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider how you'd decide what to cache, how long to keep it, and how to invalidate it when the underlying data changes.",
+      "hard": "Think about what happens if the underlying data changes but the cached copy doesn't get updated right away."
+    },
+    "id": 2142
+  },
+  {
+    "topic": "Problem Solving",
+    "algorithm": "Debugging Strategy",
+    "difficulty": "Hard",
+    "question": "When a recursive solution gives a stack overflow on large inputs, what are two general fixes?",
+    "options": [
+      "Convert to an iterative approach, or restructure as tail recursion where the language supports optimizing it",
+      "Just increase input size until it works",
+      "Add more base cases only",
+      "Switch to a different variable naming convention"
+    ],
+    "answer": "Convert to an iterative approach, or restructure as tail recursion where the language supports optimizing it",
+    "explanation": "Deep recursion consumes call-stack frames; converting to a loop with an explicit stack, or leveraging tail-call optimization where available, avoids this.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Rewrite the logic using an explicit loop and your own stack data structure, or check if your language/compiler optimizes tail calls.",
+      "hard": "Think about what resource actually runs out during deep recursion, and how you could avoid consuming so much of it."
+    },
+    "id": 2143
+  },
+  {
+    "topic": "Graphs",
+    "algorithm": "Bellman-Ford",
+    "difficulty": "Hard",
+    "question": "How does Bellman-Ford handle negative edge weights when Dijkstra cannot?",
+    "options": [
+      "It relaxes all edges repeatedly (V-1 times), allowing distances to improve even after a node is first visited",
+      "It sorts edges by weight first, like Kruskal's",
+      "It ignores negative edges entirely",
+      "It only works on trees, not general graphs"
+    ],
+    "answer": "It relaxes all edges repeatedly (V-1 times), allowing distances to improve even after a node is first visited",
+    "explanation": "Unlike Dijkstra's greedy finalization, Bellman-Ford repeatedly relaxes every edge, letting distances keep improving until they stabilize, which also lets it detect negative cycles.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider relaxing every edge in the graph, repeated V-1 times, so that even distances calculated early can still be corrected later.",
+      "hard": "Think about why repeating the relaxation step many times, rather than finalizing distances early, allows correctness with negative weights."
+    },
+    "id": 2144
+  },
+  {
+    "topic": "Dynamic Programming",
+    "algorithm": "Subset Sum / Bitmask DP",
+    "difficulty": "Hard",
+    "question": "How is bitmask DP typically used to solve problems like the Traveling Salesman Problem?",
+    "options": [
+      "Each state combines a bitmask of visited cities with the current city, tracking the minimum cost to reach that state",
+      "It only tracks the total number of cities visited",
+      "It avoids DP entirely by brute-forcing all permutations",
+      "It sorts cities by distance and greedily picks the next one"
+    ],
+    "answer": "Each state combines a bitmask of visited cities with the current city, tracking the minimum cost to reach that state",
+    "explanation": "The bitmask compactly represents which subset of cities has been visited, letting the DP explore all subsets in 2^n * n states instead of n! permutations.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider a state dp[mask][i] representing the minimum cost to have visited exactly the cities in mask, ending at city i.",
+      "hard": "Think about representing 'which cities have I visited so far' as a single number instead of a list."
+    },
+    "id": 2145
+  },
+  {
+    "topic": "Trees",
+    "algorithm": "Segment Tree",
+    "difficulty": "Hard",
+    "question": "What advantage does a segment tree offer over a simple prefix sum array for range queries?",
+    "options": [
+      "It supports both range queries and point updates in O(log n), unlike prefix sums which need O(n) to update",
+      "It uses less memory than a prefix sum array",
+      "It only supports sum queries, nothing else",
+      "It requires the array to be sorted first"
+    ],
+    "answer": "It supports both range queries and point updates in O(log n), unlike prefix sums which need O(n) to update",
+    "explanation": "Prefix sums are O(1) for queries but O(n) to rebuild after an update; segment trees balance both operations at O(log n).",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider a binary tree where each node stores an aggregate (like sum or min) of a range, letting both updates and queries touch only O(log n) nodes.",
+      "hard": "Think about what happens to a prefix sum array when a single element in the middle changes."
+    },
+    "id": 2146
+  },
+  {
+    "topic": "Operating Systems",
+    "algorithm": "Memory Allocation",
+    "difficulty": "Hard",
+    "question": "What's the difference between internal and external fragmentation in memory allocation?",
+    "options": [
+      "Internal is wasted space within an allocated block; external is unusable scattered free space between blocks",
+      "They are the same phenomenon",
+      "Internal fragmentation only happens with paging",
+      "External fragmentation only happens with fixed-size blocks"
+    ],
+    "answer": "Internal is wasted space within an allocated block; external is unusable scattered free space between blocks",
+    "explanation": "Fixed-size allocation tends to waste space inside blocks (internal); variable-size allocation over time leaves scattered gaps too small individually to use (external).",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider how allocating fixed-size chunks can leave unused space within a chunk (internal), while allocating variable sizes over time can leave many small unusable gaps (external).",
+      "hard": "Think about the difference between space wasted inside a block you were given, versus space wasted between blocks scattered across memory."
+    },
+    "id": 2147
+  },
+  {
+    "topic": "SQL",
+    "algorithm": "Transactions & Locking",
+    "difficulty": "Hard",
+    "question": "What's the difference between optimistic and pessimistic locking strategies in a database?",
+    "options": [
+      "Pessimistic locks resources upfront to prevent conflicts; optimistic checks for conflicts only at commit time",
+      "They are two names for the same locking strategy",
+      "Optimistic locking never checks for conflicts at all",
+      "Pessimistic locking is only used for read-only queries"
+    ],
+    "answer": "Pessimistic locks resources upfront to prevent conflicts; optimistic checks for conflicts only at commit time",
+    "explanation": "Pessimistic locking avoids conflicts by blocking others upfront (safer but less concurrent); optimistic locking allows concurrent access and only detects conflicts (e.g. via version numbers) at commit time.",
+    "hints": {
+      "easy": "Think about maintaining state while processing the input.",
+      "moderate": "Consider using a version number or timestamp column, checked at commit time, instead of locking a row for the whole transaction duration.",
+      "hard": "Think about whether it's cheaper to prevent a conflict before it can happen, or to just check for one right before saving."
+    },
+    "id": 2148
+  }
+]

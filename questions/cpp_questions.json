@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which symbol starts a single-line comment in C++?",
+    "options": [
+      "//",
+      "<!--",
+      "##",
+      "**"
+    ],
+    "answer": "//",
+    "explanation": "// starts a single-line comment in C++."
+  },
+  {
+    "id": 2,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which function is the usual entry point of a C++ program?",
+    "options": [
+      "start()",
+      "main()",
+      "run()",
+      "begin()"
+    ],
+    "answer": "main()",
+    "explanation": "Execution begins in main()."
+  },
+  {
+    "id": 3,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which header provides std::cout?",
+    "options": [
+      "<iostream>",
+      "<stdio.h>",
+      "<string.h>",
+      "<fstream.h>"
+    ],
+    "answer": "<iostream>",
+    "explanation": "iostream provides standard stream objects."
+  },
+  {
+    "id": 4,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which namespace contains cout and cin?",
+    "options": [
+      "std",
+      "cpp",
+      "system",
+      "io"
+    ],
+    "answer": "std",
+    "explanation": "cout and cin are in namespace std."
+  },
+  {
+    "id": 5,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which operator is used with cout to insert data?",
+    "options": [
+      ">>",
+      "<<",
+      "::",
+      "->"
+    ],
+    "answer": "<<",
+    "explanation": "The insertion operator << sends data to an output stream."
+  },
+  {
+    "id": 6,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which operator is used with cin to extract data?",
+    "options": [
+      ">>",
+      "<<",
+      "::",
+      "->"
+    ],
+    "answer": ">>",
+    "explanation": "The extraction operator >> reads from an input stream."
+  },
+  {
+    "id": 7,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which keyword defines a compile-time constant variable?",
+    "options": [
+      "const",
+      "constant",
+      "final",
+      "staticonly"
+    ],
+    "answer": "const",
+    "explanation": "const prevents modification through that variable."
+  },
+  {
+    "id": 8,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which C++ feature lets one name have multiple parameter lists?",
+    "options": [
+      "Overloading",
+      "Garbage collection",
+      "Linking",
+      "Casting only"
+    ],
+    "answer": "Overloading",
+    "explanation": "Function overloading uses the same function name with different parameter lists."
+  },
+  {
+    "id": 9,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which file extension is commonly used for C++ source?",
+    "options": [
+      ".cpp",
+      ".cjava",
+      ".py",
+      ".html"
+    ],
+    "answer": ".cpp",
+    "explanation": ".cpp is a common C++ source extension."
+  },
+  {
+    "id": 10,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which operator accesses a member through an object?",
+    "options": [
+      ".",
+      "::",
+      "->",
+      "&"
+    ],
+    "answer": ".",
+    "explanation": "The dot operator accesses members of an object."
+  },
+  {
+    "id": 11,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "What does a class define?",
+    "options": [
+      "A blueprint for objects",
+      "Only a loop",
+      "A compiler",
+      "A header file"
+    ],
+    "answer": "A blueprint for objects",
+    "explanation": "A class describes data and behavior used to create objects."
+  },
+  {
+    "id": 12,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which keyword creates an object dynamically?",
+    "options": [
+      "new",
+      "malloc",
+      "alloc",
+      "create"
+    ],
+    "answer": "new",
+    "explanation": "new allocates an object dynamically and returns a pointer."
+  },
+  {
+    "id": 13,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which keyword releases memory allocated with new for one object?",
+    "options": [
+      "delete",
+      "free",
+      "remove",
+      "release"
+    ],
+    "answer": "delete",
+    "explanation": "delete releases a single dynamically allocated object."
+  },
+  {
+    "id": 14,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which OOP concept hides implementation details behind an interface?",
+    "options": [
+      "Encapsulation",
+      "Iteration",
+      "Compilation",
+      "Tokenization"
+    ],
+    "answer": "Encapsulation",
+    "explanation": "Encapsulation bundles data and methods and controls access."
+  },
+  {
+    "id": 15,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which OOP concept allows a derived class to acquire base-class members?",
+    "options": [
+      "Inheritance",
+      "Parsing",
+      "Linking",
+      "Casting"
+    ],
+    "answer": "Inheritance",
+    "explanation": "Inheritance creates a relationship between base and derived classes."
+  },
+  {
+    "id": 16,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which OOP concept allows the same interface to have different behavior?",
+    "options": [
+      "Polymorphism",
+      "Preprocessing",
+      "Indexing",
+      "Storage"
+    ],
+    "answer": "Polymorphism",
+    "explanation": "Polymorphism permits different implementations through a common interface."
+  },
+  {
+    "id": 17,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which access specifier makes members accessible only inside the class and friends?",
+    "options": [
+      "private",
+      "public",
+      "protected",
+      "global"
+    ],
+    "answer": "private",
+    "explanation": "private restricts direct access."
+  },
+  {
+    "id": 18,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which access specifier allows general external access?",
+    "options": [
+      "public",
+      "private",
+      "protected",
+      "internal"
+    ],
+    "answer": "public",
+    "explanation": "public members can be accessed according to normal access rules."
+  },
+  {
+    "id": 19,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "What is a constructor used for?",
+    "options": [
+      "Initializing an object",
+      "Destroying every object",
+      "Including headers",
+      "Reading files only"
+    ],
+    "answer": "Initializing an object",
+    "explanation": "Constructors run when objects are initialized."
+  },
+  {
+    "id": 20,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "What is a destructor used for?",
+    "options": [
+      "Cleanup when an object is destroyed",
+      "Creating a namespace",
+      "Overloading operators only",
+      "Starting main"
+    ],
+    "answer": "Cleanup when an object is destroyed",
+    "explanation": "Destructors perform cleanup when an object lifetime ends."
+  },
+  {
+    "id": 21,
+    "difficulty": "Medium",
+    "topic": "STL",
+    "question": "Which container stores elements in contiguous dynamic storage?",
+    "options": [
+      "vector",
+      "map",
+      "set",
+      "queue"
+    ],
+    "answer": "vector",
+    "explanation": "std::vector is a dynamic array-like sequence container."
+  },
+  {
+    "id": 22,
+    "difficulty": "Medium",
+    "topic": "STL",
+    "question": "Which container stores key-value pairs with unique keys?",
+    "options": [
+      "map",
+      "vector",
+      "stack",
+      "array"
+    ],
+    "answer": "map",
+    "explanation": "std::map stores key-value pairs with unique keys."
+  },
+  {
+    "id": 23,
+    "difficulty": "Medium",
+    "topic": "STL",
+    "question": "Which container stores unique sorted values?",
+    "options": [
+      "set",
+      "vector",
+      "queue",
+      "string"
+    ],
+    "answer": "set",
+    "explanation": "std::set stores unique keys in sorted order."
+  },
+  {
+    "id": 24,
+    "difficulty": "Medium",
+    "topic": "STL",
+    "question": "Which container follows LIFO order?",
+    "options": [
+      "stack",
+      "queue",
+      "vector",
+      "map"
+    ],
+    "answer": "stack",
+    "explanation": "A stack is last-in, first-out."
+  },
+  {
+    "id": 25,
+    "difficulty": "Medium",
+    "topic": "STL",
+    "question": "Which container follows FIFO order?",
+    "options": [
+      "queue",
+      "stack",
+      "set",
+      "map"
+    ],
+    "answer": "queue",
+    "explanation": "A queue is first-in, first-out."
+  },
+  {
+    "id": 26,
+    "difficulty": "Medium",
+    "topic": "STL",
+    "question": "Which header provides std::vector?",
+    "options": [
+      "<vector>",
+      "<arraylist>",
+      "<listvec>",
+      "<container.h>"
+    ],
+    "answer": "<vector>",
+    "explanation": "The vector container is declared in <vector>."
+  },
+  {
+    "id": 27,
+    "difficulty": "Medium",
+    "topic": "STL",
+    "question": "Which algorithm sorts a range?",
+    "options": [
+      "std::sort",
+      "std::order",
+      "std::arrange",
+      "std::sorting"
+    ],
+    "answer": "std::sort",
+    "explanation": "std::sort orders elements in an iterator range."
+  },
+  {
+    "id": 28,
+    "difficulty": "Medium",
+    "topic": "STL",
+    "question": "Which iterator points to the first element of a container?",
+    "options": [
+      "begin()",
+      "first()",
+      "start()",
+      "frontIterator()"
+    ],
+    "answer": "begin()",
+    "explanation": "begin() returns an iterator to the first element."
+  },
+  {
+    "id": 29,
+    "difficulty": "Medium",
+    "topic": "STL",
+    "question": "Which function returns the number of elements in a vector?",
+    "options": [
+      "size()",
+      "length()",
+      "countAll()",
+      "elements()"
+    ],
+    "answer": "size()",
+    "explanation": "vector::size() returns the number of elements."
+  },
+  {
+    "id": 30,
+    "difficulty": "Medium",
+    "topic": "STL",
+    "question": "Which container is typically implemented as a doubly linked list?",
+    "options": [
+      "list",
+      "vector",
+      "array",
+      "stack"
+    ],
+    "answer": "list",
+    "explanation": "std::list is a doubly linked list container."
+  },
+  {
+    "id": 31,
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "question": "Which C++ class is commonly used for strings?",
+    "options": [
+      "std::string",
+      "std::text",
+      "std::str",
+      "StringOnly"
+    ],
+    "answer": "std::string",
+    "explanation": "std::string is the standard C++ string class."
+  },
+  {
+    "id": 32,
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "question": "Which header provides std::string?",
+    "options": [
+      "<string>",
+      "<text>",
+      "<cstringpp>",
+      "<chars>"
+    ],
+    "answer": "<string>",
+    "explanation": "std::string is declared in <string>."
+  },
+  {
+    "id": 33,
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "question": "What does s.length() return for a std::string?",
+    "options": [
+      "Number of characters",
+      "Capacity only",
+      "Pointer address",
+      "Number of words always"
+    ],
+    "answer": "Number of characters",
+    "explanation": "length() returns the string's character count."
+  },
+  {
+    "id": 34,
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "question": "Which operator concatenates strings?",
+    "options": [
+      "+",
+      "*",
+      "%",
+      "^"
+    ],
+    "answer": "+",
+    "explanation": "std::string supports + for concatenation."
+  },
+  {
+    "id": 35,
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "question": "Which method accesses a character by bounds-checked index?",
+    "options": [
+      "at()",
+      "get()",
+      "charAt()",
+      "index()"
+    ],
+    "answer": "at()",
+    "explanation": "string::at() performs bounds checking."
+  },
+  {
+    "id": 36,
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "question": "Which method appends text to a std::string?",
+    "options": [
+      "append()",
+      "pushText()",
+      "join()",
+      "addStringOnly()"
+    ],
+    "answer": "append()",
+    "explanation": "append() adds characters to the string."
+  },
+  {
+    "id": 37,
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "question": "What does empty() return?",
+    "options": [
+      "Whether the string/container has no elements",
+      "Its memory address",
+      "Its capacity",
+      "Its type"
+    ],
+    "answer": "Whether the string/container has no elements",
+    "explanation": "empty() reports whether the container contains zero elements."
+  },
+  {
+    "id": 38,
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "question": "Which C++ string type is mutable?",
+    "options": [
+      "std::string",
+      "StringLiteral",
+      "char const array only",
+      "std::text"
+    ],
+    "answer": "std::string",
+    "explanation": "std::string objects can be modified."
+  },
+  {
+    "id": 39,
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "question": "Which operator compares std::string values lexicographically?",
+    "options": [
+      "==",
+      "=>",
+      "<>",
+      "=:="
+    ],
+    "answer": "==",
+    "explanation": "== compares string contents for equality."
+  },
+  {
+    "id": 40,
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "question": "Which method removes characters from a std::string?",
+    "options": [
+      "erase()",
+      "removeTextOnly()",
+      "cut()",
+      "deleteChars()"
+    ],
+    "answer": "erase()",
+    "explanation": "erase() removes a selected range or character."
+  },
+  {
+    "id": 41,
+    "difficulty": "Medium",
+    "topic": "References & Pointers",
+    "question": "What does a reference provide?",
+    "options": [
+      "An alias for an existing object",
+      "A second independent object",
+      "A header file",
+      "A file handle"
+    ],
+    "answer": "An alias for an existing object",
+    "explanation": "A reference is another name for an existing object."
+  },
+  {
+    "id": 42,
+    "difficulty": "Medium",
+    "topic": "References & Pointers",
+    "question": "Which symbol declares a reference?",
+    "options": [
+      "&",
+      "*",
+      "@",
+      "%"
+    ],
+    "answer": "&",
+    "explanation": "A declaration such as int &r = x uses & for a reference."
+  },
+  {
+    "id": 43,
+    "difficulty": "Medium",
+    "topic": "References & Pointers",
+    "question": "Which symbol declares a pointer?",
+    "options": [
+      "*",
+      "&",
+      "->",
+      "::"
+    ],
+    "answer": "*",
+    "explanation": "A declaration such as int *p uses *."
+  },
+  {
+    "id": 44,
+    "difficulty": "Medium",
+    "topic": "References & Pointers",
+    "question": "Which operator accesses a member through a pointer?",
+    "options": [
+      "->",
+      ".",
+      "::",
+      "&"
+    ],
+    "answer": "->",
+    "explanation": "The arrow operator accesses a pointed-to object's member."
+  },
+  {
+    "id": 45,
+    "difficulty": "Medium",
+    "topic": "References & Pointers",
+    "question": "What does nullptr represent?",
+    "options": [
+      "A null pointer value",
+      "A zero-length string",
+      "A reference",
+      "An exception"
+    ],
+    "answer": "A null pointer value",
+    "explanation": "nullptr is the C++ null pointer literal."
+  },
+  {
+    "id": 46,
+    "difficulty": "Medium",
+    "topic": "References & Pointers",
+    "question": "Can a reference normally be reseated to refer to another object?",
+    "options": [
+      "No",
+      "Yes always",
+      "Only with delete",
+      "Only inside main"
+    ],
+    "answer": "No",
+    "explanation": "A reference is bound to an object when initialized."
+  },
+  {
+    "id": 47,
+    "difficulty": "Medium",
+    "topic": "References & Pointers",
+    "question": "What does *p mean when p is a valid pointer?",
+    "options": [
+      "The object/value pointed to by p",
+      "The address of p",
+      "A reference declaration",
+      "A namespace"
+    ],
+    "answer": "The object/value pointed to by p",
+    "explanation": "Unary * dereferences a pointer."
+  },
+  {
+    "id": 48,
+    "difficulty": "Medium",
+    "topic": "References & Pointers",
+    "question": "Which is safer for representing a null pointer in modern C++?",
+    "options": [
+      "nullptr",
+      "0.0",
+      "NULL string",
+      "false text"
+    ],
+    "answer": "nullptr",
+    "explanation": "nullptr has a dedicated pointer type semantics."
+  },
+  {
+    "id": 49,
+    "difficulty": "Medium",
+    "topic": "References & Pointers",
+    "question": "What is pointer arithmetic based on?",
+    "options": [
+      "The pointed-to type's size",
+      "The variable name",
+      "The file size",
+      "The namespace"
+    ],
+    "answer": "The pointed-to type's size",
+    "explanation": "Incrementing a typed pointer advances by sizeof its pointed-to type."
+  },
+  {
+    "id": 50,
+    "difficulty": "Medium",
+    "topic": "References & Pointers",
+    "question": "What can pass-by-reference allow a function to do?",
+    "options": [
+      "Modify the caller's object",
+      "Always create a copy",
+      "Only read constants",
+      "Prevent all changes"
+    ],
+    "answer": "Modify the caller's object",
+    "explanation": "A non-const reference parameter aliases the caller's object."
+  },
+  {
+    "id": 51,
+    "difficulty": "Hard",
+    "topic": "Inheritance",
+    "question": "Which syntax specifies a base class?",
+    "options": [
+      "class Dog : public Animal",
+      "class Dog -> Animal",
+      "class Dog inherits Animal",
+      "class Dog < Animal"
+    ],
+    "answer": "class Dog : public Animal",
+    "explanation": "C++ uses a colon followed by an inheritance access specifier."
+  },
+  {
+    "id": 52,
+    "difficulty": "Hard",
+    "topic": "Inheritance",
+    "question": "What is a virtual function used for?",
+    "options": [
+      "Supporting dynamic dispatch",
+      "Allocating arrays only",
+      "Reading input",
+      "Defining macros"
+    ],
+    "answer": "Supporting dynamic dispatch",
+    "explanation": "Virtual functions enable runtime polymorphic calls through base interfaces."
+  },
+  {
+    "id": 53,
+    "difficulty": "Hard",
+    "topic": "Inheritance",
+    "question": "Which keyword overrides a virtual function explicitly?",
+    "options": [
+      "override",
+      "virtualize",
+      "replace",
+      "overload"
+    ],
+    "answer": "override",
+    "explanation": "override tells the compiler the derived function is intended to override a base virtual function."
+  },
+  {
+    "id": 54,
+    "difficulty": "Hard",
+    "topic": "Inheritance",
+    "question": "What is a pure virtual function declared with?",
+    "options": [
+      "= 0",
+      "== 0",
+      "=> 0",
+      "pure 0"
+    ],
+    "answer": "= 0",
+    "explanation": "A pure virtual declaration ends with = 0."
+  },
+  {
+    "id": 55,
+    "difficulty": "Hard",
+    "topic": "Inheritance",
+    "question": "A class with at least one pure virtual function is commonly called what?",
+    "options": [
+      "Abstract class",
+      "Static class",
+      "Friend class",
+      "Template class"
+    ],
+    "answer": "Abstract class",
+    "explanation": "An abstract class cannot be instantiated directly."
+  },
+  {
+    "id": 56,
+    "difficulty": "Hard",
+    "topic": "Inheritance",
+    "question": "Which inheritance form has one base and multiple derived classes?",
+    "options": [
+      "Hierarchical",
+      "Multiple",
+      "Multilevel",
+      "Single"
+    ],
+    "answer": "Hierarchical",
+    "explanation": "Hierarchical inheritance has multiple derived classes from one base."
+  },
+  {
+    "id": 57,
+    "difficulty": "Hard",
+    "topic": "Inheritance",
+    "question": "Which inheritance form has a chain such as A -> B -> C?",
+    "options": [
+      "Multilevel",
+      "Hierarchical",
+      "Multiple",
+      "Flat"
+    ],
+    "answer": "Multilevel",
+    "explanation": "Multilevel inheritance forms a chain."
+  },
+  {
+    "id": 58,
+    "difficulty": "Hard",
+    "topic": "Inheritance",
+    "question": "What is multiple inheritance?",
+    "options": [
+      "A class derives from more than one base class",
+      "One base has many children",
+      "One class has many objects",
+      "A function has many arguments"
+    ],
+    "answer": "A class derives from more than one base class",
+    "explanation": "Multiple inheritance has more than one direct base."
+  },
+  {
+    "id": 59,
+    "difficulty": "Hard",
+    "topic": "Inheritance",
+    "question": "Why can a virtual destructor matter in a polymorphic base class?",
+    "options": [
+      "It allows correct derived cleanup through a base pointer",
+      "It sorts objects",
+      "It prevents constructors",
+      "It changes int size"
+    ],
+    "answer": "It allows correct derived cleanup through a base pointer",
+    "explanation": "A virtual destructor ensures derived destructors participate when deleting through a base pointer."
+  },
+  {
+    "id": 60,
+    "difficulty": "Hard",
+    "topic": "Inheritance",
+    "question": "Which access level is commonly used for inherited implementation members while restricting public interface exposure?",
+    "options": [
+      "protected",
+      "global",
+      "package",
+      "friendonly"
+    ],
+    "answer": "protected",
+    "explanation": "protected members are accessible in the class and derived classes."
+  },
+  {
+    "id": 61,
+    "difficulty": "Hard",
+    "topic": "Templates & Exceptions",
+    "question": "What is a function template used for?",
+    "options": [
+      "Writing generic functions",
+      "Opening files",
+      "Creating comments",
+      "Running threads"
+    ],
+    "answer": "Writing generic functions",
+    "explanation": "Templates allow code to work with multiple types."
+  },
+  {
+    "id": 62,
+    "difficulty": "Hard",
+    "topic": "Templates & Exceptions",
+    "question": "Which syntax introduces a template parameter?",
+    "options": [
+      "template <typename T>",
+      "generic <T>",
+      "template(T)",
+      "type <T>"
+    ],
+    "answer": "template <typename T>",
+    "explanation": "This is a standard function/class template declaration form."
+  },
+  {
+    "id": 63,
+    "difficulty": "Hard",
+    "topic": "Templates & Exceptions",
+    "question": "What is a class template?",
+    "options": [
+      "A generic class definition parameterized by types or values",
+      "A class with no members",
+      "A runtime class only",
+      "A header guard"
+    ],
+    "answer": "A generic class definition parameterized by types or values",
+    "explanation": "Class templates define families of related types."
+  },
+  {
+    "id": 64,
+    "difficulty": "Hard",
+    "topic": "Templates & Exceptions",
+    "question": "Which keyword throws an exception?",
+    "options": [
+      "throw",
+      "raise",
+      "except",
+      "error"
+    ],
+    "answer": "throw",
+    "explanation": "C++ uses throw to signal an exception."
+  },
+  {
+    "id": 65,
+    "difficulty": "Hard",
+    "topic": "Templates & Exceptions",
+    "question": "Which block handles an exception?",
+    "options": [
+      "catch",
+      "handle",
+      "except",
+      "recover"
+    ],
+    "answer": "catch",
+    "explanation": "catch handles an exception thrown from a try block."
+  },
+  {
+    "id": 66,
+    "difficulty": "Hard",
+    "topic": "Templates & Exceptions",
+    "question": "Which block contains code that may throw?",
+    "options": [
+      "try",
+      "test",
+      "attempt",
+      "check"
+    ],
+    "answer": "try",
+    "explanation": "A try block encloses code whose exceptions can be caught."
+  },
+  {
+    "id": 67,
+    "difficulty": "Hard",
+    "topic": "Templates & Exceptions",
+    "question": "What does std::exception provide?",
+    "options": [
+      "A standard base exception type",
+      "A container",
+      "A file mode",
+      "A thread"
+    ],
+    "answer": "A standard base exception type",
+    "explanation": "Many standard exception classes derive from std::exception."
+  },
+  {
+    "id": 68,
+    "difficulty": "Hard",
+    "topic": "Templates & Exceptions",
+    "question": "Which method commonly gives an exception message?",
+    "options": [
+      "what()",
+      "message()",
+      "text()",
+      "reasonOnly()"
+    ],
+    "answer": "what()",
+    "explanation": "std::exception::what() returns a descriptive C string."
+  },
+  {
+    "id": 69,
+    "difficulty": "Hard",
+    "topic": "Templates & Exceptions",
+    "question": "What does RAII connect resource management to?",
+    "options": [
+      "Object lifetime",
+      "Global variables only",
+      "Preprocessor order",
+      "CPU frequency"
+    ],
+    "answer": "Object lifetime",
+    "explanation": "RAII acquires/releases resources through object lifetime."
+  },
+  {
+    "id": 70,
+    "difficulty": "Hard",
+    "topic": "Templates & Exceptions",
+    "question": "Which smart pointer expresses exclusive ownership?",
+    "options": [
+      "std::unique_ptr",
+      "std::shared_ptr",
+      "std::weak_ptr",
+      "std::raw_ptr"
+    ],
+    "answer": "std::unique_ptr",
+    "explanation": "unique_ptr has exclusive ownership semantics."
+  },
+  {
+    "id": 71,
+    "difficulty": "Hard",
+    "topic": "Modern C++",
+    "question": "Which smart pointer supports shared ownership?",
+    "options": [
+      "std::shared_ptr",
+      "std::unique_ptr",
+      "std::weak_ptr",
+      "std::owner_ptr"
+    ],
+    "answer": "std::shared_ptr",
+    "explanation": "shared_ptr maintains shared ownership through reference counting."
+  },
+  {
+    "id": 72,
+    "difficulty": "Hard",
+    "topic": "Modern C++",
+    "question": "Which smart pointer observes a shared object without owning it?",
+    "options": [
+      "std::weak_ptr",
+      "std::unique_ptr",
+      "std::raw_ptr",
+      "std::observer"
+    ],
+    "answer": "std::weak_ptr",
+    "explanation": "weak_ptr does not contribute to shared ownership."
+  },
+  {
+    "id": 73,
+    "difficulty": "Hard",
+    "topic": "Modern C++",
+    "question": "Which keyword can infer a variable's type from its initializer?",
+    "options": [
+      "auto",
+      "infer",
+      "let",
+      "var"
+    ],
+    "answer": "auto",
+    "explanation": "auto performs compile-time type deduction from the initializer."
+  },
+  {
+    "id": 74,
+    "difficulty": "Hard",
+    "topic": "Modern C++",
+    "question": "Which keyword expresses that a function does not modify the object through a pointer/reference?",
+    "options": [
+      "const",
+      "readonly",
+      "immutable",
+      "fixed"
+    ],
+    "answer": "const",
+    "explanation": "const-qualified access prevents modification through that access path."
+  },
+  {
+    "id": 75,
+    "difficulty": "Hard",
+    "topic": "Modern C++",
+    "question": "What does constexpr indicate?",
+    "options": [
+      "A value/function can participate in compile-time evaluation when requirements are met",
+      "Always runtime only",
+      "A thread",
+      "A file"
+    ],
+    "answer": "A value/function can participate in compile-time evaluation when requirements are met",
+    "explanation": "constexpr enables compile-time evaluation where applicable."
+  },
+  {
+    "id": 76,
+    "difficulty": "Hard",
+    "topic": "Modern C++",
+    "question": "Which syntax is a lambda expression with no parameters?",
+    "options": [
+      "[]() {}",
+      "lambda() {}",
+      "<> {}",
+      "() => {}"
+    ],
+    "answer": "[]() {}",
+    "explanation": "C++ lambdas use capture brackets followed by a parameter list and body."
+  },
+  {
+    "id": 77,
+    "difficulty": "Hard",
+    "topic": "Modern C++",
+    "question": "What does the capture list [] in a lambda mean?",
+    "options": [
+      "Capture nothing",
+      "Capture everything",
+      "Capture this only",
+      "Capture globals only"
+    ],
+    "answer": "Capture nothing",
+    "explanation": "An empty capture list captures no automatic local variables."
+  },
+  {
+    "id": 78,
+    "difficulty": "Hard",
+    "topic": "Modern C++",
+    "question": "Which keyword can move from an object to another rather than copy resources?",
+    "options": [
+      "std::move",
+      "moveonly",
+      "transfer",
+      "relocate"
+    ],
+    "answer": "std::move",
+    "explanation": "std::move casts to an rvalue reference category to enable move operations."
+  },
+  {
+    "id": 79,
+    "difficulty": "Hard",
+    "topic": "Modern C++",
+    "question": "Which cast is generally used for well-defined compile-time checked down/up conversions within class hierarchies?",
+    "options": [
+      "dynamic_cast",
+      "reinterpret_cast only",
+      "text_cast",
+      "memory_cast"
+    ],
+    "answer": "dynamic_cast",
+    "explanation": "dynamic_cast performs runtime-checked polymorphic casts where applicable."
+  },
+  {
+    "id": 80,
+    "difficulty": "Hard",
+    "topic": "Modern C++",
+    "question": "Which cast is commonly used for numeric conversions and related compile-time conversions?",
+    "options": [
+      "static_cast",
+      "dynamic_cast",
+      "file_cast",
+      "safe_reinterpret"
+    ],
+    "answer": "static_cast",
+    "explanation": "static_cast is used for many explicit numeric and related conversions."
+  },
+  {
+    "id": 81,
+    "difficulty": "Medium",
+    "topic": "STL & Algorithms",
+    "question": "Which algorithm finds the first occurrence of a value in a range?",
+    "options": [
+      "std::find",
+      "std::searchValue",
+      "std::locate",
+      "std::index"
+    ],
+    "answer": "std::find",
+    "explanation": "std::find searches an iterator range for a value."
+  },
+  {
+    "id": 82,
+    "difficulty": "Medium",
+    "topic": "STL & Algorithms",
+    "question": "Which algorithm counts matching values?",
+    "options": [
+      "std::count",
+      "std::total",
+      "std::matches",
+      "std::frequencyOnly"
+    ],
+    "answer": "std::count",
+    "explanation": "std::count returns the number of equal elements in a range."
+  },
+  {
+    "id": 83,
+    "difficulty": "Medium",
+    "topic": "STL & Algorithms",
+    "question": "Which container provides fast average lookup by key without ordering?",
+    "options": [
+      "unordered_map",
+      "vector",
+      "set",
+      "list"
+    ],
+    "answer": "unordered_map",
+    "explanation": "unordered_map is hash-table based and does not maintain key order."
+  },
+  {
+    "id": 84,
+    "difficulty": "Medium",
+    "topic": "STL & Algorithms",
+    "question": "Which container stores key-value pairs with possibly duplicate keys?",
+    "options": [
+      "multimap",
+      "map",
+      "set",
+      "array"
+    ],
+    "answer": "multimap",
+    "explanation": "std::multimap permits equivalent keys."
+  },
+  {
+    "id": 85,
+    "difficulty": "Medium",
+    "topic": "STL & Algorithms",
+    "question": "Which container permits duplicate values while maintaining sorted order?",
+    "options": [
+      "multiset",
+      "set",
+      "unordered_map",
+      "vectorOnly"
+    ],
+    "answer": "multiset",
+    "explanation": "std::multiset permits equivalent keys and maintains ordering."
+  },
+  {
+    "id": 86,
+    "difficulty": "Medium",
+    "topic": "STL & Algorithms",
+    "question": "Which method removes the last element of a vector?",
+    "options": [
+      "pop_back()",
+      "remove_last()",
+      "erase_last()",
+      "delete_back()"
+    ],
+    "answer": "pop_back()",
+    "explanation": "vector::pop_back removes its last element."
+  },
+  {
+    "id": 87,
+    "difficulty": "Medium",
+    "topic": "STL & Algorithms",
+    "question": "Which method adds an element to the end of a vector?",
+    "options": [
+      "push_back()",
+      "append_end()",
+      "add()",
+      "insert_end_only()"
+    ],
+    "answer": "push_back()",
+    "explanation": "vector::push_back appends an element."
+  },
+  {
+    "id": 88,
+    "difficulty": "Medium",
+    "topic": "STL & Algorithms",
+    "question": "Which vector method changes the number of elements?",
+    "options": [
+      "resize()",
+      "reshape()",
+      "length()",
+      "change_size_only()"
+    ],
+    "answer": "resize()",
+    "explanation": "resize changes the vector's size."
+  },
+  {
+    "id": 89,
+    "difficulty": "Medium",
+    "topic": "STL & Algorithms",
+    "question": "Which algorithm reverses a range?",
+    "options": [
+      "std::reverse",
+      "std::backward",
+      "std::flip",
+      "std::invertRange"
+    ],
+    "answer": "std::reverse",
+    "explanation": "std::reverse reverses elements in an iterator range."
+  },
+  {
+    "id": 90,
+    "difficulty": "Medium",
+    "topic": "STL & Algorithms",
+    "question": "Which iterator operation advances an iterator by n positions safely for random-access iterators?",
+    "options": [
+      "it + n",
+      "it * n",
+      "it / n",
+      "it ^ n"
+    ],
+    "answer": "it + n",
+    "explanation": "Random-access iterators support arithmetic such as it + n."
+  },
+  {
+    "id": 91,
+    "difficulty": "Hard",
+    "topic": "Advanced C++",
+    "question": "What does std::move actually do?",
+    "options": [
+      "It casts an expression to an xvalue; a move constructor/assignment may then transfer resources",
+      "It physically moves bytes by itself",
+      "It deletes the source immediately",
+      "It creates a thread"
+    ],
+    "answer": "It casts an expression to an xvalue; a move constructor/assignment may then transfer resources",
+    "explanation": "std::move is a cast-like utility; the type's move operations perform the transfer."
+  },
+  {
+    "id": 92,
+    "difficulty": "Hard",
+    "topic": "Advanced C++",
+    "question": "What is the rule of five about?",
+    "options": [
+      "Special member functions related to ownership: destructor, copy/move constructors and copy/move assignments",
+      "Five loops in every class",
+      "Five access specifiers",
+      "Five STL containers"
+    ],
+    "answer": "Special member functions related to ownership: destructor, copy/move constructors and copy/move assignments",
+    "explanation": "The rule of five concerns implementing or deleting five special member functions when resource ownership requires it."
+  },
+  {
+    "id": 93,
+    "difficulty": "Hard",
+    "topic": "Advanced C++",
+    "question": "What is a copy constructor's typical parameter form?",
+    "options": [
+      "const T&",
+      "T* only",
+      "int T",
+      "T&& only"
+    ],
+    "answer": "const T&",
+    "explanation": "A conventional copy constructor takes a const reference to the same type."
+  },
+  {
+    "id": 94,
+    "difficulty": "Hard",
+    "topic": "Advanced C++",
+    "question": "What is a move constructor's typical parameter form?",
+    "options": [
+      "T&&",
+      "const T*",
+      "T& only",
+      "int&& only"
+    ],
+    "answer": "T&&",
+    "explanation": "A move constructor commonly takes an rvalue reference to the same type."
+  },
+  {
+    "id": 95,
+    "difficulty": "Hard",
+    "topic": "Advanced C++",
+    "question": "What is function overriding?",
+    "options": [
+      "A derived class provides a new implementation of a virtual base function with the same signature",
+      "Using two functions with different parameters",
+      "Defining a macro",
+      "Calling a constructor"
+    ],
+    "answer": "A derived class provides a new implementation of a virtual base function with the same signature",
+    "explanation": "Overriding changes the implementation selected for a virtual function in a derived class."
+  },
+  {
+    "id": 96,
+    "difficulty": "Hard",
+    "topic": "Advanced C++",
+    "question": "What is function overloading?",
+    "options": [
+      "Multiple functions with the same name but different parameter lists",
+      "A derived implementation of a virtual function",
+      "Multiple namespaces with one name",
+      "One function calling itself"
+    ],
+    "answer": "Multiple functions with the same name but different parameter lists",
+    "explanation": "Overloads differ in their parameter lists."
+  },
+  {
+    "id": 97,
+    "difficulty": "Hard",
+    "topic": "Advanced C++",
+    "question": "Which operator cannot be overloaded as a user-defined operator in C++?",
+    "options": [
+      "::",
+      "+",
+      "==",
+      "[]"
+    ],
+    "answer": "::",
+    "explanation": "The scope resolution operator :: cannot be overloaded."
+  },
+  {
+    "id": 98,
+    "difficulty": "Hard",
+    "topic": "Advanced C++",
+    "question": "What does a namespace help prevent?",
+    "options": [
+      "Name collisions",
+      "Memory leaks automatically",
+      "Syntax errors only",
+      "CPU overheating"
+    ],
+    "answer": "Name collisions",
+    "explanation": "Namespaces group names and reduce collisions between identifiers."
+  },
+  {
+    "id": 99,
+    "difficulty": "Hard",
+    "topic": "Advanced C++",
+    "question": "Which keyword declares a friend function?",
+    "options": [
+      "friend",
+      "ally",
+      "external",
+      "access"
+    ],
+    "answer": "friend",
+    "explanation": "A friend declaration grants specified non-member functions or classes access to private/protected members."
+  },
+  {
+    "id": 100,
+    "difficulty": "Hard",
+    "topic": "Advanced C++",
+    "question": "What is an lvalue roughly associated with?",
+    "options": [
+      "An expression referring to an object with an identifiable location",
+      "Only a temporary literal",
+      "A namespace",
+      "A header"
+    ],
+    "answer": "An expression referring to an object with an identifiable location",
+    "explanation": "The standard notion of lvalue is tied to expressions that identify objects/locations."
+  }
+]

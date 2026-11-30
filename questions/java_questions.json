@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which method is the entry point of a standard Java application?",
+    "options": [
+      "main()",
+      "start()",
+      "run()",
+      "begin()"
+    ],
+    "answer": "main()",
+    "explanation": "A standard application uses public static void main(String[] args)."
+  },
+  {
+    "id": 2,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which keyword declares a class in Java?",
+    "options": [
+      "class",
+      "define",
+      "type",
+      "struct"
+    ],
+    "answer": "class",
+    "explanation": "The class keyword declares a class."
+  },
+  {
+    "id": 3,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which keyword creates an object?",
+    "options": [
+      "new",
+      "create",
+      "make",
+      "object"
+    ],
+    "answer": "new",
+    "explanation": "new creates an object and invokes its constructor."
+  },
+  {
+    "id": 4,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which primitive type stores whole numbers commonly used for integers?",
+    "options": [
+      "int",
+      "float",
+      "char",
+      "boolean"
+    ],
+    "answer": "int",
+    "explanation": "int is Java's 32-bit signed integer primitive."
+  },
+  {
+    "id": 5,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which primitive type stores true or false?",
+    "options": [
+      "boolean",
+      "bool",
+      "bit",
+      "logical"
+    ],
+    "answer": "boolean",
+    "explanation": "boolean represents true or false."
+  },
+  {
+    "id": 6,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which type stores a single UTF-16 code unit?",
+    "options": [
+      "char",
+      "string",
+      "byte",
+      "text"
+    ],
+    "answer": "char",
+    "explanation": "Java char is a 16-bit UTF-16 code unit."
+  },
+  {
+    "id": 7,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which keyword prevents a variable from being reassigned?",
+    "options": [
+      "final",
+      "const",
+      "fixed",
+      "immutable"
+    ],
+    "answer": "final",
+    "explanation": "A final variable can be assigned once."
+  },
+  {
+    "id": 8,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which operator tests primitive equality?",
+    "options": [
+      "==",
+      "=",
+      "equals",
+      "==="
+    ],
+    "answer": "==",
+    "explanation": "== compares primitive values; object content comparison commonly uses equals()."
+  },
+  {
+    "id": 9,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which method prints a line to standard output?",
+    "options": [
+      "System.out.println()",
+      "Console.writeLine()",
+      "print.line()",
+      "System.printLine()"
+    ],
+    "answer": "System.out.println()",
+    "explanation": "println prints the argument followed by a line terminator."
+  },
+  {
+    "id": 10,
+    "difficulty": "Easy",
+    "topic": "Basics",
+    "question": "Which package is automatically imported for basic classes such as String?",
+    "options": [
+      "java.lang",
+      "java.util",
+      "java.io",
+      "java.net"
+    ],
+    "answer": "java.lang",
+    "explanation": "java.lang is automatically imported."
+  },
+  {
+    "id": 11,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "What is encapsulation?",
+    "options": [
+      "Bundling data and methods while controlling access",
+      "Creating many threads",
+      "Converting source to bytecode",
+      "Sorting objects"
+    ],
+    "answer": "Bundling data and methods while controlling access",
+    "explanation": "Encapsulation combines state and behavior and uses access control."
+  },
+  {
+    "id": 12,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which access modifier allows access from any class, subject to normal package/module rules?",
+    "options": [
+      "public",
+      "private",
+      "protected",
+      "local"
+    ],
+    "answer": "public",
+    "explanation": "public is the broadest class-member access modifier."
+  },
+  {
+    "id": 13,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which access modifier restricts direct member access to the declaring class?",
+    "options": [
+      "private",
+      "public",
+      "protected",
+      "default"
+    ],
+    "answer": "private",
+    "explanation": "private members are directly accessible within their declaring class."
+  },
+  {
+    "id": 14,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "What is inheritance in Java?",
+    "options": [
+      "A class deriving from another class",
+      "A variable copying a value",
+      "A package import",
+      "A loop"
+    ],
+    "answer": "A class deriving from another class",
+    "explanation": "extends creates class inheritance."
+  },
+  {
+    "id": 15,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which keyword is used for class inheritance?",
+    "options": [
+      "extends",
+      "inherits",
+      "base",
+      "superclass"
+    ],
+    "answer": "extends",
+    "explanation": "A class declaration can use extends BaseClass."
+  },
+  {
+    "id": 16,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which keyword refers to the immediate superclass?",
+    "options": [
+      "super",
+      "parent",
+      "base",
+      "upper"
+    ],
+    "answer": "super",
+    "explanation": "super accesses superclass members and constructors."
+  },
+  {
+    "id": 17,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which keyword refers to the current object?",
+    "options": [
+      "this",
+      "self",
+      "current",
+      "object"
+    ],
+    "answer": "this",
+    "explanation": "this refers to the current instance."
+  },
+  {
+    "id": 18,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "What is method overloading?",
+    "options": [
+      "Same method name with different parameter lists",
+      "Replacing a superclass method at runtime",
+      "Creating an object",
+      "Hiding a class"
+    ],
+    "answer": "Same method name with different parameter lists",
+    "explanation": "Overloads are distinguished by parameter lists."
+  },
+  {
+    "id": 19,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "What is method overriding?",
+    "options": [
+      "A subclass provides a compatible implementation of an inherited method",
+      "Two methods have different names",
+      "A method has two parameters",
+      "A class has two constructors"
+    ],
+    "answer": "A subclass provides a compatible implementation of an inherited method",
+    "explanation": "Overriding changes inherited behavior."
+  },
+  {
+    "id": 20,
+    "difficulty": "Easy",
+    "topic": "OOP",
+    "question": "Which annotation commonly indicates intended method overriding?",
+    "options": [
+      "@Override",
+      "@Overload",
+      "@InheritedMethod",
+      "@Replace"
+    ],
+    "answer": "@Override",
+    "explanation": "@Override asks the compiler to verify that a method overrides an inherited method."
+  },
+  {
+    "id": 21,
+    "difficulty": "Easy",
+    "topic": "Arrays & Strings",
+    "question": "What is the first index of a Java array?",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "Depends on JVM"
+    ],
+    "answer": "0",
+    "explanation": "Java arrays are zero-indexed."
+  },
+  {
+    "id": 22,
+    "difficulty": "Easy",
+    "topic": "Arrays & Strings",
+    "question": "Which property gives an array's number of elements?",
+    "options": [
+      "length",
+      "size()",
+      "count()",
+      "length()"
+    ],
+    "answer": "length",
+    "explanation": "Arrays have a length field."
+  },
+  {
+    "id": 23,
+    "difficulty": "Easy",
+    "topic": "Arrays & Strings",
+    "question": "Which class represents mutable character sequences commonly used for efficient modifications?",
+    "options": [
+      "StringBuilder",
+      "String",
+      "CharacterArray",
+      "TextBuilder"
+    ],
+    "answer": "StringBuilder",
+    "explanation": "StringBuilder is mutable and suited to repeated modifications."
+  },
+  {
+    "id": 24,
+    "difficulty": "Easy",
+    "topic": "Arrays & Strings",
+    "question": "Are Java String objects mutable?",
+    "options": [
+      "No",
+      "Yes always",
+      "Only static Strings",
+      "Only in arrays"
+    ],
+    "answer": "No",
+    "explanation": "String is immutable."
+  },
+  {
+    "id": 25,
+    "difficulty": "Easy",
+    "topic": "Arrays & Strings",
+    "question": "Which method compares String contents?",
+    "options": [
+      "equals()",
+      "==",
+      "compareAddress()",
+      "same()"
+    ],
+    "answer": "equals()",
+    "explanation": "equals compares String content."
+  },
+  {
+    "id": 26,
+    "difficulty": "Easy",
+    "topic": "Arrays & Strings",
+    "question": "Which method returns the number of characters in a String?",
+    "options": [
+      "length()",
+      "size",
+      "count()",
+      "charsCount"
+    ],
+    "answer": "length()",
+    "explanation": "String.length() returns its length."
+  },
+  {
+    "id": 27,
+    "difficulty": "Easy",
+    "topic": "Arrays & Strings",
+    "question": "Which method extracts part of a String?",
+    "options": [
+      "substring()",
+      "slice()",
+      "part()",
+      "extract()"
+    ],
+    "answer": "substring()",
+    "explanation": "substring returns a portion of a String."
+  },
+  {
+    "id": 28,
+    "difficulty": "Easy",
+    "topic": "Arrays & Strings",
+    "question": "Which method converts a String to lowercase?",
+    "options": [
+      "toLowerCase()",
+      "lower()",
+      "lowercase()",
+      "downcase()"
+    ],
+    "answer": "toLowerCase()",
+    "explanation": "toLowerCase returns a lowercase String."
+  },
+  {
+    "id": 29,
+    "difficulty": "Easy",
+    "topic": "Arrays & Strings",
+    "question": "Which utility sorts an array of primitives?",
+    "options": [
+      "Arrays.sort()",
+      "Array.sort()",
+      "Collections.arraySort()",
+      "sortArray()"
+    ],
+    "answer": "Arrays.sort()",
+    "explanation": "java.util.Arrays provides sort methods."
+  },
+  {
+    "id": 30,
+    "difficulty": "Easy",
+    "topic": "Arrays & Strings",
+    "question": "Which package contains Arrays?",
+    "options": [
+      "java.util",
+      "java.lang",
+      "java.io",
+      "java.sql"
+    ],
+    "answer": "java.util",
+    "explanation": "Arrays is in java.util."
+  },
+  {
+    "id": 31,
+    "difficulty": "Medium",
+    "topic": "Collections",
+    "question": "Which interface represents an ordered collection that can contain duplicates?",
+    "options": [
+      "List",
+      "Set",
+      "Map",
+      "QueueOnly"
+    ],
+    "answer": "List",
+    "explanation": "List is ordered and generally permits duplicates."
+  },
+  {
+    "id": 32,
+    "difficulty": "Medium",
+    "topic": "Collections",
+    "question": "Which interface represents a collection that does not permit duplicate elements?",
+    "options": [
+      "Set",
+      "List",
+      "Map",
+      "Array"
+    ],
+    "answer": "Set",
+    "explanation": "Set models unique elements."
+  },
+  {
+    "id": 33,
+    "difficulty": "Medium",
+    "topic": "Collections",
+    "question": "Which interface maps keys to values?",
+    "options": [
+      "Map",
+      "List",
+      "Set",
+      "IterableOnly"
+    ],
+    "answer": "Map",
+    "explanation": "Map stores key-value associations."
+  },
+  {
+    "id": 34,
+    "difficulty": "Medium",
+    "topic": "Collections",
+    "question": "Which class is a resizable array implementation of List?",
+    "options": [
+      "ArrayList",
+      "HashSet",
+      "TreeMap",
+      "ArrayDequeOnly"
+    ],
+    "answer": "ArrayList",
+    "explanation": "ArrayList implements List using a resizable array."
+  },
+  {
+    "id": 35,
+    "difficulty": "Medium",
+    "topic": "Collections",
+    "question": "Which class is a hash-based Set implementation?",
+    "options": [
+      "HashSet",
+      "ArrayList",
+      "TreeSetMap",
+      "HashMapList"
+    ],
+    "answer": "HashSet",
+    "explanation": "HashSet uses hashing for set membership."
+  },
+  {
+    "id": 36,
+    "difficulty": "Medium",
+    "topic": "Collections",
+    "question": "Which map implementation maintains keys in sorted order?",
+    "options": [
+      "TreeMap",
+      "HashMap",
+      "ArrayList",
+      "HashSet"
+    ],
+    "answer": "TreeMap",
+    "explanation": "TreeMap orders keys according to their natural ordering or comparator."
+  },
+  {
+    "id": 37,
+    "difficulty": "Medium",
+    "topic": "Collections",
+    "question": "Which map implementation permits one null key and multiple null values?",
+    "options": [
+      "HashMap",
+      "TreeMap only",
+      "Hashtable only",
+      "EnumMap only"
+    ],
+    "answer": "HashMap",
+    "explanation": "HashMap permits a null key and null values."
+  },
+  {
+    "id": 38,
+    "difficulty": "Medium",
+    "topic": "Collections",
+    "question": "Which method adds an element to a List?",
+    "options": [
+      "add()",
+      "put()",
+      "insertValueOnly()",
+      "pushOnly()"
+    ],
+    "answer": "add()",
+    "explanation": "List implementations provide add()."
+  },
+  {
+    "id": 39,
+    "difficulty": "Medium",
+    "topic": "Collections",
+    "question": "Which method gets an element from a List by index?",
+    "options": [
+      "get()",
+      "fetch()",
+      "at()",
+      "readIndex()"
+    ],
+    "answer": "get()",
+    "explanation": "List.get(index) returns the element at that index."
+  },
+  {
+    "id": 40,
+    "difficulty": "Medium",
+    "topic": "Collections",
+    "question": "Which collection is designed for LIFO stack behavior?",
+    "options": [
+      "Deque",
+      "HashMap",
+      "TreeSet",
+      "ListOnly"
+    ],
+    "answer": "Deque",
+    "explanation": "Deque supports stack-like operations at either end."
+  },
+  {
+    "id": 41,
+    "difficulty": "Medium",
+    "topic": "Exceptions",
+    "question": "Which keyword starts a block that may throw exceptions?",
+    "options": [
+      "try",
+      "check",
+      "attempt",
+      "risk"
+    ],
+    "answer": "try",
+    "explanation": "try encloses code for exception handling."
+  },
+  {
+    "id": 42,
+    "difficulty": "Medium",
+    "topic": "Exceptions",
+    "question": "Which keyword handles an exception?",
+    "options": [
+      "catch",
+      "handle",
+      "except",
+      "rescue"
+    ],
+    "answer": "catch",
+    "explanation": "catch handles exceptions thrown from a try block."
+  },
+  {
+    "id": 43,
+    "difficulty": "Medium",
+    "topic": "Exceptions",
+    "question": "Which keyword always runs after try/catch when applicable?",
+    "options": [
+      "finally",
+      "final",
+      "finish",
+      "always"
+    ],
+    "answer": "finally",
+    "explanation": "finally is used for cleanup code."
+  },
+  {
+    "id": 44,
+    "difficulty": "Medium",
+    "topic": "Exceptions",
+    "question": "Which keyword explicitly throws an exception?",
+    "options": [
+      "throw",
+      "throws",
+      "raise",
+      "error"
+    ],
+    "answer": "throw",
+    "explanation": "throw creates/signals an exception instance."
+  },
+  {
+    "id": 45,
+    "difficulty": "Medium",
+    "topic": "Exceptions",
+    "question": "Which keyword declares checked exceptions in a method signature?",
+    "options": [
+      "throws",
+      "throw",
+      "exception",
+      "raises"
+    ],
+    "answer": "throws",
+    "explanation": "throws lists exceptions that a method may propagate."
+  },
+  {
+    "id": 46,
+    "difficulty": "Medium",
+    "topic": "Exceptions",
+    "question": "Which class is the root of Java's throwable hierarchy?",
+    "options": [
+      "Throwable",
+      "Exception",
+      "Error",
+      "Object"
+    ],
+    "answer": "Throwable",
+    "explanation": "Throwable is the superclass of Exception and Error."
+  },
+  {
+    "id": 47,
+    "difficulty": "Medium",
+    "topic": "Exceptions",
+    "question": "Which is a checked exception?",
+    "options": [
+      "IOException",
+      "NullPointerException",
+      "ArithmeticException",
+      "IllegalArgumentException"
+    ],
+    "answer": "IOException",
+    "explanation": "IOException is checked."
+  },
+  {
+    "id": 48,
+    "difficulty": "Medium",
+    "topic": "Exceptions",
+    "question": "Which is an unchecked exception?",
+    "options": [
+      "NullPointerException",
+      "IOException",
+      "SQLException",
+      "ClassNotFoundException"
+    ],
+    "answer": "NullPointerException",
+    "explanation": "RuntimeException subclasses are unchecked."
+  },
+  {
+    "id": 49,
+    "difficulty": "Medium",
+    "topic": "Exceptions",
+    "question": "What should a catch block generally do?",
+    "options": [
+      "Handle or report the exceptional condition appropriately",
+      "Restart the JVM always",
+      "Ignore all errors",
+      "Compile the program"
+    ],
+    "answer": "Handle or report the exceptional condition appropriately",
+    "explanation": "A catch block provides handling for the caught exception."
+  },
+  {
+    "id": 50,
+    "difficulty": "Medium",
+    "topic": "Exceptions",
+    "question": "Can a try statement have multiple catch blocks?",
+    "options": [
+      "Yes",
+      "No",
+      "Only two",
+      "Only for Error"
+    ],
+    "answer": "Yes",
+    "explanation": "Multiple catch blocks can handle different exception types."
+  },
+  {
+    "id": 51,
+    "difficulty": "Medium",
+    "topic": "Interfaces & Abstract Classes",
+    "question": "Which keyword declares an interface?",
+    "options": [
+      "interface",
+      "implements",
+      "abstract",
+      "protocol"
+    ],
+    "answer": "interface",
+    "explanation": "interface declares an interface."
+  },
+  {
+    "id": 52,
+    "difficulty": "Medium",
+    "topic": "Interfaces & Abstract Classes",
+    "question": "Which keyword says a class implements an interface?",
+    "options": [
+      "implements",
+      "extends",
+      "uses",
+      "inherits"
+    ],
+    "answer": "implements",
+    "explanation": "A class implements one or more interfaces."
+  },
+  {
+    "id": 53,
+    "difficulty": "Medium",
+    "topic": "Interfaces & Abstract Classes",
+    "question": "Can a Java class extend multiple classes?",
+    "options": [
+      "No",
+      "Yes",
+      "Only abstract classes",
+      "Only interfaces"
+    ],
+    "answer": "No",
+    "explanation": "Java classes have single class inheritance."
+  },
+  {
+    "id": 54,
+    "difficulty": "Medium",
+    "topic": "Interfaces & Abstract Classes",
+    "question": "Can a Java class implement multiple interfaces?",
+    "options": [
+      "Yes",
+      "No",
+      "Only one",
+      "Only if final"
+    ],
+    "answer": "Yes",
+    "explanation": "A class can implement multiple interfaces."
+  },
+  {
+    "id": 55,
+    "difficulty": "Medium",
+    "topic": "Interfaces & Abstract Classes",
+    "question": "Which keyword declares an abstract class?",
+    "options": [
+      "abstract",
+      "virtual",
+      "interface",
+      "base"
+    ],
+    "answer": "abstract",
+    "explanation": "abstract class declares an abstract class."
+  },
+  {
+    "id": 56,
+    "difficulty": "Medium",
+    "topic": "Interfaces & Abstract Classes",
+    "question": "Can an abstract class be instantiated directly?",
+    "options": [
+      "No",
+      "Yes",
+      "Only with new abstract",
+      "Only in main"
+    ],
+    "answer": "No",
+    "explanation": "Abstract classes cannot be directly instantiated."
+  },
+  {
+    "id": 57,
+    "difficulty": "Medium",
+    "topic": "Interfaces & Abstract Classes",
+    "question": "Can an interface contain default methods?",
+    "options": [
+      "Yes",
+      "No",
+      "Only before Java 8",
+      "Only static interfaces"
+    ],
+    "answer": "Yes",
+    "explanation": "Java interfaces can define default methods."
+  },
+  {
+    "id": 58,
+    "difficulty": "Medium",
+    "topic": "Interfaces & Abstract Classes",
+    "question": "Which interface method modifier makes an implementation optional through a default body?",
+    "options": [
+      "default",
+      "optional",
+      "virtual",
+      "body"
+    ],
+    "answer": "default",
+    "explanation": "default methods provide an implementation in an interface."
+  },
+  {
+    "id": 59,
+    "difficulty": "Medium",
+    "topic": "Interfaces & Abstract Classes",
+    "question": "What is polymorphism?",
+    "options": [
+      "Using a common type/interface for objects with different implementations",
+      "Creating private variables",
+      "Reading files",
+      "Allocating arrays"
+    ],
+    "answer": "Using a common type/interface for objects with different implementations",
+    "explanation": "Polymorphism lets a common interface refer to different concrete implementations."
+  },
+  {
+    "id": 60,
+    "difficulty": "Medium",
+    "topic": "Interfaces & Abstract Classes",
+    "question": "Which type can be used as a reference to any object?",
+    "options": [
+      "Object",
+      "Any",
+      "Universal",
+      "RootOnly"
+    ],
+    "answer": "Object",
+    "explanation": "java.lang.Object is the root class for Java reference types."
+  },
+  {
+    "id": 61,
+    "difficulty": "Hard",
+    "topic": "Generics & Lambda",
+    "question": "What do generics provide?",
+    "options": [
+      "Compile-time type parameterization",
+      "Runtime macros",
+      "Memory addresses",
+      "Thread scheduling"
+    ],
+    "answer": "Compile-time type parameterization",
+    "explanation": "Generics allow classes and methods to operate on parameterized types."
+  },
+  {
+    "id": 62,
+    "difficulty": "Hard",
+    "topic": "Generics & Lambda",
+    "question": "Which syntax declares a generic type parameter?",
+    "options": [
+      "<T>",
+      "(T)",
+      "[T]",
+      "{T}"
+    ],
+    "answer": "<T>",
+    "explanation": "A declaration such as class Box<T> uses <T>."
+  },
+  {
+    "id": 63,
+    "difficulty": "Hard",
+    "topic": "Generics & Lambda",
+    "question": "What is type erasure?",
+    "options": [
+      "Generic type information is largely removed from runtime representations",
+      "Deleting source files",
+      "Removing exceptions",
+      "Clearing arrays"
+    ],
+    "answer": "Generic type information is largely removed from runtime representations",
+    "explanation": "Java generics are implemented primarily through type erasure."
+  },
+  {
+    "id": 64,
+    "difficulty": "Hard",
+    "topic": "Generics & Lambda",
+    "question": "Which interface is commonly used for a lambda taking one argument and returning a result?",
+    "options": [
+      "Function<T,R>",
+      "Runnable",
+      "Consumer<T> only",
+      "Supplier<T>"
+    ],
+    "answer": "Function<T,R>",
+    "explanation": "Function represents a one-argument function returning a result."
+  },
+  {
+    "id": 65,
+    "difficulty": "Hard",
+    "topic": "Generics & Lambda",
+    "question": "Which functional interface takes an argument and returns no result?",
+    "options": [
+      "Consumer<T>",
+      "Function<T,R>",
+      "Supplier<T>",
+      "Predicate<T>"
+    ],
+    "answer": "Consumer<T>",
+    "explanation": "Consumer accepts one argument and returns void."
+  },
+  {
+    "id": 66,
+    "difficulty": "Hard",
+    "topic": "Generics & Lambda",
+    "question": "Which functional interface supplies a value without an input?",
+    "options": [
+      "Supplier<T>",
+      "Consumer<T>",
+      "Function<T,R>",
+      "Predicate<T>"
+    ],
+    "answer": "Supplier<T>",
+    "explanation": "Supplier.get() produces a value without an input parameter."
+  },
+  {
+    "id": 67,
+    "difficulty": "Hard",
+    "topic": "Generics & Lambda",
+    "question": "Which functional interface returns boolean for one input?",
+    "options": [
+      "Predicate<T>",
+      "Supplier<T>",
+      "Consumer<T>",
+      "Function<T,R>"
+    ],
+    "answer": "Predicate<T>",
+    "explanation": "Predicate.test() returns boolean."
+  },
+  {
+    "id": 68,
+    "difficulty": "Hard",
+    "topic": "Generics & Lambda",
+    "question": "What is a lambda expression?",
+    "options": [
+      "A concise function-like expression used with functional interfaces",
+      "A class constructor only",
+      "A package",
+      "A checked exception"
+    ],
+    "answer": "A concise function-like expression used with functional interfaces",
+    "explanation": "Lambdas provide implementations for functional interfaces."
+  },
+  {
+    "id": 69,
+    "difficulty": "Hard",
+    "topic": "Generics & Lambda",
+    "question": "Which symbol separates lambda parameters from its body?",
+    "options": [
+      "->",
+      "=>",
+      "::",
+      "|>"
+    ],
+    "answer": "->",
+    "explanation": "Java lambdas use -> between parameters and body."
+  },
+  {
+    "id": 70,
+    "difficulty": "Hard",
+    "topic": "Generics & Lambda",
+    "question": "Which operator references a method or constructor for use in functional contexts?",
+    "options": [
+      "::",
+      "->",
+      "=>",
+      "##"
+    ],
+    "answer": "::",
+    "explanation": "The method reference operator is ::."
+  },
+  {
+    "id": 71,
+    "difficulty": "Hard",
+    "topic": "Threads",
+    "question": "Which interface can define a task executed by a Thread?",
+    "options": [
+      "Runnable",
+      "CallableOnly",
+      "Task",
+      "Threadable"
+    ],
+    "answer": "Runnable",
+    "explanation": "Runnable's run() method represents a task."
+  },
+  {
+    "id": 72,
+    "difficulty": "Hard",
+    "topic": "Threads",
+    "question": "Which method starts a new thread of execution when called on a Thread?",
+    "options": [
+      "start()",
+      "run()",
+      "begin()",
+      "execute()"
+    ],
+    "answer": "start()",
+    "explanation": "Calling start() schedules the thread and eventually invokes run()."
+  },
+  {
+    "id": 73,
+    "difficulty": "Hard",
+    "topic": "Threads",
+    "question": "What happens if run() is called directly on a Thread object?",
+    "options": [
+      "It executes in the current thread like a normal method call",
+      "It always creates two threads",
+      "It throws checked exception",
+      "It stops the JVM"
+    ],
+    "answer": "It executes in the current thread like a normal method call",
+    "explanation": "start(), not direct run(), is what starts a new thread."
+  },
+  {
+    "id": 74,
+    "difficulty": "Hard",
+    "topic": "Threads",
+    "question": "Which method pauses the current thread for a period?",
+    "options": [
+      "Thread.sleep()",
+      "Thread.waitFor()",
+      "Thread.pause()",
+      "Thread.delay()"
+    ],
+    "answer": "Thread.sleep()",
+    "explanation": "Thread.sleep pauses the current thread."
+  },
+  {
+    "id": 75,
+    "difficulty": "Hard",
+    "topic": "Threads",
+    "question": "Which keyword helps protect a critical section from concurrent access?",
+    "options": [
+      "synchronized",
+      "atomic",
+      "locked",
+      "mutex"
+    ],
+    "answer": "synchronized",
+    "explanation": "synchronized provides monitor-based mutual exclusion."
+  },
+  {
+    "id": 76,
+    "difficulty": "Hard",
+    "topic": "Threads",
+    "question": "What is a race condition?",
+    "options": [
+      "Behavior depending on timing/interleaving of concurrent operations",
+      "A sorting algorithm",
+      "A compiler warning",
+      "A type conversion"
+    ],
+    "answer": "Behavior depending on timing/interleaving of concurrent operations",
+    "explanation": "A race occurs when correctness depends on uncontrolled timing of accesses."
+  },
+  {
+    "id": 77,
+    "difficulty": "Hard",
+    "topic": "Threads",
+    "question": "Which interface represents a result that can be obtained from an asynchronous task?",
+    "options": [
+      "Future",
+      "Result",
+      "AsyncValue",
+      "PromiseOnly"
+    ],
+    "answer": "Future",
+    "explanation": "Future represents a result that may become available later."
+  },
+  {
+    "id": 78,
+    "difficulty": "Hard",
+    "topic": "Threads",
+    "question": "Which executor framework class manages a pool of worker threads?",
+    "options": [
+      "ExecutorService",
+      "ThreadPoolOnly",
+      "WorkerManager",
+      "ExecutorClass"
+    ],
+    "answer": "ExecutorService",
+    "explanation": "ExecutorService manages task execution and commonly thread pools."
+  },
+  {
+    "id": 79,
+    "difficulty": "Hard",
+    "topic": "Threads",
+    "question": "Why is volatile not a general replacement for synchronized?",
+    "options": [
+      "It provides visibility/order guarantees but not compound-operation atomicity",
+      "It always locks a monitor",
+      "It disables threads",
+      "It only works for strings"
+    ],
+    "answer": "It provides visibility/order guarantees but not compound-operation atomicity",
+    "explanation": "volatile does not make compound read-modify-write operations atomic."
+  },
+  {
+    "id": 80,
+    "difficulty": "Hard",
+    "topic": "Threads",
+    "question": "What is deadlock?",
+    "options": [
+      "Threads waiting indefinitely for resources held by each other",
+      "A thread finishing normally",
+      "A compiler optimization",
+      "A garbage collection cycle"
+    ],
+    "answer": "Threads waiting indefinitely for resources held by each other",
+    "explanation": "Deadlock occurs when threads form a circular wait for resources."
+  },
+  {
+    "id": 81,
+    "difficulty": "Easy",
+    "topic": "JVM & Memory",
+    "question": "What does JVM stand for?",
+    "options": [
+      "Java Virtual Machine",
+      "Java Variable Manager",
+      "Java Visual Model",
+      "Java Version Module"
+    ],
+    "answer": "Java Virtual Machine",
+    "explanation": "JVM executes Java bytecode."
+  },
+  {
+    "id": 82,
+    "difficulty": "Easy",
+    "topic": "JVM & Memory",
+    "question": "What does JDK stand for?",
+    "options": [
+      "Java Development Kit",
+      "Java Debug Kernel",
+      "Java Deployment Key",
+      "Java Data Kit"
+    ],
+    "answer": "Java Development Kit",
+    "explanation": "JDK includes tools for developing Java programs."
+  },
+  {
+    "id": 83,
+    "difficulty": "Easy",
+    "topic": "JVM & Memory",
+    "question": "What does JRE stand for?",
+    "options": [
+      "Java Runtime Environment",
+      "Java Runtime Engine",
+      "Java Resource Editor",
+      "Java Run Extension"
+    ],
+    "answer": "Java Runtime Environment",
+    "explanation": "JRE provides the runtime environment for Java applications."
+  },
+  {
+    "id": 84,
+    "difficulty": "Easy",
+    "topic": "JVM & Memory",
+    "question": "What is bytecode?",
+    "options": [
+      "Platform-independent instructions stored in .class files",
+      "Java source comments",
+      "CPU-only machine code",
+      "A database record"
+    ],
+    "answer": "Platform-independent instructions stored in .class files",
+    "explanation": "Java source is compiled into bytecode executed by the JVM."
+  },
+  {
+    "id": 85,
+    "difficulty": "Easy",
+    "topic": "JVM & Memory",
+    "question": "Which command compiles a Java source file?",
+    "options": [
+      "javac",
+      "java",
+      "jcompile",
+      "compilejava"
+    ],
+    "answer": "javac",
+    "explanation": "javac is the Java compiler command."
+  },
+  {
+    "id": 86,
+    "difficulty": "Easy",
+    "topic": "JVM & Memory",
+    "question": "Which command launches a Java application?",
+    "options": [
+      "java",
+      "javac",
+      "jrun",
+      "launchjava"
+    ],
+    "answer": "java",
+    "explanation": "The java launcher starts a Java application."
+  },
+  {
+    "id": 87,
+    "difficulty": "Easy",
+    "topic": "JVM & Memory",
+    "question": "What is garbage collection?",
+    "options": [
+      "Automatic reclamation of unreachable heap objects",
+      "Deleting source files",
+      "Compiling bytecode",
+      "Closing all files"
+    ],
+    "answer": "Automatic reclamation of unreachable heap objects",
+    "explanation": "The JVM automatically reclaims memory occupied by unreachable objects."
+  },
+  {
+    "id": 88,
+    "difficulty": "Easy",
+    "topic": "JVM & Memory",
+    "question": "Where are objects generally allocated?",
+    "options": [
+      "Heap",
+      "Stack only",
+      "Code cache only",
+      "CPU register only"
+    ],
+    "answer": "Heap",
+    "explanation": "Java objects are generally allocated on the heap."
+  },
+  {
+    "id": 89,
+    "difficulty": "Easy",
+    "topic": "JVM & Memory",
+    "question": "Where are method frames and local variables associated with a thread commonly stored?",
+    "options": [
+      "Thread stack",
+      "Heap only",
+      "Database",
+      "Class file"
+    ],
+    "answer": "Thread stack",
+    "explanation": "Each thread has its own stack containing method frames and local variables."
+  },
+  {
+    "id": 90,
+    "difficulty": "Easy",
+    "topic": "JVM & Memory",
+    "question": "What is autoboxing?",
+    "options": [
+      "Automatic conversion from a primitive to its corresponding wrapper type",
+      "Converting String to bytecode",
+      "Creating threads",
+      "Closing a stream"
+    ],
+    "answer": "Automatic conversion from a primitive to its corresponding wrapper type",
+    "explanation": "Autoboxing converts primitives to wrapper objects when needed."
+  },
+  {
+    "id": 91,
+    "difficulty": "Medium",
+    "topic": "Streams & Files",
+    "question": "Which package contains basic byte and character I/O classes?",
+    "options": [
+      "java.io",
+      "java.net",
+      "java.util",
+      "java.lang"
+    ],
+    "answer": "java.io",
+    "explanation": "java.io contains core input/output classes."
+  },
+  {
+    "id": 92,
+    "difficulty": "Medium",
+    "topic": "Streams & Files",
+    "question": "Which class reads bytes from a file?",
+    "options": [
+      "FileInputStream",
+      "FileReaderOnly",
+      "FileByteReader",
+      "InputFile"
+    ],
+    "answer": "FileInputStream",
+    "explanation": "FileInputStream reads raw bytes from a file."
+  },
+  {
+    "id": 93,
+    "difficulty": "Medium",
+    "topic": "Streams & Files",
+    "question": "Which class reads characters from a file?",
+    "options": [
+      "FileReader",
+      "FileCharInput",
+      "CharacterFile",
+      "ReaderFile"
+    ],
+    "answer": "FileReader",
+    "explanation": "FileReader is a character stream for files."
+  },
+  {
+    "id": 94,
+    "difficulty": "Medium",
+    "topic": "Streams & Files",
+    "question": "Which class writes characters to a file?",
+    "options": [
+      "FileWriter",
+      "FileCharOutput",
+      "CharacterWriterFile",
+      "TextOutputOnly"
+    ],
+    "answer": "FileWriter",
+    "explanation": "FileWriter writes character data to files."
+  },
+  {
+    "id": 95,
+    "difficulty": "Medium",
+    "topic": "Streams & Files",
+    "question": "Which try-with-resources benefit is important?",
+    "options": [
+      "It automatically closes AutoCloseable resources",
+      "It skips all exceptions",
+      "It prevents compilation",
+      "It creates threads"
+    ],
+    "answer": "It automatically closes AutoCloseable resources",
+    "explanation": "Resources declared in try-with-resources are closed automatically."
+  },
+  {
+    "id": 96,
+    "difficulty": "Medium",
+    "topic": "Streams & Files",
+    "question": "Which interface supports try-with-resources?",
+    "options": [
+      "AutoCloseable",
+      "CloseableOnlyForFiles",
+      "Resource",
+      "Disposable"
+    ],
+    "answer": "AutoCloseable",
+    "explanation": "Resources implementing AutoCloseable can be managed by try-with-resources."
+  },
+  {
+    "id": 97,
+    "difficulty": "Medium",
+    "topic": "Streams & Files",
+    "question": "Which class provides buffered character input?",
+    "options": [
+      "BufferedReader",
+      "BufferInput",
+      "CharBufferReaderOnly",
+      "ReaderBufferClass"
+    ],
+    "answer": "BufferedReader",
+    "explanation": "BufferedReader buffers character input and provides readLine()."
+  },
+  {
+    "id": 98,
+    "difficulty": "Medium",
+    "topic": "Streams & Files",
+    "question": "Which method reads a complete line from BufferedReader?",
+    "options": [
+      "readLine()",
+      "read()",
+      "nextLineOnly()",
+      "getLine()"
+    ],
+    "answer": "readLine()",
+    "explanation": "readLine() reads a line of text."
+  },
+  {
+    "id": 99,
+    "difficulty": "Medium",
+    "topic": "Streams & Files",
+    "question": "What does Path represent in modern Java file APIs?",
+    "options": [
+      "A path to a file-system location",
+      "A thread",
+      "A database query",
+      "A bytecode instruction"
+    ],
+    "answer": "A path to a file-system location",
+    "explanation": "java.nio.file.Path models a file-system path."
+  },
+  {
+    "id": 100,
+    "difficulty": "Medium",
+    "topic": "Streams & Files",
+    "question": "Which class provides many static file operations in NIO.2?",
+    "options": [
+      "Files",
+      "FileUtils",
+      "PathFiles",
+      "IOFiles"
+    ],
+    "answer": "Files",
+    "explanation": "java.nio.file.Files provides many file-system operations."
+  }
+]

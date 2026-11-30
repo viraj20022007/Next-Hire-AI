@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Next Hire AI Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Loader -->
+<div id="loader">
+    <div class="loader-mark">
+        <div class="loader-ring"></div>
+        <span>NH</span>
+    </div>
+    <div class="loader-text">Preparing your admit card&hellip;</div>
+</div>
+
+<!-- Firebase Authentication -->
+<div id="authScreen" class="auth-screen" aria-live="polite">
+    <div class="auth-card">
+        <div class="auth-brand">
+            <span class="brand-mark">NH</span>
+            <div>
+                <strong>NEXT HIRE <em>AI</em></strong>
+                <span>Your Career. Our AI.</span>
+            </div>
+        </div>
+
+        <div id="authNotice" class="auth-notice" hidden></div>
+
+        <div id="signupPanel" class="auth-panel">
+            <span class="section-kicker">First step</span>
+            <h1>Create your account</h1>
+            <p>Build your career profile and start preparing with NextHire AI.</p>
+            <form id="signupForm">
+                <label>Full Name<input id="signupName" required autocomplete="name" placeholder="Your full name"></label>
+                <label>Email<input id="signupEmail" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+                <label>Password<input id="signupPassword" type="password" minlength="6" required autocomplete="new-password" placeholder="Minimum 6 characters"></label>
+                <label>Confirm Password<input id="signupConfirm" type="password" minlength="6" required autocomplete="new-password" placeholder="Re-enter password"></label>
+                <div class="auth-grid">
+                    <label>College <span>(optional)</span><input id="signupCollege" placeholder="College name"></label>
+                    <label>Branch <span>(optional)</span><input id="signupBranch" placeholder="Computer Science"></label>
+                </div>
+                <label>Batch Year<input id="signupBatch" value="2026" inputmode="numeric" placeholder="2026"></label>
+                <button class="primary-btn auth-submit" type="submit">Create Account</button>
+            </form>
+            <button class="auth-link-btn" id="showLoginBtn" type="button">Already have an account? Login</button>
+        </div>
+
+        <div id="loginPanel" class="auth-panel" hidden>
+            <span class="section-kicker">Welcome back</span>
+            <h1>Login to NextHire AI</h1>
+            <p>Continue your personalized career preparation.</p>
+            <form id="loginForm">
+                <label>Email<input id="loginEmail" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+                <label>Password<input id="loginPassword" type="password" required autocomplete="current-password" placeholder="Your password"></label>
+                <div class="auth-inline">
+                    <button class="auth-link-btn" id="forgotPasswordBtn" type="button">Forgot password?</button>
+                </div>
+                <button class="primary-btn auth-submit" type="submit">Login</button>
+            </form>
+            <button class="auth-link-btn" id="showSignupBtn" type="button">New here? Create Account</button>
+        </div>
+    </div>
+</div>
+
+<div class="dashboard auth-locked">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <span class="brand-mark">NH</span>
+            <h2>NEXT HIRE <em>AI</em></h2>
+        </div>
+
+        <ul class="menu">
+
+            <li class="active" data-section="dashboard">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M3 10.5 10 4l7 6.5M5 9v7h10V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Dashboard</span>
+            </li>
+            <li data-section="resumeBuilder">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M6 2.5h6l3 3v12h-9v-15Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 9h4M8 12h4M8 6h1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <span>Resume Builder</span>
+            </li>
+            <li data-section="atsChecker">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M10 2.5 4 5v5c0 4 2.7 6.4 6 7.5 3.3-1.1 6-3.5 6-7.5V5l-6-2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7.5 10 9 11.5 12.5 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>ATS Checker</span>
+            </li>
+            <li data-section="mockInterview">
+                <svg viewBox="0 0 20 20" fill="none"><rect x="7" y="2.5" width="6" height="9" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 9.5a5.5 5.5 0 0 0 11 0M10 15v2.5M7.5 17.5h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <span>Mock Interview</span>
+            </li>
+            <li data-section="codingPractice">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M7 6 3 10l4 4M13 6l4 4-4 4M11.5 4 8.5 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Coding Practice</span>
+            </li>
+            <li data-section="notesSection">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M4 3.5h9.5L16 6v10.5H4v-13Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 9h6M7 12h6M7 6h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <span>Notes</span>
+            </li>
+            <li data-action="openChatbot" id="aiChatbotLink">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M3 5.5h14v8H8l-3 3v-3H3v-8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.5 9h7M6.5 11.5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <span>AI Chatbot</span>
+            </li>
+            <li data-section="charts">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M3 13.5 7.5 9l3 3L17 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 5.5H17V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Progress</span>
+            </li>
+            <li data-section="leaderboard">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M6 3h8v4a4 4 0 0 1-8 0V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 4H3.5A1.5 1.5 0 0 0 3 6.9 3.5 3.5 0 0 0 6 8M14 4h2.5A1.5 1.5 0 0 1 17 6.9 3.5 3.5 0 0 1 14 8M10 11v3M7.5 17h5v-1.5c0-1-1-1.5-2.5-1.5s-2.5.5-2.5 1.5V17Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Leaderboards</span>
+            </li>
+
+        </ul>
+
+        <div class="sidebar-upsell">
+            <span class="seal-mini">✓</span>
+            <div>
+                <strong>Go Premium</strong>
+                <p>Unlock AI mock interviews</p>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <button id="menuToggle">☰</button>
+
+            <div class="search-wrap">
+                <svg viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="5.5" stroke="currentColor" stroke-width="1.6"/><path d="M17 17l-3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <input type="text" placeholder="Search resources, roles, questions&hellip;">
+            </div>
+
+            <button class="icon-btn" aria-label="Notifications">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M5 8a5 5 0 0 1 10 0c0 3.5 1.2 4.5 1.2 4.5H3.8S5 11.5 5 8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 15a2 2 0 0 0 4 0" stroke="currentColor" stroke-width="1.5"/></svg>
+                <span class="dot"></span>
+            </button>
+
+            <button class="topbar-avatar" id="topbarAvatar" type="button" aria-label="Account">V</button>
+            <button class="admin-nav-btn" id="adminDashboardBtn" type="button" hidden>Admin</button>
+            <button class="logout-btn" id="logoutBtn" type="button">Logout</button>
+
+        </header>
+
+        <!-- Admit Card / Candidate Pass -->
+        <section id="admitCard" class="admit-card">
+            <div class="admit-left">
+                <div class="admit-photo" id="admitPhoto">V</div>
+                <div class="admit-info">
+                    <span class="admit-eyebrow">Placement Readiness Pass</span>
+                    <h1 id="welcomeName">Welcome back 👋</h1>
+                    <p class="admit-track" id="admitTrack">Software Engineering Track &middot; Batch 2026</p>
+                </div>
+            </div>
+            <div class="admit-perforation"></div>
+            <div class="admit-right">
+                <div class="admit-field">
+                    <span>Candidate ID</span>
+                    <strong id="candidateId">NHA-2026-0000</strong>
+                </div>
+                <div class="admit-field">
+                    <span>Valid Through</span>
+                    <strong>Placement Season 2026</strong>
+                </div>
+                <div class="admit-barcode" aria-hidden="true">
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Cards -->
+        <section id="scoreCards">
+
+            <div class="stub-grid">
+
+                <div class="card">
+                    <span class="card-label">Resume Score</span>
+                    <h2 id="resumeScore">0</h2>
+                    <span id="resumeTrend" class="card-trend">— 0% this week</span>
+                </div>
+
+                <div class="card">
+                    <span class="card-label">Coding Score</span>
+                    <h2 id="codingScore">0</h2>
+                    <span id="codingTrend" class="card-trend">— 0% this week</span>
+                </div>
+<div class="card">
+                    <span class="card-label">Interview Score</span>
+                    <h2 id="interviewScore">0</h2>
+                    <span id="interviewTrend" class="card-trend">— 0% this week</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Hero Banner -->
+        <section id="banner" class="hero-banner">
+
+            <div class="hero-copy">
+                <span class="hero-eyebrow">AI Interview Coach</span>
+                <h1>Ace Your Next <span>Interview</span></h1>
+                <p>Practice with AI and improve your confidence.</p>
+
+                <div class="hero-actions">
+                    <button class="primary-btn">Start Mock Interview</button>
+                    <button class="secondary-btn">Learn More</button>
+                </div>
+            </div>
+
+            <div class="hero-seal" aria-hidden="true">
+                <svg viewBox="0 0 160 160">
+                    <circle cx="80" cy="80" r="76" stroke="currentColor" stroke-width="1" opacity="0.35"/>
+                    <circle cx="80" cy="80" r="62" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+                    <path d="M60 82l14 14 26-30" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                </svg>
+                <span>Interview<br>Ready</span>
+            </div>
+
+        </section>
+
+        <!-- Feature Cards -->
+        <section id="featureCards" class="features">
+
+            <div class="feature-card" data-section="resumeBuilder">
+                <span class="feature-icon">📄</span>
+                <h3>Resume Builder</h3>
+                <p>Create an ATS-friendly resume.</p>
+                <button type="button" data-section="resumeBuilder">Open <i>&rarr;</i></button>
+            </div>
+
+            <div class="feature-card" data-section="atsChecker">
+                <span class="feature-icon">🛡️</span>
+                <h3>ATS Checker</h3>
+                <p>Analyze your resume score.</p>
+                <button type="button" data-section="atsChecker">Check Resume <i>&rarr;</i></button>
+            </div>
+
+            <div class="feature-card" data-section="codingPractice">
+                <span class="feature-icon">💻</span>
+                <h3>Coding Practice</h3>
+                <p>Practice coding questions.</p>
+                <button type="button" data-section="codingPractice">Practice <i>&rarr;</i></button>
+            </div>
+
+            <div class="feature-card" data-section="mockInterview">
+                <span class="feature-icon">🎙️</span>
+                <h3>Mock Interview</h3>
+                <p>Practice interviews with AI.</p>
+                <button type="button" data-section="mockInterview">Start <i>&rarr;</i></button>
+            </div>
+
+            <div class="feature-card">
+                <span class="feature-icon">✨</span>
+                <h3>AI Career Coach</h3>
+                <p>Ask career questions.</p>
+                <button>Chat Now <i>&rarr;</i></button>
+            </div>
+
+            <div class="feature-card">
+                <span class="feature-icon">📈</span>
+                <h3>Progress Tracker</h3>
+                <p>Track your preparation progress.</p>
+                <button>View <i>&rarr;</i></button>
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             CODING PRACTICE - QUESTIONS
+        ====================================== -->
+        
+        <!-- =====================================
+             CODING PRACTICE
+        ====================================== -->
+        <section id="codingPractice" class="coding-practice">
+            <div class="section-head">
+                <div>
+                    <span class="section-kicker">Coding Practice</span>
+                    <h2>Practice C, C++ &amp; Java</h2>
+                    <p>Choose a language, select a difficulty level, and practice your interview questions.</p>
+                </div>
+            </div>
+
+            <div class="language-tabs" role="tablist" aria-label="Programming language">
+                <button type="button" class="language-tab active" data-language="c">C</button>
+                <button type="button" class="language-tab" data-language="cpp">C++</button>
+                <button type="button" class="language-tab" data-language="java">Java</button>
+            </div>
+
+            <div class="difficulty-tabs" role="tablist" aria-label="Question difficulty">
+                <button type="button" class="difficulty-tab active" data-difficulty="easy">🟢 Easy</button>
+                <button type="button" class="difficulty-tab" data-difficulty="medium">🟡 Medium</button>
+                <button type="button" class="difficulty-tab" data-difficulty="hard">🔴 Hard</button>
+            </div>
+
+            <div class="coding-practice-head">
+                <div>
+                    <span class="section-kicker" id="codingDifficultyLabel">Easy Level</span>
+                    <h3 id="codingQuestionCount">C Questions</h3>
+                </div>
+                <span class="coding-progress-label" id="codingProgressLabel">Question 1 of 40</span>
+            </div>
+
+            <div class="coding-quiz-card">
+                <div id="codingQuestion"></div>
+                <div id="codingOptions" class="coding-options"></div>
+
+                <div class="coding-answer-row">
+                    <button type="button" id="checkCodingAnswer" class="coding-check-btn">Check Answer</button>
+                    <button type="button" id="nextCodingQuestion" class="coding-next-btn">Next →</button>
+                </div>
+
+                <div id="codingFeedback" class="coding-feedback" aria-live="polite"></div>
+            </div>
+
+            <div class="coding-set-info">
+                <div><strong>100 questions per language</strong><span>C: 100 &nbsp;•&nbsp; C++: 100 &nbsp;•&nbsp; Java: 100</span></div>
+                <span>40 Easy &nbsp;•&nbsp; 35 Medium &nbsp;•&nbsp; 25 Hard</span>
+            </div>
+        </section>
+
+        <!-- =====================================
+             MOCK INTERVIEW
+        ====================================== -->
+        <section id="mockInterview" class="mock-interview">
+            <div class="section-head">
+                <div>
+                    <span class="section-kicker">AI Mock Interview</span>
+                    <h2>Practice a Real Interview Set</h2>
+                    <p>Pick a difficulty. Every session pulls a fresh, randomized, topic-diverse set of questions &mdash; different from your last run, and different from everyone else's.</p>
+                </div>
+            </div>
+
+            <div class="difficulty-tabs" role="tablist" aria-label="Mock interview difficulty" id="mockDifficultyTabs">
+                <button type="button" class="difficulty-tab active" data-mock-difficulty="easy">🟢 Easy &middot; 20 Qs</button>
+                <button type="button" class="difficulty-tab" data-mock-difficulty="moderate">🟡 Moderate &middot; 35 Qs</button>
+                <button type="button" class="difficulty-tab" data-mock-difficulty="hard">🔴 Hard &middot; 50 Qs</button>
+            </div>
+
+            <div id="mockIntro" class="mock-intro">
+                <p>Ready when you are. Each question comes with a hint sized to the difficulty &mdash; detailed for Easy, a nudge for Moderate, a minimal clue for Hard.</p>
+                <button type="button" id="startMockInterview" class="primary-btn">Start Mock Interview</button>
+            </div>
+
+            <div id="mockSessionCard" class="mock-session-card" hidden>
+
+                <div class="mock-session-head">
+                    <div>
+                        <span class="mock-topic-badge" id="mockTopicBadge">Topic</span>
+                        <span class="mock-algo-badge" id="mockAlgoBadge">Algorithm</span>
+                    </div>
+                    <span class="coding-progress-label" id="mockProgressLabel">Question 1 of 20</span>
+                </div>
+
+                <div class="mock-progress-track">
+                    <div class="mock-progress-fill" id="mockProgressFill"></div>
+                </div>
+
+                <h3 id="mockQuestionText"></h3>
+
+                <div class="mock-hint-row">
+                    <button type="button" id="mockHintBtn" class="mock-ghost-btn">💡 Show Hint</button>
+                    <div id="mockHintBox" class="mock-hint-box" hidden></div>
+                </div>
+
+                <div class="mock-answer-row mock-ai-answer-row">
+                    <label class="mock-answer-label" for="mockCandidateAnswer">Your Answer</label>
+                    <textarea id="mockCandidateAnswer" class="mock-candidate-answer" rows="7" placeholder="Type your answer as if you are speaking to an interviewer..."></textarea>
+                    <div class="mock-answer-actions">
+                        <button type="button" id="mockSubmitAnswer" class="primary-btn">Submit Answer</button>
+                        <span id="mockSubmitStatus" class="mock-submit-status" aria-live="polite"></span>
+                    </div>
+                    <div id="mockAnswerBox" class="mock-answer-box mock-feedback-card" hidden></div>
+                </div>
+
+                <div class="mock-nav-row">
+                    <button type="button" id="mockPrevBtn" class="coding-check-btn">&larr; Previous</button>
+                    <button type="button" id="mockNextBtn" class="coding-next-btn">Next &rarr;</button>
+                </div>
+            </div>
+
+            <div id="mockSummaryCard" class="mock-summary-card" hidden>
+                <h3>Interview Summary</h3>
+                <div class="mock-summary-stats">
+                    <div><strong id="mockSummaryGood">0</strong><span>Got it</span></div>
+                    <div><strong id="mockSummaryReview">0</strong><span>Need review</span></div>
+                    <div><strong id="mockSummaryTopics">0</strong><span>Topics covered</span></div>
+                </div>
+                <p id="mockSummaryTopicsList" class="mock-summary-topics"></p>
+                <button type="button" id="mockRestartBtn" class="primary-btn">Start Another Session</button>
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             NOTES - C / C++ / JAVA
+        ====================================== -->
+        <section id="notesSection" class="notes-section">
+            <div class="section-head">
+                <div>
+                    <span class="section-kicker">Study Library</span>
+                    <h2 id="notesMainTitle">Programming Notes</h2>
+                    <p>Read topic-wise notes for C, C++ and Java.</p>
+                </div>
+            </div>
+
+            <div class="language-tabs notes-language-tabs" role="tablist" aria-label="Notes language">
+                <button type="button" class="language-tab active" data-notes-language="c">C</button>
+                <button type="button" class="language-tab" data-notes-language="cpp">C++</button>
+                <button type="button" class="language-tab" data-notes-language="java">Java</button>
+            </div>
+
+            <div class="notes-layout">
+                <div class="notes-topics-card">
+                    <div class="notes-card-title">
+                        <div class="notes-icon">📚</div>
+                        <div>
+                            <h3 id="notesTopicHeading">C Topics</h3>
+                            <p>Select a topic to read.</p>
+                        </div>
+                    </div>
+                    <div id="notesTopics" class="c-topics">
+                        <div class="c-loading">Loading notes...</div>
+                    </div>
+                </div>
+
+                <div class="notes-content-card">
+                    <div class="c-note-header">
+                        <div>
+                            <span class="section-kicker">Study Note</span>
+                            <h3 id="notesNoteTitle">Select a topic</h3>
+                        </div>
+                        <span id="notesNoteStatus" class="c-note-status">Ready</span>
+                    </div>
+                    <article id="notesNoteContent" class="c-note-content">
+                        <div class="c-empty-state">
+                            <div class="c-empty-icon">📖</div>
+                            <h4>Your notes will appear here</h4>
+                            <p>Choose a topic from the left to start reading.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+<section id="resumeBuilder" class="resume-builder">
+            <div class="section-head">
+                <div>
+                    <span class="section-kicker">Career Toolkit</span>
+                    <h2>Resume Builder</h2>
+                    <p>Create a professional, ATS-friendly resume.</p>
+                </div>
+            </div>
+
+            <div class="resume-layout">
+                <div class="resume-form-card">
+                    <form id="resumeForm">
+
+                        <div class="resume-section">
+                            <div class="resume-section-title"><span>01</span><div><h3>Personal Information</h3><p>Your contact details</p></div></div>
+                            <div class="form-grid">
+                                <div class="form-group"><label>Full Name *</label><input id="resumeName" type="text" placeholder="Your full name" required></div>
+                                <div class="form-group"><label>Email *</label><input id="resumeEmail" type="email" placeholder="your@email.com" required></div>
+                                <div class="form-group"><label>Phone</label><input id="resumePhone" type="text" placeholder="+91 9876543210"></div>
+                                <div class="form-group"><label>Location</label><input id="resumeLocation" type="text" placeholder="Pune, India"></div>
+                                <div class="form-group"><label>LinkedIn</label><input id="resumeLinkedin" type="text" placeholder="linkedin.com/in/yourname"></div>
+                                <div class="form-group"><label>GitHub</label><input id="resumeGithub" type="text" placeholder="github.com/yourname"></div>
+                            </div>
+                        </div>
+
+                        <div class="resume-section">
+                            <div class="resume-section-title"><span>02</span><div><h3>Professional Summary</h3><p>A short introduction</p></div></div>
+                            <div class="form-group"><textarea id="resumeSummary" rows="5" placeholder="Write a short professional summary..."></textarea></div>
+                        </div>
+
+                        <div class="resume-section">
+                            <div class="resume-section-title"><span>03</span><div><h3>Education</h3><p>Add your academic background</p></div></div>
+                            <div id="educationContainer">
+                                <div class="dynamic-entry education-entry">
+                                    <div class="form-grid">
+                                        <div class="form-group"><label>Degree</label><input class="education-degree" type="text" placeholder="B.E. Computer Engineering"></div>
+                                        <div class="form-group"><label>College / University</label><input class="education-college" type="text" placeholder="College name"></div>
+                                        <div class="form-group"><label>Graduation Year</label><input class="education-year" type="text" placeholder="2027"></div>
+                                        <div class="form-group"><label>CGPA / Percentage</label><input class="education-score" type="text" placeholder="8.5 CGPA"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="button" class="add-entry-btn" id="addEducation">+ Add Education</button>
+                        </div>
+
+                        <div class="resume-section">
+                            <div class="resume-section-title"><span>04</span><div><h3>Skills</h3><p>Highlight your abilities</p></div></div>
+                            <div class="form-group"><label>Programming Languages</label><input id="resumeProgramming" type="text" placeholder="C, C++, Java, Python"></div>
+                            <div class="form-group"><label>Technical Skills</label><input id="resumeTechnical" type="text" placeholder="HTML, CSS, JavaScript, SQL, Firebase"></div>
+                            <div class="form-group"><label>Soft Skills</label><input id="resumeSoft" type="text" placeholder="Communication, Leadership, Teamwork"></div>
+                        </div>
+
+                        <div class="resume-section">
+                            <div class="resume-section-title"><span>05</span><div><h3>Projects</h3><p>Showcase your projects</p></div></div>
+                            <div id="projectsContainer">
+                                <div class="dynamic-entry project-entry">
+                                    <div class="form-grid">
+                                        <div class="form-group"><label>Project Name</label><input class="project-name" type="text" placeholder="NextHire AI"></div>
+                                        <div class="form-group"><label>Technologies</label><input class="project-tech" type="text" placeholder="Python, Flask, Firebase"></div>
+                                    </div>
+                                    <div class="form-group"><label>Description</label><textarea class="project-description" rows="4" placeholder="Describe your project..."></textarea></div>
+                                    <div class="form-group"><label>Project Link</label><input class="project-link" type="text" placeholder="GitHub / Live URL"></div>
+                                </div>
+                            </div>
+                            <button type="button" class="add-entry-btn" id="addProject">+ Add Project</button>
+                        </div>
+
+                        <div class="resume-section">
+                            <div class="resume-section-title"><span>06</span><div><h3>Experience</h3><p>Add internships or work experience</p></div></div>
+                            <div id="experienceContainer">
+                                <div class="dynamic-entry experience-entry">
+                                    <div class="form-grid">
+                                        <div class="form-group"><label>Company</label><input class="experience-company" type="text" placeholder="Company name"></div>
+                                        <div class="form-group"><label>Role</label><input class="experience-role" type="text" placeholder="Software Intern"></div>
+                                        <div class="form-group"><label>Start Date</label><input class="experience-start" type="text" placeholder="June 2025"></div>
+                                        <div class="form-group"><label>End Date</label><input class="experience-end" type="text" placeholder="August 2025"></div>
+                                    </div>
+                                    <div class="form-group"><label>Description</label><textarea class="experience-description" rows="4" placeholder="Describe your responsibilities..."></textarea></div>
+                                </div>
+                            </div>
+                            <button type="button" class="add-entry-btn" id="addExperience">+ Add Experience</button>
+                        </div>
+
+                        <div class="resume-section">
+                            <div class="resume-section-title"><span>07</span><div><h3>Certifications</h3><p>Add relevant certifications</p></div></div>
+                            <div id="certificationsContainer">
+                                <div class="dynamic-entry certification-entry">
+                                    <div class="form-grid">
+                                        <div class="form-group"><label>Certificate</label><input class="certificate-name" type="text" placeholder="Python Programming"></div>
+                                        <div class="form-group"><label>Organization</label><input class="certificate-org" type="text" placeholder="Coursera"></div>
+                                        <div class="form-group"><label>Year</label><input class="certificate-year" type="text" placeholder="2026"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="button" class="add-entry-btn" id="addCertification">+ Add Certification</button>
+                        </div>
+
+                        <div class="resume-section">
+                            <div class="resume-section-title"><span>08</span><div><h3>Achievements</h3><p>Highlight your accomplishments</p></div></div>
+                            <div id="achievementsContainer">
+                                <div class="dynamic-entry"><div class="form-group"><input class="achievement" type="text" placeholder="Won first prize in coding competition"></div></div>
+                            </div>
+                            <button type="button" class="add-entry-btn" id="addAchievement">+ Add Achievement</button>
+                        </div>
+
+                        <div class="resume-actions">
+                            <button type="button" class="resume-preview-btn" id="generateResume">Generate Preview</button>
+                            <button type="button" class="resume-save-btn" id="saveResume">Save Resume</button>
+                            <button type="button" class="resume-download-btn" id="downloadResumePdf">Download PDF</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="resume-preview-card">
+                    <div class="preview-header"><span>LIVE PREVIEW</span><span class="preview-status" id="previewStatus">Draft</span></div>
+                    <div id="resumePreview">
+                        <div class="empty-preview">
+                            <div class="empty-preview-icon">✦</div>
+                            <h3>Your resume preview</h3>
+                            <p>Fill in your information and click <strong>Generate Preview</strong>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             ATS CHECKER - STEP 1 UI
+        ========================================== -->
+        <section id="atsChecker" class="ats-checker">
+
+            <div class="section-head">
+                <div>
+                    <span class="section-kicker">Career Toolkit</span>
+                    <h2>ATS Checker</h2>
+                    <p>Check how well your resume is prepared for Applicant Tracking Systems.</p>
+                </div>
+            </div>
+
+            <div class="ats-layout">
+
+                <div class="ats-input-card">
+                    <div class="ats-card-header">
+                        <div class="ats-icon">✓</div>
+                        <div>
+                            <h3>Analyze Your Resume</h3>
+                            <p>Upload your resume and select your target job role.</p>
+                        </div>
+                    </div>
+
+                    <div class="ats-form">
+                        <div class="ats-form-group">
+                            <label for="atsJobRole">Target Job Role</label>
+                            <input type="text" id="atsJobRole" placeholder="e.g. Software Developer">
+                        </div>
+
+                        <div class="ats-form-group">
+                            <label for="atsResumeFile">Upload Resume</label>
+                            <label for="atsResumeFile" class="ats-upload-box" id="atsUploadBox">
+                                <div class="ats-upload-icon">📄</div>
+                                <div class="ats-upload-text">
+                                    <strong>Click to upload your resume</strong>
+                                    <span>PDF, DOCX or TXT</span>
+                                </div>
+                                <input type="file" id="atsResumeFile" accept=".pdf,.docx,.txt" hidden>
+                            </label>
+                            <div class="ats-file-name" id="atsFileName">No file selected</div>
+                        </div>
+
+                        <div class="ats-action">
+                            <button type="button" id="analyzeATS" class="ats-analyze-btn">
+                                <span>Analyze Resume</span>
+                                <span class="ats-btn-arrow">→</span>
+                            </button>
+                        </div>
+
+                        <div id="atsStatus" class="ats-status"></div>
+                    </div>
+                </div>
+
+                <div class="ats-info-card">
+                    <div class="ats-info-header">
+                        <span class="ats-info-badge">ATS</span>
+                        <div>
+                            <h3>What is an ATS?</h3>
+                            <p>Applicant Tracking System</p>
+                        </div>
+                    </div>
+
+                    <p class="ats-info-description">
+                        Companies use ATS software to scan resumes before recruiters review them. A well-optimized resume has a better chance of reaching the recruiter.
+                    </p>
+
+                    <div class="ats-check-list">
+                        <div class="ats-check-item"><span>✓</span><div><strong>Keyword Matching</strong><p>Identify relevant skills and keywords.</p></div></div>
+                        <div class="ats-check-item"><span>✓</span><div><strong>Resume Strength</strong><p>Understand what is already strong.</p></div></div>
+                        <div class="ats-check-item"><span>✓</span><div><strong>Missing Keywords</strong><p>Find important skills you may need to add.</p></div></div>
+                        <div class="ats-check-item"><span>✓</span><div><strong>Improvement Suggestions</strong><p>Get recommendations to improve your resume.</p></div></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="atsResults" class="ats-results" style="display:none;">
+                <div class="ats-results-header">
+                    <div><span class="section-kicker">Analysis</span><h3>ATS Resume Results</h3></div>
+                    <div id="atsScore" class="ats-score">0%</div>
+                </div>
+                <div class="ats-result-grid">
+                    <div class="ats-result-card"><h4>Matched Keywords</h4><div id="atsMatchedKeywords"></div></div>
+                    <div class="ats-result-card"><h4>Missing Keywords</h4><div id="atsMissingKeywords"></div></div>
+                    <div class="ats-result-card"><h4>Strengths</h4><div id="atsStrengths"></div></div>
+                    <div class="ats-result-card"><h4>Suggestions</h4><div id="atsSuggestions"></div></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Progress Chart -->
+        <section id="charts">
+
+            <div class="section-head">
+                <div>
+                    <h2>Learning Progress</h2>
+                    <p id="progressMessage" class="progress-message">Loading your progress...</p>
+                </div>
+                <span class="section-sub">From Firestore</span>
+            </div>
+
+            <div class="learning-progress-grid">
+                <div class="progress-card">
+                    <div class="progress-card-head"><strong>Lessons</strong><span id="progressLessonsPercent">0%</span></div>
+                    <div class="progress-track"><i id="progressLessonsBar" style="width:0%"></i></div>
+                    <p id="progressLessonsText">0 completed</p>
+                </div>
+                <div class="progress-card">
+                    <div class="progress-card-head"><strong>Coding Practice</strong><span id="progressCodingPercent">0%</span></div>
+                    <div class="progress-track"><i id="progressCodingBar" style="width:0%"></i></div>
+                    <p id="progressCodingText">0 solved / 0 attempted</p>
+                </div>
+                <div class="progress-card">
+                    <div class="progress-card-head"><strong>Mock Interview</strong><span id="progressInterviewPercent">0%</span></div>
+                    <div class="progress-track"><i id="progressInterviewBar" style="width:0%"></i></div>
+                    <p id="progressInterviewText">No interview evaluations yet</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Dashboard Leaderboard -->
+        <section id="leaderboard">
+            <div class="section-head">
+                <div>
+                    <h2>Leaderboard</h2>
+                    <p class="section-sub">Live career-readiness score</p>
+                </div>
+                <button type="button" class="secondary-btn" data-section="leaderboardSection">View Full Leaderboard</button>
+            </div>
+            <div id="dashboardLeaderboardList" class="dashboard-leaderboard-list">
+                <div class="dashboard-loading">Loading leaderboard...</div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- AI Assistant -->
+    <aside class="right-panel" id="assistant">
+
+        <div class="assistant-card">
+
+            <div class="assistant-head">
+                <div class="assistant-title-wrap">
+                    <h3>Career AI</h3>
+                    <span class="badge">Beta</span>
+                </div>
+                <button type="button" class="chatbot-close" id="closeChatbot" aria-label="Close AI Chatbot">&times;</button>
+            </div>
+
+            <div class="chat-box">
+
+                <div class="bot-message">
+                    👋 Hello! I am your AI Career Assistant.
+                </div>
+
+            </div>
+
+            <div class="suggestions">
+
+                <button>Resume Tips</button>
+                <button>Interview</button>
+                <button>Roadmap</button>
+                <button>Projects</button>
+
+            </div>
+
+            <div class="chat-input">
+
+                <input type="text" placeholder="Ask Career AI anything...">
+                <button id="sendBtn">➤</button>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+</div>
+
+<!-- =====================================
+     ADMIN DASHBOARD
+====================================== -->
+<section id="adminDashboard" class="admin-dashboard-panel" hidden>
+    <div class="admin-panel-card">
+        <div class="admin-panel-head">
+            <div>
+                <span class="section-kicker">Restricted area</span>
+                <h1>Admin Dashboard</h1>
+                <p>Manage users and monitor platform activity.</p>
+            </div>
+            <button type="button" class="admin-close-btn" id="closeAdminDashboard">&times;</button>
+        </div>
+
+        <div class="admin-stat-grid">
+            <div><span>Total Users</span><strong id="adminTotalUsers">0</strong></div>
+            <div><span>AI Evaluations</span><strong id="adminTotalInterviews">0</strong></div>
+            <div><span>Coding Attempts</span><strong id="adminTotalCoding">0</strong></div>
+            <div><span>Coding Solved</span><strong id="adminTotalSolved">0</strong></div>
+        </div>
+
+        <div class="admin-toolbar">
+            <input id="adminUserSearch" type="search" placeholder="Search name, email or candidate ID...">
+            <select id="adminUserSort">
+                <option value="lastLogin">Sort: Last login</option>
+                <option value="name">Sort: Name</option>
+                <option value="score">Sort: Combined score</option>
+                <option value="coding">Sort: Coding solved</option>
+            </select>
+        </div>
+
+        <div class="admin-table-wrap">
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Rank</th><th>Name</th><th>Email</th><th>Last Login</th><th>Batch</th>
+                        <th>Resume</th><th>Coding Score</th><th>Attempted / Solved</th><th>Last Coding Activity</th><th>Interview</th><th>Combined</th>
+                    </tr>
+                </thead>
+                <tbody id="adminUsersBody"><tr><td colspan="11" class="table-state">Loading users...</td></tr></tbody>
+            </table>
+        </div>
+
+        <div class="admin-subhead">
+            <div><span class="section-kicker">Activity</span><h2>Coding Practice Activity</h2><p>Which user practiced which problem, solved it or not, and when.</p></div>
+            <div class="admin-subhead-tools">
+                <input id="adminCodingSearch" type="search" placeholder="Search coding activity...">
+                <select id="adminCodingSort"><option value="date">Sort: Latest</option><option value="name">Sort: User</option><option value="result">Sort: Solved first</option></select>
+            </div>
+        </div>
+        <div class="admin-table-wrap">
+            <table class="admin-table">
+                <thead><tr><th>User</th><th>Problem</th><th>Language</th><th>Difficulty</th><th>Result</th><th>Last Activity</th></tr></thead>
+                <tbody id="adminCodingBody"><tr><td colspan="6" class="table-state">Loading coding activity...</td></tr></tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- =====================================
+     LEADERBOARD
+====================================== -->
+<section id="leaderboardSection" class="leaderboard-section" hidden>
+    <div class="section-head">
+        <div>
+            <span class="section-kicker">Leaderboard</span>
+            <h2>Career Readiness Rankings</h2>
+            <p>Combined score: 30% Resume + 35% Coding + 35% Interview.</p>
+        </div>
+        <button type="button" class="secondary-btn" id="closeLeaderboard">Close</button>
+    </div>
+    <div class="leaderboard-table-wrap">
+        <table class="admin-table">
+            <thead><tr><th>Rank</th><th>Name</th><th>Batch</th><th>Track</th><th>Score</th></tr></thead>
+            <tbody id="leaderboardBody"></tbody>
+        </table>
+    </div>
+</section>
+
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<!-- Resume PDF export -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<!-- Firebase Web SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

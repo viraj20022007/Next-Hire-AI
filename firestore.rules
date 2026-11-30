@@ -1,0 +1,22 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // NextHire writes profiles and score history through the Flask backend.
+    // Direct browser writes are disabled so users cannot modify role/scores.
+    match /users/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false;
+
+      match /resumes/{resumeId} {
+        allow read, write: if false;
+      }
+    }
+
+    // Practice history is private backend data.
+    match /practice_history/{uid}/{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

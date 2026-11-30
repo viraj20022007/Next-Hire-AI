@@ -9,7 +9,7 @@ Next Hire AI is an AI-powered career assistant designed to help college students
 - **ATS Resume Checker:** Analyze resumes for ATS compatibility.
 - **Mock Interview:** Practice interview questions.
 - **Coding Practice:** Access programming questions and practice resources.
-- **Learning Resources:** Explore C, C++, and Java learning materials.
+- **Learning Resources:** Explore C, C++, and Java learning materials. 
 - **Progress Tracking:** Keep track of learning and practice activities.
 
 ## 🛠️ Technologies Used

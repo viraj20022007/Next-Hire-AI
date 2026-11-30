@@ -1,117 +1,180 @@
 # 🚀 Next Hire AI – AI-Powered Career Assistant
 
-Next Hire AI is an AI-powered career assistant designed to help college students prepare for their careers. It provides tools for career guidance, resume building, ATS checking, mock interviews, coding practice, and learning.
+**Your Career. Our AI.**
 
-## ✨ Features
+Next Hire AI is an AI-powered career assistant designed to help college students prepare for placements, improve their skills and build their careers.
 
-- **AI Career Guidance:** Get career-related assistance and guidance.
-- **Resume Builder:** Create professional resumes.
-- **ATS Resume Checker:** Analyze resumes for ATS compatibility.
-- **Mock Interview:** Practice interview questions.
-- **Coding Practice:** Access programming questions and practice resources.
-- **Learning Resources:** Explore C, C++, and Java learning materials. 
-- **Progress Tracking:** Keep track of learning and practice activities.
+It brings essential career preparation tools together in one platform, including AI career guidance, resume building, ATS resume analysis, mock interviews and coding practice.
+
+---
+
+## 🌟 Features
+
+### 📊 1. Dashboard
+- Personalized student dashboard.
+- Track resume, coding and interview scores.
+- Monitor placement preparation progress.
+
+### 📄 2. AI Resume Builder
+- Create professional resumes.
+- Add education, skills, projects and experience.
+- Generate and download resume previews in PDF format.
+
+### 🎯 3. ATS Resume Checker
+- Analyze resumes for job-related keywords.
+- Identify matched and missing keywords.
+- Display an ATS compatibility score.
+- Provide suggestions to improve resumes.
+
+### 🎤 4. AI Mock Interview
+- Practice interview questions.
+- Prepare for technical and HR interviews.
+- Improve interview confidence.
+
+### 💻 5. Coding Practice
+- Practice programming questions.
+- Improve problem-solving skills.
+- Track coding practice performance.
+
+### 🤖 6. AI Career Chatbot
+- Get AI-powered career guidance.
+- Generate interview questions.
+- Discover project ideas.
+- Get resume and placement preparation suggestions.
+
+### 📝 7. Notes
+- Save useful learning resources.
+- Organize important study notes.
+
+### 📈 8. Progress Tracking
+- Monitor preparation activities.
+- Track performance scores.
+- View placement readiness progress.
+
+---
+
+## 🖥️ Screenshots
+
+### 🔐 Login Page
+![Login Page](screenshots/login.png)
+
+### 📊 Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 🤖 AI Career Chatbot
+![AI Career Chatbot](screenshots/ai-chatbot.png)
+
+### 📄 Resume Builder
+![Resume Builder](screenshots/resume-builder.png)
+
+### 🎯 ATS Resume Checker
+![ATS Resume Checker](screenshots/ats-checker.png)
+
+---
 
 ## 🛠️ Technologies Used
 
-- Python
-- Flask
-- HTML5
-- CSS3
-- JavaScript
-- Firebase / Firestore
-- NVIDIA AI API
+| Technology | Purpose |
+|---|---|
+| Python | Backend development |
+| Flask | Backend framework |
+| HTML | Website structure |
+| CSS | Styling and user interface |
+| JavaScript | Frontend functionality |
+| Firebase Authentication | User authentication |
+| Cloud Firestore | Database management |
+| NVIDIA AI API | AI-powered features |
+
+---
 
 ## 📂 Project Structure
 
 ```text
 Next-Hire-AI/
 │
-├── c/
-├── cpp/
-├── java/
-├── questions/
-│
 ├── app.py
-├── question_engine.py
 ├── index.html
-├── style.css
 ├── script.js
-├── requirements.txt
+├── style.css
+├── question_engine.py
 ├── firestore.rules
+├── requirements.txt
 ├── .env.example
 ├── .gitignore
-└── README.md
+│
+└── screenshots/
+    ├── login.png
+    ├── dashboard.png
+    ├── ai-chatbot.png
+    ├── resume-builder.png
+    └── ats-checker.png
 ```
+
+---
 
 ## ⚙️ Installation and Setup
 
-### 1. Clone the repository
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/viraj20022007/Next-Hire-AI.git
 ```
 
-### 2. Navigate to the project directory
+### 2. Navigate to the Project Folder
 
 ```bash
 cd Next-Hire-AI
 ```
 
-### 3. Create a virtual environment
-
-```bash
-python -m venv venv
-```
-
-### 4. Activate the virtual environment
-
-**Windows:**
-
-```bash
-venv\Scripts\activate
-```
-
-### 5. Install dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Configure environment variables
+### 4. Configure Environment Variables
 
-Create a local `.env` file using `.env.example` as a reference.
+- Refer to `.env.example`.
+- Configure the required environment variables.
+- Add your NVIDIA API key and Firebase credentials as required by the backend.
 
-Add the required API configuration and Firebase credentials locally.
+**Important:** Never upload private API keys, passwords or Firebase service-account credentials to GitHub.
 
-**Never upload your `.env` file or Firebase service-account private key to GitHub.**
-
-### 7. Run the application
+### 5. Run the Application
 
 ```bash
 python app.py
 ```
 
-Open the local address displayed in your terminal.
+Open the local application in your browser using the address displayed by Flask.
+
+---
 
 ## 🔐 Security
 
-- API keys and private credentials should remain outside the public repository.
-- Firebase service-account credentials must never be committed.
-- Use environment variables for sensitive configuration.
+- Environment variables are used for sensitive configuration.
+- Firebase Authentication is used for user authentication.
+- Firestore security rules restrict direct client-side access to protected data.
+- Private credentials should never be committed to the repository.
 
-## 🎯 Project Objective
+---
 
-The main objective of Next Hire AI is to provide college students with an accessible platform that combines AI-powered career assistance, resume preparation, interview practice, and programming resources.
+## 🎯 Project Goal
+
+The goal of Next Hire AI is to make career preparation easier and more accessible for college students by combining AI-powered guidance and essential placement preparation tools in a single platform.
+
+---
 
 ## 👨‍💻 Developer
 
 **Viraj Kondhalkar**
 
-Computer Science Student | Aspiring AI/ML Developer
-
-GitHub: [@viraj20022007](https://github.com/viraj20022007)
+- GitHub: [@viraj20022007](https://github.com/viraj20022007)
 
 ---
 
 ⭐ If you find this project interesting, consider giving it a star!
+
+**Next Hire AI – Your Career. Our AI.**
